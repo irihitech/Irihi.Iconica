@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 720 720">
+  <style>
+    .iconica-blue5 { fill: #0064FA; }
+    .iconica-amber5 { fill: #F0B114; }
+    .iconica-cyan5 { fill: #05A4B6; }
+    .iconica-red5 { fill: #F93920; }
+    .navy { fill: #002C6B; }
+    @media (prefers-color-scheme: dark) {
+      .iconica-blue5 { fill: #54A9FF; }
+      .iconica-amber5 { fill: #F5CA50; }
+      .iconica-cyan5 { fill: #38BBC6; }
+      .iconica-red5 { fill: #FC725A; }
+      .navy { fill: #EFF8FF; }
+    }
+  </style>
+  <path class="iconica-blue5" d="M72 0H252A72 72 0 0 1 324 72V144H252V108A36 36 0 0 0 216 72H108A36 36 0 0 0 72 108V216A36 36 0 0 0 108 252H144V324H72A72 72 0 0 1 0 252V72A72 72 0 0 1 72 0Z" fill-rule="nonzero"/>
+  <path class="iconica-amber5" d="M648 0H468A72 72 0 0 0 396 72V144H468V108A36 36 0 0 1 504 72H612A36 36 0 0 1 648 108V216A36 36 0 0 1 612 252H576V324H648A72 72 0 0 0 720 252V72A72 72 0 0 0 648 0Z" fill-rule="nonzero"/>
+  <path class="iconica-cyan5" d="M72 396H144V468H108A36 36 0 0 0 72 504V612A36 36 0 0 0 108 648H216A36 36 0 0 0 252 612V576H324V648A72 72 0 0 1 252 720H72A72 72 0 0 1 0 648V468A72 72 0 0 1 72 396Z" fill-rule="nonzero"/>
+  <path class="iconica-red5" d="M648 720H468A72 72 0 0 1 396 648V576H468V612A36 36 0 0 0 504 648H612A36 36 0 0 0 648 612V504A36 36 0 0 0 612 468H576V396H648A72 72 0 0 1 720 468V648A72 72 0 0 1 648 720Z" fill-rule="nonzero"/>
+  <path class="navy" d="M216 216H504V288H360V360H288V504H216ZM360 360H432V432H360ZM432 432H504V504H432Z" fill-rule="nonzero"/>
+</svg>

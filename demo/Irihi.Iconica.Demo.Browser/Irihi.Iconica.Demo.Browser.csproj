@@ -14,6 +14,7 @@
     </ItemGroup>
 
     <ItemGroup>
+        <Content Include="../../docs/iconica-logo.svg" Link="wwwroot/iconica-logo.svg" />
         <ProjectReference Include="..\Irihi.Iconica.Demo\Irihi.Iconica.Demo.csproj"/>
     </ItemGroup>
 </Project>

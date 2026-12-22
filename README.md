@@ -1,5 +1,7 @@
 # IRIHI Iconica
 
+<p align="center"><img src="./docs/iconica-logo.svg" width="96" alt="IRIHI Iconica Logo" /></p>
+
 English | [简体中文](README.zh-CN.md)
 
 Avalonia icon libraries that ship popular open-source icon sets as **native, runtime-customizable controls** — no SVG files, no asset management, full type safety.

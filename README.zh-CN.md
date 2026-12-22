@@ -1,5 +1,7 @@
 # IRIHI Iconica
 
+<p align="center"><img src="./docs/iconica-logo.svg" width="96" alt="IRIHI Iconica Logo" /></p>
+
 [English](README.md) | 简体中文
 
 面向 Avalonia 的图标库：将流行的开源图标集封装为**原生、可运行时定制的控件**——无需 SVG 文件、无需资源管理、完全类型安全。
