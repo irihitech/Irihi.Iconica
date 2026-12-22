@@ -35,7 +35,7 @@ public partial class SemiIconViewer : UserControl
     }
 
     public static readonly StyledProperty<int> ColumnCountProperty = AvaloniaProperty.Register<SemiIconViewer, int>(
-        nameof(ColumnCount));
+        nameof(ColumnCount), defaultValue: 1);
 
     public int ColumnCount
     {

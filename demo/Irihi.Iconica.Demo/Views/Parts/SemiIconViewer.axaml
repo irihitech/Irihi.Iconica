@@ -4,7 +4,6 @@
     xmlns:semi="https://irihi.tech/semi"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-    xmlns:controls="clr-namespace:Irihi.Iconica.Demo.Controls"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:semiicon="https://irihi.tech/iconica/semi"
     xmlns:u="https://irihi.tech/ursa"
@@ -92,7 +91,7 @@
                                 <ItemsControl ItemsSource="{Binding Items}">
                                     <ItemsControl.ItemsPanel>
                                         <ItemsPanelTemplate>
-                                            <controls:VirtualizingUniformGrid
+                                            <u:VirtualizingUniformGrid
                                                 ItemHeight="120"
                                                 Columns="{Binding #root.ColumnCount}" />
                                         </ItemsPanelTemplate>

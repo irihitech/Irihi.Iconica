@@ -33,7 +33,7 @@ public partial class IconViewer : UserControl
     }
 
     public static readonly StyledProperty<int> ColumnCountProperty = AvaloniaProperty.Register<IconViewer, int>(
-        nameof(ColumnCount));
+        nameof(ColumnCount), defaultValue: 1);
 
     public int ColumnCount
     {
