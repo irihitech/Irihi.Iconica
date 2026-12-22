@@ -1,4 +1,5 @@
 <ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:semiicon="https://irihi.tech/iconica/semi"
                     xmlns:semi="https://irihi.tech/semi"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
     <ControlTheme x:Key="CategoryExpander" TargetType="Expander">
@@ -12,11 +13,22 @@
                         HorizontalAlignment="Left"
                         Content="{TemplateBinding Header}"
                         ContentTemplate="{TemplateBinding HeaderTemplate}"
-                        OnContent="{DynamicResource {x:Static semi:IconKeys.SmallTriangleDown}}"
-                        OffContent="{DynamicResource {x:Static semi:IconKeys.SmallTriangleRight}}"
                         FontWeight="{DynamicResource {x:Static semi:VariableKeys.FontWeightBold}}"
                         IsChecked="{TemplateBinding IsExpanded, Mode=TwoWay}"
-                        IsEnabled="{TemplateBinding IsEnabled}" />
+                        IsEnabled="{TemplateBinding IsEnabled}">
+                        <ToggleSwitch.OnContent>
+                            <semiicon:SmallTriangleDown
+                                Primary="{Binding #ExpanderHeader.Foreground}"
+                                Width="{DynamicResource {x:Static semi:VariableKeys.WidthIconMedium}}"
+                                Height="{DynamicResource {x:Static semi:VariableKeys.WidthIconMedium}}" />
+                        </ToggleSwitch.OnContent>
+                        <ToggleSwitch.OffContent>
+                            <semiicon:SmallTriangleRight
+                                Primary="{Binding #ExpanderHeader.Foreground}"
+                                Width="{DynamicResource {x:Static semi:VariableKeys.WidthIconMedium}}"
+                                Height="{DynamicResource {x:Static semi:VariableKeys.WidthIconMedium}}" />
+                        </ToggleSwitch.OffContent>
+                    </ToggleSwitch>
                     <ContentPresenter
                         Name="PART_ContentPresenter"
                         Content="{TemplateBinding Content}"

@@ -1,6 +1,7 @@
 <UserControl
     x:Class="Irihi.Iconica.Demo.Views.IconViewer"
     xmlns="https://github.com/avaloniaui"
+    xmlns:semiicon="https://irihi.tech/iconica/semi"
     xmlns:semi="https://irihi.tech/semi"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
@@ -37,9 +38,9 @@
                 Text="{Binding SearchInput}"
                 PlaceholderText="输入图标名称或关键词">
                 <TextBox.InnerLeftContent>
-                    <PathIcon
-                        Theme="{DynamicResource InnerPathIcon}"
-                        Data="{DynamicResource {x:Static semi:IconKeys.Search}}" />
+                    <semiicon:Search
+                        Width="{StaticResource {x:Static semi:VariableKeys.WidthIconMedium}}"
+                        Height="{StaticResource {x:Static semi:VariableKeys.WidthIconMedium}}" />
                 </TextBox.InnerLeftContent>
             </TextBox>
         </StackPanel>
@@ -64,8 +65,7 @@
         <ScrollViewer
             Name="IconsContainer"
             Grid.Row="1"
-            Grid.Column="1"
-            Background="{DynamicResource {x:Static semi:PaletteKeys.ColorBackground0}}">
+            Grid.Column="1">
             <ScrollViewer.Styles>
                 <Style Selector=":is(iconpark|IconParkBase)">
                     <Setter Property="Width" Value="24" />

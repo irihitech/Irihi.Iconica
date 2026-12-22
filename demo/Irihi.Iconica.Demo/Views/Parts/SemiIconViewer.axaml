@@ -17,7 +17,7 @@
     <UserControl.Styles>
         <!-- Grid icons render at the 24px control default; only the theme colors
              follow the setting panel here. -->
-        <Style Selector=":is(semiicon|SemiIconBase)">
+        <Style Selector="views|SemiIconBriefView :is(semiicon|SemiIconBase)">
             <Setter Property="Primary" Value="{DynamicResource PrimaryColor}" />
             <Setter Property="Secondary" Value="{DynamicResource SecondaryColor}" />
         </Style>
@@ -44,9 +44,9 @@
                 Text="{Binding SearchInput}"
                 PlaceholderText="输入图标名称或关键词">
                 <TextBox.InnerLeftContent>
-                    <PathIcon
-                        Theme="{DynamicResource InnerPathIcon}"
-                        Data="{DynamicResource {x:Static semi:IconKeys.Search}}" />
+                    <semiicon:Search
+                        Width="{StaticResource {x:Static semi:VariableKeys.WidthIconMedium}}"
+                        Height="{StaticResource {x:Static semi:VariableKeys.WidthIconMedium}}" />
                 </TextBox.InnerLeftContent>
             </TextBox>
         </StackPanel>
@@ -71,8 +71,7 @@
         <ScrollViewer
             Name="IconsContainer"
             Grid.Row="1"
-            Grid.Column="1"
-            Background="{DynamicResource {x:Static semi:PaletteKeys.ColorBackground0}}">
+            Grid.Column="1">
             <ItemsControl Margin="24" ItemsSource="{Binding Groups}">
                 <ItemsControl.ItemsPanel>
                     <ItemsPanelTemplate>
