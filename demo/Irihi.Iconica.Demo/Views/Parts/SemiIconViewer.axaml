@@ -1,6 +1,7 @@
 <UserControl
     x:Class="Irihi.Iconica.Demo.Views.SemiIconViewer"
     xmlns="https://github.com/avaloniaui"
+    xmlns:semi="https://irihi.tech/semi"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:controls="clr-namespace:Irihi.Iconica.Demo.Controls"
@@ -46,7 +47,7 @@
                 <TextBox.InnerLeftContent>
                     <PathIcon
                         Theme="{DynamicResource InnerPathIcon}"
-                        Data="{DynamicResource SemiIconSearch}" />
+                        Data="{DynamicResource {x:Static semi:IconKeys.Search}}" />
                 </TextBox.InnerLeftContent>
             </TextBox>
         </StackPanel>
@@ -72,7 +73,7 @@
             Name="IconsContainer"
             Grid.Row="1"
             Grid.Column="1"
-            Background="{DynamicResource SemiBackground0}">
+            Background="{DynamicResource {x:Static semi:PaletteKeys.ColorBackground0}}">
             <ItemsControl Margin="24" ItemsSource="{Binding Groups}">
                 <ItemsControl.ItemsPanel>
                     <ItemsPanelTemplate>

@@ -1,3 +1,4 @@
+using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.Media.Immutable;
@@ -50,10 +51,11 @@ public partial class TDesignPage : UserControl
 
     private void OnColorResourceChanged(TDesignPage recipient, ColorResourceChangeMessage message)
     {
-        // 仅在页面处于可视树中时 ActualThemeVariant 才是准确的；
-        // 非激活页面写入的旧主题条目会在页面重新加载（OnLoaded）后由主题消息校正。
+        // The application can publish a theme change before the page inherits it.
         if (message.Value is not null &&
-            Resources.ThemeDictionaries[ActualThemeVariant] is ResourceDictionary rd)
+            Application.Current?.ActualThemeVariant is { } theme &&
+            Resources.ThemeDictionaries.TryGetValue(theme, out var resources) &&
+            resources is ResourceDictionary rd)
         {
             rd[message.ResourceKey] = new ImmutableSolidColorBrush(message.Value.Value);
         }

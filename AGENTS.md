@@ -38,7 +38,7 @@ Per-set pattern (the "five pieces"): **submodule → generator → package → d
 4. **Generators fail fast.** Per-icon parse failures are collected, printed to
    stderr with a summary, and the process exits with code 1. Never swallow errors.
 5. **Central package versions only** — `Directory.Packages.props` (CPM).
-6. The demo intentionally overrides `Avalonia` to 12.1.1 via `demo/Directory.Build.targets`
+6. The demo intentionally overrides `Avalonia` to 12.2.0 via `demo/Directory.Build.targets`
    while `src` packages use 12.0.1. Do not "fix" this mismatch.
 
 ## Commands

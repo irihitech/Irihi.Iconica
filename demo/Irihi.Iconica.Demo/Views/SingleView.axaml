@@ -1,4 +1,5 @@
 <u:UrsaView xmlns="https://github.com/avaloniaui"
+            xmlns:semi="https://irihi.tech/semi"
             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
@@ -18,9 +19,9 @@
                 ItemsSource="{Binding PageNames}"
                 SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" />
             <Button Theme="{DynamicResource BorderlessButton}" Classes="Tertiary" Padding="8" Command="{Binding SaveDialogCommand}">
-                <iconpark:Export Width="16" Height="16" Mode="Fill" StrokeWidth="6" OuterStroke="{DynamicResource SemiGrey8}" />
+                <iconpark:Export Width="16" Height="16" Mode="Fill" StrokeWidth="6" OuterStroke="{DynamicResource {x:Static semi:PaletteKeys.Grey8}}" />
             </Button>
-            <u:ThemeToggleButton />
+            <u:ThemeToggleButton IsThreeState="True" />
         </StackPanel>
     </u:UrsaView.RightContent>
     <views:MainView />

@@ -1,19 +1,20 @@
 <ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:semi="https://irihi.tech/semi"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
     <ControlTheme x:Key="CategoryExpander" TargetType="Expander">
         <Setter Property="IsExpanded" Value="True" />
         <Setter Property="Template">
             <ControlTemplate TargetType="Expander">
-                <StackPanel Spacing="{DynamicResource SemiSpacingExtraTight}">
+                <StackPanel Spacing="{DynamicResource {x:Static semi:VariableKeys.SpacingExtraTight}}">
                     <ToggleSwitch
                         Name="ExpanderHeader"
                         Theme="{DynamicResource CategoryToggleSwitch}"
                         HorizontalAlignment="Left"
                         Content="{TemplateBinding Header}"
                         ContentTemplate="{TemplateBinding HeaderTemplate}"
-                        OnContent="{DynamicResource SemiIconSmallTriangleDown}"
-                        OffContent="{DynamicResource SemiIconSmallTriangleRight}"
-                        FontWeight="{DynamicResource SemiFontWeightBold}"
+                        OnContent="{DynamicResource {x:Static semi:IconKeys.SmallTriangleDown}}"
+                        OffContent="{DynamicResource {x:Static semi:IconKeys.SmallTriangleRight}}"
+                        FontWeight="{DynamicResource {x:Static semi:VariableKeys.FontWeightBold}}"
                         IsChecked="{TemplateBinding IsExpanded, Mode=TwoWay}"
                         IsEnabled="{TemplateBinding IsEnabled}" />
                     <ContentPresenter
@@ -27,7 +28,7 @@
     </ControlTheme>
 
     <ControlTheme x:Key="CategoryToggleSwitch" TargetType="ToggleSwitch">
-        <Setter Property="Foreground" Value="{DynamicResource SemiColorText2}" />
+        <Setter Property="Foreground" Value="{DynamicResource {x:Static semi:PaletteKeys.ColorText2}}" />
         <Setter Property="Background" Value="Transparent" />
         <Setter Property="Cursor" Value="Hand" />
 
