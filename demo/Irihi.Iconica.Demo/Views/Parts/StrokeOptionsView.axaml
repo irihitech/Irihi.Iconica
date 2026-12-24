@@ -20,69 +20,73 @@
     </UserControl.Styles>
     <StackPanel Spacing="10">
         <TextBlock Text="端点类型" />
-        <ListBox Classes="options" Theme="{DynamicResource ButtonRadioGroupListBox}" Margin="-3,0"
-                 SelectedValueBinding="{Binding Tag, x:DataType=ListBoxItem}"
-                 SelectedValue="{Binding Cap, Mode=TwoWay}" SelectionMode="AlwaysSelected">
-            <ListBox.ItemsPanel>
-                <ItemsPanelTemplate>
-                    <UniformGrid Columns="3" />
-                </ItemsPanelTemplate>
-            </ListBox.ItemsPanel>
-            <ListBoxItem Tag="{x:Static media:PenLineCap.Round}" ToolTip.Tip="Round">
-                <StackPanel>
-                    <Panel>
-                        <Path Data="M2 5 H16 A5 5 0 0 1 16 15 H2 Z" />
-                        <Path Data="M15 0 H17 V4 H15 Z M15 16 H17 V20 H15 Z" Opacity="0.65" />
-                    </Panel>
-                    <TextBlock Text="圆头" />
-                </StackPanel>
-            </ListBoxItem>
-            <ListBoxItem Tag="{x:Static media:PenLineCap.Square}" ToolTip.Tip="Square">
-                <StackPanel>
-                    <Panel>
-                        <Path Data="M2 5 H21 V15 H2 Z" />
-                        <Path Data="M15 0 H17 V4 H15 Z M15 16 H17 V20 H15 Z" Opacity="0.65" />
-                    </Panel>
-                    <TextBlock Text="方头" />
-                </StackPanel>
-            </ListBoxItem>
-            <ListBoxItem Tag="{x:Static media:PenLineCap.Flat}" ToolTip.Tip="Flat">
-                <StackPanel>
-                    <Panel>
-                        <Path Data="M2 5 H16 V15 H2 Z" />
-                        <Path Data="M15 0 H17 V4 H15 Z M15 16 H17 V20 H15 Z" Opacity="0.65" />
-                    </Panel>
-                    <TextBlock Text="平头" />
-                </StackPanel>
-            </ListBoxItem>
-        </ListBox>
+        <Border Classes="buttonGroup">
+            <ListBox AutoScrollToSelectedItem="False"
+                     SelectedValueBinding="{Binding Tag, x:DataType=ListBoxItem}"
+                     SelectedValue="{Binding Cap, Mode=TwoWay}" SelectionMode="AlwaysSelected">
+                <ListBox.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <UniformGrid Columns="3" />
+                    </ItemsPanelTemplate>
+                </ListBox.ItemsPanel>
+                <ListBoxItem Tag="{x:Static media:PenLineCap.Round}" ToolTip.Tip="Round">
+                    <StackPanel>
+                        <Panel>
+                            <Path Data="M2 5 H16 A5 5 0 0 1 16 15 H2 Z" />
+                            <Path Data="M15 0 H17 V4 H15 Z M15 16 H17 V20 H15 Z" Opacity="0.65" />
+                        </Panel>
+                        <TextBlock Text="圆头" />
+                    </StackPanel>
+                </ListBoxItem>
+                <ListBoxItem Tag="{x:Static media:PenLineCap.Square}" ToolTip.Tip="Square">
+                    <StackPanel>
+                        <Panel>
+                            <Path Data="M2 5 H21 V15 H2 Z" />
+                            <Path Data="M15 0 H17 V4 H15 Z M15 16 H17 V20 H15 Z" Opacity="0.65" />
+                        </Panel>
+                        <TextBlock Text="方头" />
+                    </StackPanel>
+                </ListBoxItem>
+                <ListBoxItem Tag="{x:Static media:PenLineCap.Flat}" ToolTip.Tip="Flat">
+                    <StackPanel>
+                        <Panel>
+                            <Path Data="M2 5 H16 V15 H2 Z" />
+                            <Path Data="M15 0 H17 V4 H15 Z M15 16 H17 V20 H15 Z" Opacity="0.65" />
+                        </Panel>
+                        <TextBlock Text="平头" />
+                    </StackPanel>
+                </ListBoxItem>
+            </ListBox>
+        </Border>
         <TextBlock Text="拐点类型" />
-        <ListBox Classes="options" Theme="{DynamicResource ButtonRadioGroupListBox}" Margin="-3,0"
-                 SelectedValueBinding="{Binding Tag, x:DataType=ListBoxItem}"
-                 SelectedValue="{Binding Join, Mode=TwoWay}" SelectionMode="AlwaysSelected">
-            <ListBox.ItemsPanel>
-                <ItemsPanelTemplate>
-                    <UniformGrid Columns="3" />
-                </ItemsPanelTemplate>
-            </ListBox.ItemsPanel>
-            <ListBoxItem Tag="{x:Static media:PenLineJoin.Round}" ToolTip.Tip="Round">
-                <StackPanel>
-                    <Path Data="M3 19 V11 A10 10 0 0 1 13 1 H21 V8 H10 V19 Z" />
-                    <TextBlock Text="圆角" />
-                </StackPanel>
-            </ListBoxItem>
-            <ListBoxItem Tag="{x:Static media:PenLineJoin.Miter}" ToolTip.Tip="Miter">
-                <StackPanel>
-                    <Path Data="M3 19 V1 H21 V8 H10 V19 Z" />
-                    <TextBlock Text="尖角" />
-                </StackPanel>
-            </ListBoxItem>
-            <ListBoxItem Tag="{x:Static media:PenLineJoin.Bevel}" ToolTip.Tip="Bevel">
-                <StackPanel>
-                    <Path Data="M3 19 V8 L10 1 H21 V8 H10 V19 Z" />
-                    <TextBlock Text="斜角" />
-                </StackPanel>
-            </ListBoxItem>
-        </ListBox>
+        <Border Classes="buttonGroup">
+            <ListBox AutoScrollToSelectedItem="False"
+                     SelectedValueBinding="{Binding Tag, x:DataType=ListBoxItem}"
+                     SelectedValue="{Binding Join, Mode=TwoWay}" SelectionMode="AlwaysSelected">
+                <ListBox.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <UniformGrid Columns="3" />
+                    </ItemsPanelTemplate>
+                </ListBox.ItemsPanel>
+                <ListBoxItem Tag="{x:Static media:PenLineJoin.Round}" ToolTip.Tip="Round">
+                    <StackPanel>
+                        <Path Data="M3 19 V11 A10 10 0 0 1 13 1 H21 V8 H10 V19 Z" />
+                        <TextBlock Text="圆角" />
+                    </StackPanel>
+                </ListBoxItem>
+                <ListBoxItem Tag="{x:Static media:PenLineJoin.Miter}" ToolTip.Tip="Miter">
+                    <StackPanel>
+                        <Path Data="M3 19 V1 H21 V8 H10 V19 Z" />
+                        <TextBlock Text="尖角" />
+                    </StackPanel>
+                </ListBoxItem>
+                <ListBoxItem Tag="{x:Static media:PenLineJoin.Bevel}" ToolTip.Tip="Bevel">
+                    <StackPanel>
+                        <Path Data="M3 19 V8 L10 1 H21 V8 H10 V19 Z" />
+                        <TextBlock Text="斜角" />
+                    </StackPanel>
+                </ListBoxItem>
+            </ListBox>
+        </Border>
     </StackPanel>
 </UserControl>

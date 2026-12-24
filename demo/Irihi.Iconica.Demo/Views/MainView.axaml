@@ -14,6 +14,12 @@
     mc:Ignorable="d">
     <UserControl.Resources>
         <ResourceDictionary>
+            <MenuFlyout x:Key="IconActions" Placement="BottomEdgeAlignedRight">
+                <MenuItem Header="复制 XAML" Click="OnCopyXaml" />
+                <MenuItem Header="复制类名" Click="OnCopyClass" />
+                <Separator />
+                <MenuItem Header="复制 SVG" Click="OnCopySvg" />
+            </MenuFlyout>
             <DataTemplate x:Key="LibraryTemplate" x:DataType="views:LibraryOption">
                 <StackPanel Orientation="Horizontal" Spacing="6">
                     <Image Source="{Binding Logo}" IsVisible="{Binding !IsSemi}" Width="18" Height="18" />
@@ -46,21 +52,29 @@
         <Style Selector="ColorPicker.swatch /template/ DropDownButton /template/ PathIcon#DropDownGlyph">
             <Setter Property="IsVisible" Value="False" />
         </Style>
-        <Style Selector="ListBox.options">
-            <Setter Property="AutoScrollToSelectedItem" Value="False" />
+        <Style Selector="Border.buttonGroup">
+            <Setter Property="Background" Value="{DynamicResource SemiColorFill0}" />
+            <Setter Property="CornerRadius" Value="7" />
+            <Setter Property="Padding" Value="3" />
         </Style>
-        <Style Selector="ListBox.options ListBoxItem">
-            <Setter Property="Height" Value="34" />
-            <Setter Property="VerticalContentAlignment" Value="Center" />
+        <Style Selector="Border.buttonGroup ListBox">
+            <Setter Property="Theme" Value="{DynamicResource ButtonRadioGroupListBox}" />
+        </Style>
+        <Style Selector="Border.buttonGroup ListBoxItem, Border.buttonGroup RadioButton">
+            <Setter Property="Margin" Value="0" />
+            <Setter Property="CornerRadius" Value="5" />
             <Setter Property="HorizontalContentAlignment" Value="Center" />
-            <Setter Property="Margin" Value="3" />
-            <Setter Property="Padding" Value="4,0" />
-            <Setter Property="BorderThickness" Value="1" />
-            <Setter Property="BorderBrush" Value="{DynamicResource SemiColorBorder}" />
+            <Setter Property="Padding" Value="4,5" />
         </Style>
-        <Style Selector="ListBox.options ListBoxItem:selected">
-            <Setter Property="BorderBrush" Value="{DynamicResource ButtonDefaultPrimaryForeground}" />
-            <Setter Property="Background" Value="{DynamicResource SemiColorPrimaryLight}" />
+        <Style Selector="Border.iconModes ListBoxItem">
+            <Setter Property="Padding" Value="4,9" />
+        </Style>
+        <Style Selector="Border.libraryGroup ListBoxItem">
+            <Setter Property="Padding" Value="14,5" />
+        </Style>
+        <Style Selector="Border.buttonGroup RadioButton">
+            <Setter Property="Theme" Value="{DynamicResource ButtonRadioButton}" />
+            <Setter Property="Padding" Value="10,5" />
         </Style>
         <Style Selector="ComboBox.libraries">
             <Setter Property="IsVisible" Value="False" />
@@ -79,17 +93,9 @@
         <Border Grid.RowSpan="2" Margin="-6,-34,-6,-6" IsHitTestVisible="False" Background="{DynamicResource GalleryBackdrop}" />
         <Border Theme="{DynamicResource CardBorder}" Margin="0" Padding="12,9">
             <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="14">
-                <Border Classes="libraryGroup" Background="{DynamicResource SemiColorFill0}" CornerRadius="7" Padding="3">
-                    <ListBox Theme="{DynamicResource ButtonRadioGroupListBox}" ItemsSource="{x:Static views:LibraryOption.All}" ItemTemplate="{StaticResource LibraryTemplate}"
-                             SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" SelectionMode="AlwaysSelected">
-                        <ListBox.Styles>
-                            <Style Selector="ListBoxItem">
-                                <Setter Property="Margin" Value="0" />
-                                <Setter Property="Padding" Value="14,5" />
-                                <Setter Property="CornerRadius" Value="5" />
-                            </Style>
-                        </ListBox.Styles>
-                    </ListBox>
+                <Border Classes="buttonGroup libraryGroup">
+                    <ListBox ItemsSource="{x:Static views:LibraryOption.All}" ItemTemplate="{StaticResource LibraryTemplate}"
+                             SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" SelectionMode="AlwaysSelected" />
                 </Border>
                 <ComboBox Classes="libraries" MinWidth="136" ItemsSource="{x:Static views:LibraryOption.All}" ItemTemplate="{StaticResource LibraryTemplate}"
                           SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" />
@@ -99,16 +105,8 @@
                         <icons:Search Width="16" Height="16" />
                     </TextBox.InnerLeftContent>
                 </TextBox>
-                <Border Grid.Column="2" Background="{DynamicResource SemiColorFill0}" CornerRadius="7" Padding="3">
+                <Border Grid.Column="2" Classes="buttonGroup">
                     <StackPanel Orientation="Horizontal" Spacing="2">
-                        <StackPanel.Styles>
-                            <Style Selector="RadioButton">
-                                <Setter Property="Theme" Value="{DynamicResource ButtonRadioButton}" />
-                                <Setter Property="Margin" Value="0" />
-                                <Setter Property="Padding" Value="10,5" />
-                                <Setter Property="CornerRadius" Value="5" />
-                            </Style>
-                        </StackPanel.Styles>
                         <RadioButton IsChecked="{Binding ListMode, Mode=TwoWay}" ToolTip.Tip="列表" AutomationProperties.Name="列表">
                             <icons:List Width="18" Height="18" />
                         </RadioButton>

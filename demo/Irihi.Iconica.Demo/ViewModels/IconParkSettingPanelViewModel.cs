@@ -199,9 +199,7 @@ public partial class IconParkSettingPanelViewModel : ObservableObject, IExportSe
 
     #region IExportSettings
 
-    public string XmlNamespace => "https://irihi.tech/iconica/iconpark";
     public string ElementPrefix => "iconpark";
-    public string StyleSelector => "iconpark|IconParkBase";
     public StrokeOptions Stroke { get; } = new();
     public string Mode => SelectedMode.ToString();
 

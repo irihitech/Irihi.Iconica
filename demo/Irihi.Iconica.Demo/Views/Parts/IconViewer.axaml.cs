@@ -4,7 +4,6 @@ using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.Primitives;
 using Avalonia.Interactivity;
-using Avalonia.VisualTree;
 using Avalonia.Threading;
 using Irihi.Iconica.Demo.ViewModels;
 
@@ -107,10 +106,6 @@ public partial class IconViewer : UserControl
             if (change.NewValue is IconViewerViewModel current) current.PropertyChanged += OnViewerChanged;
         }
     }
-
-    private void OnCopy(object? sender, RoutedEventArgs e) => this.FindAncestorOfType<MainView>()?.CopyIcon();
-
-    private void OnCopyName(object? sender, RoutedEventArgs e) => this.FindAncestorOfType<MainView>()?.CopyIcon(true);
 
     private void OnViewerChanged(object? sender, PropertyChangedEventArgs e)
     {

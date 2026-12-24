@@ -1,5 +1,4 @@
 using System;
-using System.Threading.Tasks;
 using Avalonia.Media.Imaging;
 using Avalonia.Platform;
 using Avalonia;
@@ -66,26 +65,34 @@ public partial class MainView : UserControl
         }
     }
 
-    internal async void CopyIcon(bool nameOnly = false)
-    {
-        if (DataContext is not MainWindowViewModel vm || vm.Viewer.Detail.IconInfo is not { } icon) return;
-        var text = nameOnly ? icon.ClassName : vm.CreateExport().ClipboardMarkup(ActualThemeVariant == ThemeVariant.Dark);
-        if (text != null) await CopyTextAsync(this, Toasts, text, nameOnly ? "已复制类名" : "已复制 XAML");
-    }
+    private enum CopyFormat { Xaml, ClassName, Svg }
 
-    internal static async Task CopyTextAsync(Control source, WindowToastManager toasts, string text, string message)
+    private void OnCopyXaml(object? sender, RoutedEventArgs e) => CopyIcon(CopyFormat.Xaml);
+    private void OnCopyClass(object? sender, RoutedEventArgs e) => CopyIcon(CopyFormat.ClassName);
+    private void OnCopySvg(object? sender, RoutedEventArgs e) => CopyIcon(CopyFormat.Svg);
+
+    private async void CopyIcon(CopyFormat format)
     {
+        if (DataContext is not MainWindowViewModel vm || vm.CurrentIcon is not { } icon) return;
         try
         {
-            var clipboard = TopLevel.GetTopLevel(source)?.Clipboard ?? throw new InvalidOperationException();
+            if (vm.CurrentConfiguration(ActualThemeVariant == ThemeVariant.Dark) is not { } config) return;
+            var (text, label) = format switch
+            {
+                CopyFormat.Xaml => (config.ToXaml(), "XAML"),
+                CopyFormat.ClassName => (config.ClassName, "类名"),
+                CopyFormat.Svg => (await IconRenderer.RenderAsync(config, icon.Creator?.Invoke() ?? throw new InvalidOperationException()), "SVG"),
+                _ => throw new ArgumentOutOfRangeException(nameof(format))
+            };
+            var clipboard = TopLevel.GetTopLevel(this)?.Clipboard ?? throw new InvalidOperationException();
             await clipboard.SetTextAsync(text);
-            toasts.Show(new Toast(message,
+            Toasts.Show(new Toast($"已复制 {label}",
                 NotificationType.Success, TimeSpan.FromSeconds(1.5), showClose: false));
         }
         catch (Exception ex)
         {
             System.Diagnostics.Debug.WriteLine(ex);
-            toasts.Show(new Toast("复制失败，请检查剪贴板权限", NotificationType.Error));
+            Toasts.Show(new Toast("复制失败", NotificationType.Error));
         }
     }
 }

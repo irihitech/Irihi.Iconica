@@ -56,9 +56,9 @@
                 <TextBlock FontSize="18" FontWeight="SemiBold" Text="{Binding IconInfo.Title}" TextWrapping="Wrap" />
                 <SelectableTextBlock IsVisible="{Binding IconInfo.HasDistinctClassName}" Opacity="0.75" Text="{Binding IconInfo.ClassName}" TextWrapping="Wrap" />
             </StackPanel>
-            <Button Grid.Column="1" Click="OnCopyName" Theme="{DynamicResource GlyphButton}"
-                    Width="30" Height="32" ToolTip.Tip="复制类名" AutomationProperties.Name="复制类名">
-                <semiicon:Copy Width="17" Height="17" />
+            <Button Name="MoreActions" Grid.Column="1" Theme="{DynamicResource GlyphButton}" Width="32" Height="32"
+                    ToolTip.Tip="复制" AutomationProperties.Name="复制" Flyout="{DynamicResource IconActions}">
+                <semiicon:More Width="20" Height="20" />
             </Button>
             <Button Grid.Column="2" Click="OnTogglePicked" Theme="{DynamicResource GlyphButton}"
                     Width="32" Height="32" ToolTip.Tip="加入 / 移出已选" AutomationProperties.Name="加入 / 移出已选">
@@ -82,15 +82,5 @@
                 </DataTemplate>
             </ItemsControl.ItemTemplate>
         </ItemsControl>
-        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="6">
-            <Button HorizontalAlignment="Stretch" Theme="{DynamicResource SolidButton}" Click="OnCopy">
-                <StackPanel Orientation="Horizontal" Spacing="6">
-                    <semiicon:Copy Width="16" Height="16" />
-                    <TextBlock Text="复制 XAML" VerticalAlignment="Center" />
-                </StackPanel>
-            </Button>
-            <Button Grid.Column="1" Name="ShowCode" Content="代码与样式"
-                    Command="{Binding $parent[views:MainView].((viewModels:MainWindowViewModel)DataContext).SaveDialogCommand}" />
-        </Grid>
     </StackPanel>
 </UserControl>

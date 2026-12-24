@@ -36,19 +36,21 @@
         <Separator />
         <StackPanel Spacing="6">
             <TextBlock Text="图标风格" />
-            <ListBox Classes="options" Theme="{DynamicResource ButtonRadioGroupListBox}" Margin="-3,0"
-                     ItemsSource="{Binding Modes}" SelectedItem="{Binding SelectedMode, Mode=TwoWay}" SelectionMode="AlwaysSelected">
-                <ListBox.ItemsPanel>
-                    <ItemsPanelTemplate>
-                        <UniformGrid Columns="2" />
-                    </ItemsPanelTemplate>
-                </ListBox.ItemsPanel>
-                <ListBox.ItemTemplate>
-                    <DataTemplate>
-                        <TextBlock VerticalAlignment="Center" Text="{Binding Converter={StaticResource ModeLabel}}" />
-                    </DataTemplate>
-                </ListBox.ItemTemplate>
-            </ListBox>
+            <Border Classes="buttonGroup iconModes">
+                <ListBox AutoScrollToSelectedItem="False"
+                         ItemsSource="{Binding Modes}" SelectedItem="{Binding SelectedMode, Mode=TwoWay}" SelectionMode="AlwaysSelected">
+                    <ListBox.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <UniformGrid Columns="2" />
+                        </ItemsPanelTemplate>
+                    </ListBox.ItemsPanel>
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock VerticalAlignment="Center" Text="{Binding Converter={StaticResource ModeLabel}}" />
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </Border>
         </StackPanel>
         <UniformGrid Columns="2" Margin="-6,0">
             <StackPanel Margin="6,4" Spacing="5">

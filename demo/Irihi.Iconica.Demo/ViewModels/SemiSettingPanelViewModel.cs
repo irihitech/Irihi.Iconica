@@ -112,9 +112,7 @@ public partial class SemiSettingPanelViewModel : ObservableObject, IExportSettin
 
     #region IExportSettings
 
-    public string XmlNamespace => "https://irihi.tech/iconica/semi";
     public string ElementPrefix => "semiicon";
-    public string StyleSelector => "semiicon|SemiIconBase";
     public string Mode => string.Empty;
 
     public IReadOnlyList<ExportColor> ExportColors =>

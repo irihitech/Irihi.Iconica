@@ -1,9 +1,4 @@
-using System.Threading.Tasks;
-using System.Windows.Input;
 using CommunityToolkit.Mvvm.ComponentModel;
-using CommunityToolkit.Mvvm.Input;
-using Irihi.Iconica.Demo.Views;
-using Ursa.Controls;
 
 namespace Irihi.Iconica.Demo.ViewModels;
 
@@ -41,26 +36,14 @@ public partial class MainWindowViewModel : ObservableObject
         SemiPageVisible = value == 2;
     }
 
-    public ExportViewModel CreateExport()
+    private IExportSettings GallerySettings => SelectedTabIndex switch
     {
-        IExportSettings settings = SelectedTabIndex switch
-        {
-            0 => IconParkPage.SettingPanel,
-            1 => TDesignPage.SettingPanel,
-            _ => SemiPage.SettingPanel,
-        };
-        return new ExportViewModel(settings, Viewer.Detail.IconInfo);
-    }
+        0 => IconParkPage.SettingPanel,
+        1 => TDesignPage.SettingPanel,
+        _ => SemiPage.SettingPanel,
+    };
 
-    [RelayCommand]
-    private async Task OnSaveDialogAsync()
-    {
-        var vm = CreateExport();
-        await OverlayDialog.ShowStandardAsync<ExportView, ExportViewModel>(vm,
-            options: new OverlayDialogOptions
-            {
-                Title = "代码与样式",
-                Buttons = DialogButton.None
-            });
-    }
+    public Models.IconInfo? CurrentIcon => Viewer.Detail.IconInfo;
+    public IconConfiguration? CurrentConfiguration(bool dark) =>
+        CurrentIcon is { } icon ? IconConfiguration.Capture(GallerySettings, icon, dark) : null;
 }

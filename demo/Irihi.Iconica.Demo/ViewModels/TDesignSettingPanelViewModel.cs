@@ -171,9 +171,7 @@ public partial class TDesignSettingPanelViewModel : ObservableObject, IExportSet
 
     #region IExportSettings
 
-    public string XmlNamespace => "https://irihi.tech/iconica/tdesign";
     public string ElementPrefix => "tdicon";
-    public string StyleSelector => "tdicon|TDesignIconBase";
     public StrokeOptions Stroke { get; } = new();
     public string Mode => SelectedMode.ToString();
 
