@@ -12,6 +12,7 @@
     xmlns:u="https://irihi.tech/ursa"
     xmlns:viewModels="clr-namespace:Irihi.Iconica.Demo.ViewModels"
     xmlns:views="clr-namespace:Irihi.Iconica.Demo.Views"
+    xmlns:controls="using:Irihi.Iconica.Demo.Controls"
     Name="root"
     ListMode="{Binding $parent[views:MainView].((viewModels:MainWindowViewModel)DataContext).ListMode}"
     d:DesignHeight="450"
@@ -166,7 +167,7 @@
                                                 u:Anchor.Id="{Binding Category}"
                                                 Text="{Binding CategoryDisplay}" />
                                         </Expander.Header>
-                                        <views:CategoryItems Icons="{Binding Items}" Columns="{Binding #root.ColumnCount}"
+                                        <controls:CategoryItems Icons="{Binding Items}" Columns="{Binding #root.ColumnCount}"
                                                              CellHeight="{Binding #root.CellHeight}">
                                             <ItemsControl.ItemsPanel>
                                                 <ItemsPanelTemplate>
@@ -180,7 +181,7 @@
                                                     <views:IconBriefView Classes.list="{Binding #root.ListMode}" />
                                                 </DataTemplate>
                                             </ItemsControl.ItemTemplate>
-                                        </views:CategoryItems>
+                                        </controls:CategoryItems>
                                     </Expander>
                                 </StackPanel>
                             </DataTemplate>
