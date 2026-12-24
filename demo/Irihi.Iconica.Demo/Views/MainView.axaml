@@ -18,7 +18,7 @@
                 <StackPanel Orientation="Horizontal" Spacing="6">
                     <Image Source="{Binding Logo}" IsVisible="{Binding !IsSemi}" Width="18" Height="18" />
                     <icons:SemiLogo IsVisible="{Binding IsSemi}" Width="18" Height="18"
-                                    Primary="{DynamicResource ButtonDefaultPrimaryForeground}" />
+                                    Primary="{DynamicResource SemiColorText0}" />
                     <TextBlock Text="{Binding Name}" VerticalAlignment="Center" />
                 </StackPanel>
             </DataTemplate>

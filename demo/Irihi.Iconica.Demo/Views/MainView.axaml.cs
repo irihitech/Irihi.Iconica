@@ -21,7 +21,7 @@ public record LibraryOption(string Name, Bitmap? Logo)
     public bool IsSemi => Name == "Semi";
 
     public static LibraryOption[] All { get; } =
-        [Load("IconPark", "png"), Load("TDesign", "ico"), new("Semi", null)];
+        [Load("IconPark", "ico"), Load("TDesign", "ico"), new("Semi", null)];
 
     private static LibraryOption Load(string name, string extension)
     {
