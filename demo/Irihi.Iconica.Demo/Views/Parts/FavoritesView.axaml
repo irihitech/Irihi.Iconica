@@ -4,7 +4,9 @@
              xmlns:vm="using:Irihi.Iconica.Demo.ViewModels"
              xmlns:views="using:Irihi.Iconica.Demo.Views"
              xmlns:icons="https://irihi.tech/iconica/semi"
-             x:DataType="vm:MainWindowViewModel">
+             x:DataType="vm:MainWindowViewModel"
+             Name="root"
+             ListMode="{Binding ListMode}">
     <UserControl.Styles>
         <Style Selector="ListBox.favorites ListBoxItem">
             <Setter Property="Margin" Value="5" />
@@ -52,8 +54,9 @@
             <TextBlock Text="没有匹配的收藏图标" HorizontalAlignment="Center" VerticalAlignment="Center" Opacity="0.65" />
         </Border>
         <Grid ColumnDefinitions="*,356" ColumnSpacing="8" IsVisible="{Binding HasResults}">
-            <Border Theme="{DynamicResource CardBorder}" Margin="0" Padding="12">
-                <Grid RowDefinitions="Auto,*" RowSpacing="6" Name="FavoritesArea">
+            <Border Theme="{DynamicResource CardBorder}" Margin="0" Padding="12" Name="FavoritesCard">
+                <Grid RowDefinitions="Auto,*" RowSpacing="6" Name="FavoritesArea" Width="{Binding #root.GalleryWidth}"
+                      HorizontalAlignment="Center">
                     <StackPanel Orientation="Horizontal" Spacing="12" Margin="6,0">
                         <TextBlock Text="我的收藏" VerticalAlignment="Center" FontWeight="SemiBold" FontSize="16" />
                         <Button Classes="Tertiary" Command="{Binding ClearFavoritesCommand}">
@@ -63,7 +66,9 @@
                         </StackPanel>
 </Button>
                     </StackPanel>
-                    <ListBox Grid.Row="1" Classes="favorites" Classes.list="{Binding ListMode}" Background="Transparent"
+                    <ScrollViewer Grid.Row="1" Name="FavoritesScroller">
+                    <ListBox Classes="favorites" Classes.list="{Binding #root.ListMode}" Background="Transparent" Margin="0,0,0,10"
+                             ScrollViewer.VerticalScrollBarVisibility="Disabled"
                              Classes.compact="{Binding #FavoritesArea.Bounds.Width, Converter={x:Static views:FavoritesView.IsCompact}}"
                              ItemsSource="{Binding FilteredFavorites}" SelectedItem="{Binding ActiveFavorite, Mode=TwoWay}"
                              ScrollViewer.HorizontalScrollBarVisibility="Disabled">
@@ -83,6 +88,7 @@
                             </DataTemplate>
                         </ListBox.ItemTemplate>
                     </ListBox>
+                    </ScrollViewer>
                 </Grid>
             </Border>
             <Grid Grid.Column="1" RowDefinitions="Auto,*" RowSpacing="8">
