@@ -15,6 +15,7 @@
             <Image Width="20" Height="20" Source="{DynamicResource TitleLogo}" />
             <TextBlock Text="ICONICA" FontSize="15" FontWeight="SemiBold" VerticalAlignment="Center" />
             <TextBlock Text="灵活多变的 Avalonia 自绘图标库" FontSize="12" Opacity="0.7" VerticalAlignment="Center" />
+            <Label Classes="Green" Theme="{StaticResource TagLabel}" Content="AOT 兼容" VerticalAlignment="Center" />
         </StackPanel>
     </u:UrsaView.LeftContent>
     <u:UrsaView.RightContent>
