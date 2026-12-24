@@ -98,7 +98,8 @@ void ProcessFile(string svgFile, bool isLab)
         }
 
         var categoryCn = isLab ? "Lab" : categoryChinese.GetValueOrDefault(categoryEn, categoryEn);
-        var title = SplitCamelCase(className.TrimStart('_'));
+        // Titles stay as written (LikeHeart); splitting them reads as two names.
+        var title = className.TrimStart('_');
 
         iconsInfo.Add(new IconInfo
         {
@@ -108,7 +109,7 @@ void ProcessFile(string svgFile, bool isLab)
             Category = categoryEn,
             CategoryCN = categoryCn,
             Title = title,
-            Keywords = [stem, className, title],
+            Keywords = new[] { stem, className, title }.Distinct().ToList(),
         });
     }
     catch (Exception e)
@@ -621,8 +622,6 @@ static string ToPascalCase(string name)
     if (char.IsDigit(sb[0])) sb.Insert(0, '_');
     return sb.ToString();
 }
-
-static string SplitCamelCase(string name) => Regex.Replace(name, "(?<=[a-z0-9])([A-Z])", " $1");
 
 static string Format(double value) => value.ToString("0.########", CultureInfo.InvariantCulture);
 

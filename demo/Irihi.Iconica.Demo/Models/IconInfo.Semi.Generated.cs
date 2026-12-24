@@ -27,9 +27,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "AbsoluteStroked",
             Name = "absolute_stroked",
-            Title = "Absolute Stroked",
+            Title = "AbsoluteStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.AbsoluteStroked(),
-            Keywords = ["absolute_stroked", "AbsoluteStroked", "Absolute Stroked", "absolute_stroked", "AbsoluteStroked"],
+            Keywords = ["absolute_stroked", "AbsoluteStroked", "absolute_stroked", "AbsoluteStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AbsoluteStroked)
         },
         new IconInfo()
@@ -40,7 +40,7 @@ public partial class IconInfo
             Name = "activity",
             Title = "Activity",
             Creator = () => new Irihi.Iconica.Semi.Icons.Activity(),
-            Keywords = ["activity", "Activity", "Activity", "activity", "Activity"],
+            Keywords = ["activity", "Activity", "activity", "Activity"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Activity)
         },
         new IconInfo()
@@ -49,9 +49,9 @@ public partial class IconInfo
             CategoryChinese = "单色",
             ClassName = "AIBellLevel1",
             Name = "ai_bell_level_1",
-            Title = "AIBell Level1",
+            Title = "AIBellLevel1",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIBellLevel1(),
-            Keywords = ["ai_bell_level_1", "AIBellLevel1", "AIBell Level1", "ai_bell_level_1", "AIBellLevel1"],
+            Keywords = ["ai_bell_level_1", "AIBellLevel1", "ai_bell_level_1", "AIBellLevel1"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIBellLevel1)
         },
         new IconInfo()
@@ -60,9 +60,9 @@ public partial class IconInfo
             CategoryChinese = "双色",
             ClassName = "AIBellLevel2",
             Name = "ai_bell_level_2",
-            Title = "AIBell Level2",
+            Title = "AIBellLevel2",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIBellLevel2(),
-            Keywords = ["ai_bell_level_2", "AIBellLevel2", "AIBell Level2", "ai_bell_level_2", "AIBellLevel2"],
+            Keywords = ["ai_bell_level_2", "AIBellLevel2", "ai_bell_level_2", "AIBellLevel2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIBellLevel2)
         },
         new IconInfo()
@@ -71,9 +71,9 @@ public partial class IconInfo
             CategoryChinese = "多色",
             ClassName = "AIBellLevel3",
             Name = "ai_bell_level_3",
-            Title = "AIBell Level3",
+            Title = "AIBellLevel3",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIBellLevel3(),
-            Keywords = ["ai_bell_level_3", "AIBellLevel3", "AIBell Level3", "ai_bell_level_3", "AIBellLevel3"],
+            Keywords = ["ai_bell_level_3", "AIBellLevel3", "ai_bell_level_3", "AIBellLevel3"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIBellLevel3)
         },
         new IconInfo()
@@ -82,9 +82,9 @@ public partial class IconInfo
             CategoryChinese = "单色",
             ClassName = "AIEditLevel1",
             Name = "ai_edit_level_1",
-            Title = "AIEdit Level1",
+            Title = "AIEditLevel1",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIEditLevel1(),
-            Keywords = ["ai_edit_level_1", "AIEditLevel1", "AIEdit Level1", "ai_edit_level_1", "AIEditLevel1"],
+            Keywords = ["ai_edit_level_1", "AIEditLevel1", "ai_edit_level_1", "AIEditLevel1"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIEditLevel1)
         },
         new IconInfo()
@@ -93,9 +93,9 @@ public partial class IconInfo
             CategoryChinese = "双色",
             ClassName = "AIEditLevel2",
             Name = "ai_edit_level_2",
-            Title = "AIEdit Level2",
+            Title = "AIEditLevel2",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIEditLevel2(),
-            Keywords = ["ai_edit_level_2", "AIEditLevel2", "AIEdit Level2", "ai_edit_level_2", "AIEditLevel2"],
+            Keywords = ["ai_edit_level_2", "AIEditLevel2", "ai_edit_level_2", "AIEditLevel2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIEditLevel2)
         },
         new IconInfo()
@@ -104,9 +104,9 @@ public partial class IconInfo
             CategoryChinese = "多色",
             ClassName = "AIEditLevel3",
             Name = "ai_edit_level_3",
-            Title = "AIEdit Level3",
+            Title = "AIEditLevel3",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIEditLevel3(),
-            Keywords = ["ai_edit_level_3", "AIEditLevel3", "AIEdit Level3", "ai_edit_level_3", "AIEditLevel3"],
+            Keywords = ["ai_edit_level_3", "AIEditLevel3", "ai_edit_level_3", "AIEditLevel3"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIEditLevel3)
         },
         new IconInfo()
@@ -115,9 +115,9 @@ public partial class IconInfo
             CategoryChinese = "单色",
             ClassName = "AIFileLevel1",
             Name = "ai_file_level_1",
-            Title = "AIFile Level1",
+            Title = "AIFileLevel1",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIFileLevel1(),
-            Keywords = ["ai_file_level_1", "AIFileLevel1", "AIFile Level1", "ai_file_level_1", "AIFileLevel1"],
+            Keywords = ["ai_file_level_1", "AIFileLevel1", "ai_file_level_1", "AIFileLevel1"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIFileLevel1)
         },
         new IconInfo()
@@ -126,9 +126,9 @@ public partial class IconInfo
             CategoryChinese = "双色",
             ClassName = "AIFileLevel2",
             Name = "ai_file_level_2",
-            Title = "AIFile Level2",
+            Title = "AIFileLevel2",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIFileLevel2(),
-            Keywords = ["ai_file_level_2", "AIFileLevel2", "AIFile Level2", "ai_file_level_2", "AIFileLevel2"],
+            Keywords = ["ai_file_level_2", "AIFileLevel2", "ai_file_level_2", "AIFileLevel2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIFileLevel2)
         },
         new IconInfo()
@@ -137,9 +137,9 @@ public partial class IconInfo
             CategoryChinese = "多色",
             ClassName = "AIFileLevel3",
             Name = "ai_file_level_3",
-            Title = "AIFile Level3",
+            Title = "AIFileLevel3",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIFileLevel3(),
-            Keywords = ["ai_file_level_3", "AIFileLevel3", "AIFile Level3", "ai_file_level_3", "AIFileLevel3"],
+            Keywords = ["ai_file_level_3", "AIFileLevel3", "ai_file_level_3", "AIFileLevel3"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIFileLevel3)
         },
         new IconInfo()
@@ -148,9 +148,9 @@ public partial class IconInfo
             CategoryChinese = "单色",
             ClassName = "AIFilledLevel1",
             Name = "ai_filled_level_1",
-            Title = "AIFilled Level1",
+            Title = "AIFilledLevel1",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIFilledLevel1(),
-            Keywords = ["ai_filled_level_1", "AIFilledLevel1", "AIFilled Level1", "ai_filled_level_1", "AIFilledLevel1"],
+            Keywords = ["ai_filled_level_1", "AIFilledLevel1", "ai_filled_level_1", "AIFilledLevel1"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIFilledLevel1)
         },
         new IconInfo()
@@ -159,9 +159,9 @@ public partial class IconInfo
             CategoryChinese = "双色",
             ClassName = "AIFilledLevel2",
             Name = "ai_filled_level_2",
-            Title = "AIFilled Level2",
+            Title = "AIFilledLevel2",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIFilledLevel2(),
-            Keywords = ["ai_filled_level_2", "AIFilledLevel2", "AIFilled Level2", "ai_filled_level_2", "AIFilledLevel2"],
+            Keywords = ["ai_filled_level_2", "AIFilledLevel2", "ai_filled_level_2", "AIFilledLevel2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIFilledLevel2)
         },
         new IconInfo()
@@ -170,9 +170,9 @@ public partial class IconInfo
             CategoryChinese = "多色",
             ClassName = "AIFilledLevel3",
             Name = "ai_filled_level_3",
-            Title = "AIFilled Level3",
+            Title = "AIFilledLevel3",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIFilledLevel3(),
-            Keywords = ["ai_filled_level_3", "AIFilledLevel3", "AIFilled Level3", "ai_filled_level_3", "AIFilledLevel3"],
+            Keywords = ["ai_filled_level_3", "AIFilledLevel3", "ai_filled_level_3", "AIFilledLevel3"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIFilledLevel3)
         },
         new IconInfo()
@@ -181,9 +181,9 @@ public partial class IconInfo
             CategoryChinese = "单色",
             ClassName = "AIImageLevel1",
             Name = "ai_image_level_1",
-            Title = "AIImage Level1",
+            Title = "AIImageLevel1",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIImageLevel1(),
-            Keywords = ["ai_image_level_1", "AIImageLevel1", "AIImage Level1", "ai_image_level_1", "AIImageLevel1"],
+            Keywords = ["ai_image_level_1", "AIImageLevel1", "ai_image_level_1", "AIImageLevel1"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIImageLevel1)
         },
         new IconInfo()
@@ -192,9 +192,9 @@ public partial class IconInfo
             CategoryChinese = "双色",
             ClassName = "AIImageLevel2",
             Name = "ai_image_level_2",
-            Title = "AIImage Level2",
+            Title = "AIImageLevel2",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIImageLevel2(),
-            Keywords = ["ai_image_level_2", "AIImageLevel2", "AIImage Level2", "ai_image_level_2", "AIImageLevel2"],
+            Keywords = ["ai_image_level_2", "AIImageLevel2", "ai_image_level_2", "AIImageLevel2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIImageLevel2)
         },
         new IconInfo()
@@ -203,9 +203,9 @@ public partial class IconInfo
             CategoryChinese = "多色",
             ClassName = "AIImageLevel3",
             Name = "ai_image_level_3",
-            Title = "AIImage Level3",
+            Title = "AIImageLevel3",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIImageLevel3(),
-            Keywords = ["ai_image_level_3", "AIImageLevel3", "AIImage Level3", "ai_image_level_3", "AIImageLevel3"],
+            Keywords = ["ai_image_level_3", "AIImageLevel3", "ai_image_level_3", "AIImageLevel3"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIImageLevel3)
         },
         new IconInfo()
@@ -216,7 +216,7 @@ public partial class IconInfo
             Name = "ai_loading",
             Title = "AILoading",
             Creator = () => new Irihi.Iconica.Semi.Icons.AILoading(),
-            Keywords = ["ai_loading", "AILoading", "AILoading", "ai_loading", "AILoading"],
+            Keywords = ["ai_loading", "AILoading", "ai_loading", "AILoading"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AILoading)
         },
         new IconInfo()
@@ -225,9 +225,9 @@ public partial class IconInfo
             CategoryChinese = "单色",
             ClassName = "AISearchLevel1",
             Name = "ai_search_level_1",
-            Title = "AISearch Level1",
+            Title = "AISearchLevel1",
             Creator = () => new Irihi.Iconica.Semi.Icons.AISearchLevel1(),
-            Keywords = ["ai_search_level_1", "AISearchLevel1", "AISearch Level1", "ai_search_level_1", "AISearchLevel1"],
+            Keywords = ["ai_search_level_1", "AISearchLevel1", "ai_search_level_1", "AISearchLevel1"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AISearchLevel1)
         },
         new IconInfo()
@@ -236,9 +236,9 @@ public partial class IconInfo
             CategoryChinese = "双色",
             ClassName = "AISearchLevel2",
             Name = "ai_search_level_2",
-            Title = "AISearch Level2",
+            Title = "AISearchLevel2",
             Creator = () => new Irihi.Iconica.Semi.Icons.AISearchLevel2(),
-            Keywords = ["ai_search_level_2", "AISearchLevel2", "AISearch Level2", "ai_search_level_2", "AISearchLevel2"],
+            Keywords = ["ai_search_level_2", "AISearchLevel2", "ai_search_level_2", "AISearchLevel2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AISearchLevel2)
         },
         new IconInfo()
@@ -247,9 +247,9 @@ public partial class IconInfo
             CategoryChinese = "多色",
             ClassName = "AISearchLevel3",
             Name = "ai_search_level_3",
-            Title = "AISearch Level3",
+            Title = "AISearchLevel3",
             Creator = () => new Irihi.Iconica.Semi.Icons.AISearchLevel3(),
-            Keywords = ["ai_search_level_3", "AISearchLevel3", "AISearch Level3", "ai_search_level_3", "AISearchLevel3"],
+            Keywords = ["ai_search_level_3", "AISearchLevel3", "ai_search_level_3", "AISearchLevel3"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AISearchLevel3)
         },
         new IconInfo()
@@ -258,9 +258,9 @@ public partial class IconInfo
             CategoryChinese = "单色",
             ClassName = "AIStrokedLevel1",
             Name = "ai_stroked_level_1",
-            Title = "AIStroked Level1",
+            Title = "AIStrokedLevel1",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIStrokedLevel1(),
-            Keywords = ["ai_stroked_level_1", "AIStrokedLevel1", "AIStroked Level1", "ai_stroked_level_1", "AIStrokedLevel1"],
+            Keywords = ["ai_stroked_level_1", "AIStrokedLevel1", "ai_stroked_level_1", "AIStrokedLevel1"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIStrokedLevel1)
         },
         new IconInfo()
@@ -269,9 +269,9 @@ public partial class IconInfo
             CategoryChinese = "双色",
             ClassName = "AIStrokedLevel2",
             Name = "ai_stroked_level_2",
-            Title = "AIStroked Level2",
+            Title = "AIStrokedLevel2",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIStrokedLevel2(),
-            Keywords = ["ai_stroked_level_2", "AIStrokedLevel2", "AIStroked Level2", "ai_stroked_level_2", "AIStrokedLevel2"],
+            Keywords = ["ai_stroked_level_2", "AIStrokedLevel2", "ai_stroked_level_2", "AIStrokedLevel2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIStrokedLevel2)
         },
         new IconInfo()
@@ -280,9 +280,9 @@ public partial class IconInfo
             CategoryChinese = "多色",
             ClassName = "AIStrokedLevel3",
             Name = "ai_stroked_level_3",
-            Title = "AIStroked Level3",
+            Title = "AIStrokedLevel3",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIStrokedLevel3(),
-            Keywords = ["ai_stroked_level_3", "AIStrokedLevel3", "AIStroked Level3", "ai_stroked_level_3", "AIStrokedLevel3"],
+            Keywords = ["ai_stroked_level_3", "AIStrokedLevel3", "ai_stroked_level_3", "AIStrokedLevel3"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIStrokedLevel3)
         },
         new IconInfo()
@@ -291,9 +291,9 @@ public partial class IconInfo
             CategoryChinese = "单色",
             ClassName = "AIWandLevel1",
             Name = "ai_wand_level_1",
-            Title = "AIWand Level1",
+            Title = "AIWandLevel1",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIWandLevel1(),
-            Keywords = ["ai_wand_level_1", "AIWandLevel1", "AIWand Level1", "ai_wand_level_1", "AIWandLevel1"],
+            Keywords = ["ai_wand_level_1", "AIWandLevel1", "ai_wand_level_1", "AIWandLevel1"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIWandLevel1)
         },
         new IconInfo()
@@ -302,9 +302,9 @@ public partial class IconInfo
             CategoryChinese = "双色",
             ClassName = "AIWandLevel2",
             Name = "ai_wand_level_2",
-            Title = "AIWand Level2",
+            Title = "AIWandLevel2",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIWandLevel2(),
-            Keywords = ["ai_wand_level_2", "AIWandLevel2", "AIWand Level2", "ai_wand_level_2", "AIWandLevel2"],
+            Keywords = ["ai_wand_level_2", "AIWandLevel2", "ai_wand_level_2", "AIWandLevel2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIWandLevel2)
         },
         new IconInfo()
@@ -313,9 +313,9 @@ public partial class IconInfo
             CategoryChinese = "多色",
             ClassName = "AIWandLevel3",
             Name = "ai_wand_level_3",
-            Title = "AIWand Level3",
+            Title = "AIWandLevel3",
             Creator = () => new Irihi.Iconica.Semi.Icons.AIWandLevel3(),
-            Keywords = ["ai_wand_level_3", "AIWandLevel3", "AIWand Level3", "ai_wand_level_3", "AIWandLevel3"],
+            Keywords = ["ai_wand_level_3", "AIWandLevel3", "ai_wand_level_3", "AIWandLevel3"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AIWandLevel3)
         },
         new IconInfo()
@@ -326,7 +326,7 @@ public partial class IconInfo
             Name = "alarm",
             Title = "Alarm",
             Creator = () => new Irihi.Iconica.Semi.Icons.Alarm(),
-            Keywords = ["alarm", "Alarm", "Alarm", "alarm", "Alarm"],
+            Keywords = ["alarm", "Alarm", "alarm", "Alarm"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Alarm)
         },
         new IconInfo()
@@ -335,9 +335,9 @@ public partial class IconInfo
             CategoryChinese = "时间",
             ClassName = "AlarmStroked",
             Name = "alarm_stroked",
-            Title = "Alarm Stroked",
+            Title = "AlarmStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlarmStroked(),
-            Keywords = ["alarm_stroked", "AlarmStroked", "Alarm Stroked", "alarm_stroked", "AlarmStroked"],
+            Keywords = ["alarm_stroked", "AlarmStroked", "alarm_stroked", "AlarmStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlarmStroked)
         },
         new IconInfo()
@@ -346,9 +346,9 @@ public partial class IconInfo
             CategoryChinese = "警示",
             ClassName = "AlertCircle",
             Name = "alert_circle",
-            Title = "Alert Circle",
+            Title = "AlertCircle",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlertCircle(),
-            Keywords = ["alert_circle", "AlertCircle", "Alert Circle", "alert_circle", "AlertCircle"],
+            Keywords = ["alert_circle", "AlertCircle", "alert_circle", "AlertCircle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlertCircle)
         },
         new IconInfo()
@@ -357,9 +357,9 @@ public partial class IconInfo
             CategoryChinese = "警示",
             ClassName = "AlertTriangle",
             Name = "alert_triangle",
-            Title = "Alert Triangle",
+            Title = "AlertTriangle",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlertTriangle(),
-            Keywords = ["alert_triangle", "AlertTriangle", "Alert Triangle", "alert_triangle", "AlertTriangle"],
+            Keywords = ["alert_triangle", "AlertTriangle", "alert_triangle", "AlertTriangle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlertTriangle)
         },
         new IconInfo()
@@ -368,9 +368,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "AlignBottom",
             Name = "align_bottom",
-            Title = "Align Bottom",
+            Title = "AlignBottom",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignBottom(),
-            Keywords = ["align_bottom", "AlignBottom", "Align Bottom", "align_bottom", "AlignBottom"],
+            Keywords = ["align_bottom", "AlignBottom", "align_bottom", "AlignBottom"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignBottom)
         },
         new IconInfo()
@@ -379,9 +379,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "AlignCenter",
             Name = "align_center",
-            Title = "Align Center",
+            Title = "AlignCenter",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignCenter(),
-            Keywords = ["align_center", "AlignCenter", "Align Center", "align_center", "AlignCenter"],
+            Keywords = ["align_center", "AlignCenter", "align_center", "AlignCenter"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignCenter)
         },
         new IconInfo()
@@ -390,9 +390,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "AlignCenterVertical",
             Name = "align_center_vertical",
-            Title = "Align Center Vertical",
+            Title = "AlignCenterVertical",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignCenterVertical(),
-            Keywords = ["align_center_vertical", "AlignCenterVertical", "Align Center Vertical", "align_center_vertical", "AlignCenterVertical"],
+            Keywords = ["align_center_vertical", "AlignCenterVertical", "align_center_vertical", "AlignCenterVertical"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignCenterVertical)
         },
         new IconInfo()
@@ -401,9 +401,9 @@ public partial class IconInfo
             CategoryChinese = "编辑器",
             ClassName = "AlignHCenterStroked",
             Name = "align_h_center_stroked",
-            Title = "Align HCenter Stroked",
+            Title = "AlignHCenterStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignHCenterStroked(),
-            Keywords = ["align_h_center_stroked", "AlignHCenterStroked", "Align HCenter Stroked", "align_h_center_stroked", "AlignHCenterStroked"],
+            Keywords = ["align_h_center_stroked", "AlignHCenterStroked", "align_h_center_stroked", "AlignHCenterStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignHCenterStroked)
         },
         new IconInfo()
@@ -412,9 +412,9 @@ public partial class IconInfo
             CategoryChinese = "编辑器",
             ClassName = "AlignHLeftStroked",
             Name = "align_h_left_stroked",
-            Title = "Align HLeft Stroked",
+            Title = "AlignHLeftStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignHLeftStroked(),
-            Keywords = ["align_h_left_stroked", "AlignHLeftStroked", "Align HLeft Stroked", "align_h_left_stroked", "AlignHLeftStroked"],
+            Keywords = ["align_h_left_stroked", "AlignHLeftStroked", "align_h_left_stroked", "AlignHLeftStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignHLeftStroked)
         },
         new IconInfo()
@@ -423,9 +423,9 @@ public partial class IconInfo
             CategoryChinese = "编辑器",
             ClassName = "AlignHRightStroked",
             Name = "align_h_right_stroked",
-            Title = "Align HRight Stroked",
+            Title = "AlignHRightStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignHRightStroked(),
-            Keywords = ["align_h_right_stroked", "AlignHRightStroked", "Align HRight Stroked", "align_h_right_stroked", "AlignHRightStroked"],
+            Keywords = ["align_h_right_stroked", "AlignHRightStroked", "align_h_right_stroked", "AlignHRightStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignHRightStroked)
         },
         new IconInfo()
@@ -434,9 +434,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "AlignJustify",
             Name = "align_justify",
-            Title = "Align Justify",
+            Title = "AlignJustify",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignJustify(),
-            Keywords = ["align_justify", "AlignJustify", "Align Justify", "align_justify", "AlignJustify"],
+            Keywords = ["align_justify", "AlignJustify", "align_justify", "AlignJustify"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignJustify)
         },
         new IconInfo()
@@ -445,9 +445,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "AlignLeft",
             Name = "align_left",
-            Title = "Align Left",
+            Title = "AlignLeft",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignLeft(),
-            Keywords = ["align_left", "AlignLeft", "Align Left", "align_left", "AlignLeft"],
+            Keywords = ["align_left", "AlignLeft", "align_left", "AlignLeft"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignLeft)
         },
         new IconInfo()
@@ -456,9 +456,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "AlignRight",
             Name = "align_right",
-            Title = "Align Right",
+            Title = "AlignRight",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignRight(),
-            Keywords = ["align_right", "AlignRight", "Align Right", "align_right", "AlignRight"],
+            Keywords = ["align_right", "AlignRight", "align_right", "AlignRight"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignRight)
         },
         new IconInfo()
@@ -467,9 +467,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "AlignTop",
             Name = "align_top",
-            Title = "Align Top",
+            Title = "AlignTop",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignTop(),
-            Keywords = ["align_top", "AlignTop", "Align Top", "align_top", "AlignTop"],
+            Keywords = ["align_top", "AlignTop", "align_top", "AlignTop"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignTop)
         },
         new IconInfo()
@@ -478,9 +478,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "AlignVBotStroked",
             Name = "align_v_bot_stroked",
-            Title = "Align VBot Stroked",
+            Title = "AlignVBotStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignVBotStroked(),
-            Keywords = ["align_v_bot_stroked", "AlignVBotStroked", "Align VBot Stroked", "align_v_bot_stroked", "AlignVBotStroked"],
+            Keywords = ["align_v_bot_stroked", "AlignVBotStroked", "align_v_bot_stroked", "AlignVBotStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignVBotStroked)
         },
         new IconInfo()
@@ -489,9 +489,9 @@ public partial class IconInfo
             CategoryChinese = "编辑器",
             ClassName = "AlignVBottomStroked",
             Name = "align_v_bottom_stroked",
-            Title = "Align VBottom Stroked",
+            Title = "AlignVBottomStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignVBottomStroked(),
-            Keywords = ["align_v_bottom_stroked", "AlignVBottomStroked", "Align VBottom Stroked", "align_v_bottom_stroked", "AlignVBottomStroked"],
+            Keywords = ["align_v_bottom_stroked", "AlignVBottomStroked", "align_v_bottom_stroked", "AlignVBottomStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignVBottomStroked)
         },
         new IconInfo()
@@ -500,9 +500,9 @@ public partial class IconInfo
             CategoryChinese = "编辑器",
             ClassName = "AlignVCenterStroked",
             Name = "align_v_center_stroked",
-            Title = "Align VCenter Stroked",
+            Title = "AlignVCenterStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignVCenterStroked(),
-            Keywords = ["align_v_center_stroked", "AlignVCenterStroked", "Align VCenter Stroked", "align_v_center_stroked", "AlignVCenterStroked"],
+            Keywords = ["align_v_center_stroked", "AlignVCenterStroked", "align_v_center_stroked", "AlignVCenterStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignVCenterStroked)
         },
         new IconInfo()
@@ -511,9 +511,9 @@ public partial class IconInfo
             CategoryChinese = "编辑器",
             ClassName = "AlignVTopStroked",
             Name = "align_v_top_stroked",
-            Title = "Align VTop Stroked",
+            Title = "AlignVTopStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.AlignVTopStroked(),
-            Keywords = ["align_v_top_stroked", "AlignVTopStroked", "Align VTop Stroked", "align_v_top_stroked", "AlignVTopStroked"],
+            Keywords = ["align_v_top_stroked", "AlignVTopStroked", "align_v_top_stroked", "AlignVTopStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AlignVTopStroked)
         },
         new IconInfo()
@@ -524,7 +524,7 @@ public partial class IconInfo
             Name = "apartment",
             Title = "Apartment",
             Creator = () => new Irihi.Iconica.Semi.Icons.Apartment(),
-            Keywords = ["apartment", "Apartment", "Apartment", "apartment", "Apartment"],
+            Keywords = ["apartment", "Apartment", "apartment", "Apartment"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Apartment)
         },
         new IconInfo()
@@ -533,9 +533,9 @@ public partial class IconInfo
             CategoryChinese = "布局",
             ClassName = "AppCenter",
             Name = "app_center",
-            Title = "App Center",
+            Title = "AppCenter",
             Creator = () => new Irihi.Iconica.Semi.Icons.AppCenter(),
-            Keywords = ["app_center", "AppCenter", "App Center", "app_center", "AppCenter"],
+            Keywords = ["app_center", "AppCenter", "app_center", "AppCenter"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.AppCenter)
         },
         new IconInfo()
@@ -546,7 +546,7 @@ public partial class IconInfo
             Name = "apps",
             Title = "Apps",
             Creator = () => new Irihi.Iconica.Semi.Icons.Apps(),
-            Keywords = ["apps", "Apps", "Apps", "apps", "Apps"],
+            Keywords = ["apps", "Apps", "apps", "Apps"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Apps)
         },
         new IconInfo()
@@ -557,7 +557,7 @@ public partial class IconInfo
             Name = "archive",
             Title = "Archive",
             Creator = () => new Irihi.Iconica.Semi.Icons.Archive(),
-            Keywords = ["archive", "Archive", "Archive", "archive", "Archive"],
+            Keywords = ["archive", "Archive", "archive", "Archive"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Archive)
         },
         new IconInfo()
@@ -566,9 +566,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "ArrowDown",
             Name = "arrow_down",
-            Title = "Arrow Down",
+            Title = "ArrowDown",
             Creator = () => new Irihi.Iconica.Semi.Icons.ArrowDown(),
-            Keywords = ["arrow_down", "ArrowDown", "Arrow Down", "arrow_down", "ArrowDown"],
+            Keywords = ["arrow_down", "ArrowDown", "arrow_down", "ArrowDown"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ArrowDown)
         },
         new IconInfo()
@@ -577,9 +577,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "ArrowDownLeft",
             Name = "arrow_down_left",
-            Title = "Arrow Down Left",
+            Title = "ArrowDownLeft",
             Creator = () => new Irihi.Iconica.Semi.Icons.ArrowDownLeft(),
-            Keywords = ["arrow_down_left", "ArrowDownLeft", "Arrow Down Left", "arrow_down_left", "ArrowDownLeft"],
+            Keywords = ["arrow_down_left", "ArrowDownLeft", "arrow_down_left", "ArrowDownLeft"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ArrowDownLeft)
         },
         new IconInfo()
@@ -588,9 +588,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "ArrowDownRight",
             Name = "arrow_down_right",
-            Title = "Arrow Down Right",
+            Title = "ArrowDownRight",
             Creator = () => new Irihi.Iconica.Semi.Icons.ArrowDownRight(),
-            Keywords = ["arrow_down_right", "ArrowDownRight", "Arrow Down Right", "arrow_down_right", "ArrowDownRight"],
+            Keywords = ["arrow_down_right", "ArrowDownRight", "arrow_down_right", "ArrowDownRight"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ArrowDownRight)
         },
         new IconInfo()
@@ -599,9 +599,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "ArrowLeft",
             Name = "arrow_left",
-            Title = "Arrow Left",
+            Title = "ArrowLeft",
             Creator = () => new Irihi.Iconica.Semi.Icons.ArrowLeft(),
-            Keywords = ["arrow_left", "ArrowLeft", "Arrow Left", "arrow_left", "ArrowLeft"],
+            Keywords = ["arrow_left", "ArrowLeft", "arrow_left", "ArrowLeft"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ArrowLeft)
         },
         new IconInfo()
@@ -610,9 +610,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "ArrowRight",
             Name = "arrow_right",
-            Title = "Arrow Right",
+            Title = "ArrowRight",
             Creator = () => new Irihi.Iconica.Semi.Icons.ArrowRight(),
-            Keywords = ["arrow_right", "ArrowRight", "Arrow Right", "arrow_right", "ArrowRight"],
+            Keywords = ["arrow_right", "ArrowRight", "arrow_right", "ArrowRight"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ArrowRight)
         },
         new IconInfo()
@@ -621,9 +621,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "ArrowUp",
             Name = "arrow_up",
-            Title = "Arrow Up",
+            Title = "ArrowUp",
             Creator = () => new Irihi.Iconica.Semi.Icons.ArrowUp(),
-            Keywords = ["arrow_up", "ArrowUp", "Arrow Up", "arrow_up", "ArrowUp"],
+            Keywords = ["arrow_up", "ArrowUp", "arrow_up", "ArrowUp"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ArrowUp)
         },
         new IconInfo()
@@ -632,9 +632,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "ArrowUpLeft",
             Name = "arrow_up_left",
-            Title = "Arrow Up Left",
+            Title = "ArrowUpLeft",
             Creator = () => new Irihi.Iconica.Semi.Icons.ArrowUpLeft(),
-            Keywords = ["arrow_up_left", "ArrowUpLeft", "Arrow Up Left", "arrow_up_left", "ArrowUpLeft"],
+            Keywords = ["arrow_up_left", "ArrowUpLeft", "arrow_up_left", "ArrowUpLeft"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ArrowUpLeft)
         },
         new IconInfo()
@@ -643,9 +643,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "ArrowUpRight",
             Name = "arrow_up_right",
-            Title = "Arrow Up Right",
+            Title = "ArrowUpRight",
             Creator = () => new Irihi.Iconica.Semi.Icons.ArrowUpRight(),
-            Keywords = ["arrow_up_right", "ArrowUpRight", "Arrow Up Right", "arrow_up_right", "ArrowUpRight"],
+            Keywords = ["arrow_up_right", "ArrowUpRight", "arrow_up_right", "ArrowUpRight"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ArrowUpRight)
         },
         new IconInfo()
@@ -656,7 +656,7 @@ public partial class IconInfo
             Name = "article",
             Title = "Article",
             Creator = () => new Irihi.Iconica.Semi.Icons.Article(),
-            Keywords = ["article", "Article", "Article", "article", "Article"],
+            Keywords = ["article", "Article", "article", "Article"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Article)
         },
         new IconInfo()
@@ -667,7 +667,7 @@ public partial class IconInfo
             Name = "ascend",
             Title = "Ascend",
             Creator = () => new Irihi.Iconica.Semi.Icons.Ascend(),
-            Keywords = ["ascend", "Ascend", "Ascend", "ascend", "Ascend"],
+            Keywords = ["ascend", "Ascend", "ascend", "Ascend"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Ascend)
         },
         new IconInfo()
@@ -678,7 +678,7 @@ public partial class IconInfo
             Name = "at",
             Title = "At",
             Creator = () => new Irihi.Iconica.Semi.Icons.At(),
-            Keywords = ["at", "At", "At", "at", "At"],
+            Keywords = ["at", "At", "at", "At"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.At)
         },
         new IconInfo()
@@ -687,9 +687,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "BackTop",
             Name = "back_top",
-            Title = "Back Top",
+            Title = "BackTop",
             Creator = () => new Irihi.Iconica.Semi.Icons.BackTop(),
-            Keywords = ["back_top", "BackTop", "Back Top", "back_top", "BackTop"],
+            Keywords = ["back_top", "BackTop", "back_top", "BackTop"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BackTop)
         },
         new IconInfo()
@@ -700,7 +700,7 @@ public partial class IconInfo
             Name = "backward",
             Title = "Backward",
             Creator = () => new Irihi.Iconica.Semi.Icons.Backward(),
-            Keywords = ["backward", "Backward", "Backward", "backward", "Backward"],
+            Keywords = ["backward", "Backward", "backward", "Backward"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Backward)
         },
         new IconInfo()
@@ -709,9 +709,9 @@ public partial class IconInfo
             CategoryChinese = "图表与图示",
             ClassName = "BarChartHStroked",
             Name = "bar_chart_h_stroked",
-            Title = "Bar Chart HStroked",
+            Title = "BarChartHStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.BarChartHStroked(),
-            Keywords = ["bar_chart_h_stroked", "BarChartHStroked", "Bar Chart HStroked", "bar_chart_h_stroked", "BarChartHStroked"],
+            Keywords = ["bar_chart_h_stroked", "BarChartHStroked", "bar_chart_h_stroked", "BarChartHStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BarChartHStroked)
         },
         new IconInfo()
@@ -720,9 +720,9 @@ public partial class IconInfo
             CategoryChinese = "图表与图示",
             ClassName = "BarChartVStroked",
             Name = "bar_chart_v_stroked",
-            Title = "Bar Chart VStroked",
+            Title = "BarChartVStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.BarChartVStroked(),
-            Keywords = ["bar_chart_v_stroked", "BarChartVStroked", "Bar Chart VStroked", "bar_chart_v_stroked", "BarChartVStroked"],
+            Keywords = ["bar_chart_v_stroked", "BarChartVStroked", "bar_chart_v_stroked", "BarChartVStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BarChartVStroked)
         },
         new IconInfo()
@@ -733,7 +733,7 @@ public partial class IconInfo
             Name = "beaker",
             Title = "Beaker",
             Creator = () => new Irihi.Iconica.Semi.Icons.Beaker(),
-            Keywords = ["beaker", "Beaker", "Beaker", "beaker", "Beaker"],
+            Keywords = ["beaker", "Beaker", "beaker", "Beaker"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Beaker)
         },
         new IconInfo()
@@ -744,7 +744,7 @@ public partial class IconInfo
             Name = "bell",
             Title = "Bell",
             Creator = () => new Irihi.Iconica.Semi.Icons.Bell(),
-            Keywords = ["bell", "Bell", "Bell", "bell", "Bell"],
+            Keywords = ["bell", "Bell", "bell", "Bell"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Bell)
         },
         new IconInfo()
@@ -753,9 +753,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "BellStroked",
             Name = "bell_stroked",
-            Title = "Bell Stroked",
+            Title = "BellStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.BellStroked(),
-            Keywords = ["bell_stroked", "BellStroked", "Bell Stroked", "bell_stroked", "BellStroked"],
+            Keywords = ["bell_stroked", "BellStroked", "bell_stroked", "BellStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BellStroked)
         },
         new IconInfo()
@@ -766,7 +766,7 @@ public partial class IconInfo
             Name = "bold",
             Title = "Bold",
             Creator = () => new Irihi.Iconica.Semi.Icons.Bold(),
-            Keywords = ["bold", "Bold", "Bold", "bold", "Bold"],
+            Keywords = ["bold", "Bold", "bold", "Bold"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Bold)
         },
         new IconInfo()
@@ -777,7 +777,7 @@ public partial class IconInfo
             Name = "bolt",
             Title = "Bolt",
             Creator = () => new Irihi.Iconica.Semi.Icons.Bolt(),
-            Keywords = ["bolt", "Bolt", "Bolt", "bolt", "Bolt"],
+            Keywords = ["bolt", "Bolt", "bolt", "Bolt"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Bolt)
         },
         new IconInfo()
@@ -788,7 +788,7 @@ public partial class IconInfo
             Name = "book",
             Title = "Book",
             Creator = () => new Irihi.Iconica.Semi.Icons.Book(),
-            Keywords = ["book", "Book", "Book", "book", "Book"],
+            Keywords = ["book", "Book", "book", "Book"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Book)
         },
         new IconInfo()
@@ -797,9 +797,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "BookH5Stroked",
             Name = "book_h5_stroked",
-            Title = "Book H5 Stroked",
+            Title = "BookH5Stroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.BookH5Stroked(),
-            Keywords = ["book_h5_stroked", "BookH5Stroked", "Book H5 Stroked", "book_h5_stroked", "BookH5Stroked"],
+            Keywords = ["book_h5_stroked", "BookH5Stroked", "book_h5_stroked", "BookH5Stroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BookH5Stroked)
         },
         new IconInfo()
@@ -808,9 +808,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "BookOpenStroked",
             Name = "book_open_stroked",
-            Title = "Book Open Stroked",
+            Title = "BookOpenStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.BookOpenStroked(),
-            Keywords = ["book_open_stroked", "BookOpenStroked", "Book Open Stroked", "book_open_stroked", "BookOpenStroked"],
+            Keywords = ["book_open_stroked", "BookOpenStroked", "book_open_stroked", "BookOpenStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BookOpenStroked)
         },
         new IconInfo()
@@ -819,9 +819,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "BookStroked",
             Name = "book_stroked",
-            Title = "Book Stroked",
+            Title = "BookStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.BookStroked(),
-            Keywords = ["book_stroked", "BookStroked", "Book Stroked", "book_stroked", "BookStroked"],
+            Keywords = ["book_stroked", "BookStroked", "book_stroked", "BookStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BookStroked)
         },
         new IconInfo()
@@ -832,7 +832,7 @@ public partial class IconInfo
             Name = "bookmark",
             Title = "Bookmark",
             Creator = () => new Irihi.Iconica.Semi.Icons.Bookmark(),
-            Keywords = ["bookmark", "Bookmark", "Bookmark", "bookmark", "Bookmark"],
+            Keywords = ["bookmark", "Bookmark", "bookmark", "Bookmark"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Bookmark)
         },
         new IconInfo()
@@ -841,9 +841,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "BookmarkAddStroked",
             Name = "bookmark_add_stroked",
-            Title = "Bookmark Add Stroked",
+            Title = "BookmarkAddStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.BookmarkAddStroked(),
-            Keywords = ["bookmark_add_stroked", "BookmarkAddStroked", "Bookmark Add Stroked", "bookmark_add_stroked", "BookmarkAddStroked"],
+            Keywords = ["bookmark_add_stroked", "BookmarkAddStroked", "bookmark_add_stroked", "BookmarkAddStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BookmarkAddStroked)
         },
         new IconInfo()
@@ -852,9 +852,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "BookmarkDeleteStroked",
             Name = "bookmark_delete_stroked",
-            Title = "Bookmark Delete Stroked",
+            Title = "BookmarkDeleteStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.BookmarkDeleteStroked(),
-            Keywords = ["bookmark_delete_stroked", "BookmarkDeleteStroked", "Bookmark Delete Stroked", "bookmark_delete_stroked", "BookmarkDeleteStroked"],
+            Keywords = ["bookmark_delete_stroked", "BookmarkDeleteStroked", "bookmark_delete_stroked", "BookmarkDeleteStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BookmarkDeleteStroked)
         },
         new IconInfo()
@@ -863,9 +863,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "BottomCenterStroked",
             Name = "bottom_center_stroked",
-            Title = "Bottom Center Stroked",
+            Title = "BottomCenterStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.BottomCenterStroked(),
-            Keywords = ["bottom_center_stroked", "BottomCenterStroked", "Bottom Center Stroked", "bottom_center_stroked", "BottomCenterStroked"],
+            Keywords = ["bottom_center_stroked", "BottomCenterStroked", "bottom_center_stroked", "BottomCenterStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BottomCenterStroked)
         },
         new IconInfo()
@@ -874,9 +874,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "BottomLeftStroked",
             Name = "bottom_left_stroked",
-            Title = "Bottom Left Stroked",
+            Title = "BottomLeftStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.BottomLeftStroked(),
-            Keywords = ["bottom_left_stroked", "BottomLeftStroked", "Bottom Left Stroked", "bottom_left_stroked", "BottomLeftStroked"],
+            Keywords = ["bottom_left_stroked", "BottomLeftStroked", "bottom_left_stroked", "BottomLeftStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BottomLeftStroked)
         },
         new IconInfo()
@@ -885,9 +885,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "BottomRightStroked",
             Name = "bottom_right_stroked",
-            Title = "Bottom Right Stroked",
+            Title = "BottomRightStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.BottomRightStroked(),
-            Keywords = ["bottom_right_stroked", "BottomRightStroked", "Bottom Right Stroked", "bottom_right_stroked", "BottomRightStroked"],
+            Keywords = ["bottom_right_stroked", "BottomRightStroked", "bottom_right_stroked", "BottomRightStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BottomRightStroked)
         },
         new IconInfo()
@@ -898,7 +898,7 @@ public partial class IconInfo
             Name = "box",
             Title = "Box",
             Creator = () => new Irihi.Iconica.Semi.Icons.Box(),
-            Keywords = ["box", "Box", "Box", "box", "Box"],
+            Keywords = ["box", "Box", "box", "Box"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Box)
         },
         new IconInfo()
@@ -909,7 +909,7 @@ public partial class IconInfo
             Name = "brackets",
             Title = "Brackets",
             Creator = () => new Irihi.Iconica.Semi.Icons.Brackets(),
-            Keywords = ["brackets", "Brackets", "Brackets", "brackets", "Brackets"],
+            Keywords = ["brackets", "Brackets", "brackets", "Brackets"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Brackets)
         },
         new IconInfo()
@@ -920,7 +920,7 @@ public partial class IconInfo
             Name = "branch",
             Title = "Branch",
             Creator = () => new Irihi.Iconica.Semi.Icons.Branch(),
-            Keywords = ["branch", "Branch", "Branch", "branch", "Branch"],
+            Keywords = ["branch", "Branch", "branch", "Branch"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Branch)
         },
         new IconInfo()
@@ -929,9 +929,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "BriefStroked",
             Name = "brief_stroked",
-            Title = "Brief Stroked",
+            Title = "BriefStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.BriefStroked(),
-            Keywords = ["brief_stroked", "BriefStroked", "Brief Stroked", "brief_stroked", "BriefStroked"],
+            Keywords = ["brief_stroked", "BriefStroked", "brief_stroked", "BriefStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BriefStroked)
         },
         new IconInfo()
@@ -942,7 +942,7 @@ public partial class IconInfo
             Name = "briefcase",
             Title = "Briefcase",
             Creator = () => new Irihi.Iconica.Semi.Icons.Briefcase(),
-            Keywords = ["briefcase", "Briefcase", "Briefcase", "briefcase", "Briefcase"],
+            Keywords = ["briefcase", "Briefcase", "briefcase", "Briefcase"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Briefcase)
         },
         new IconInfo()
@@ -951,9 +951,9 @@ public partial class IconInfo
             CategoryChinese = "商业",
             ClassName = "BriefcaseStroked",
             Name = "briefcase_stroked",
-            Title = "Briefcase Stroked",
+            Title = "BriefcaseStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.BriefcaseStroked(),
-            Keywords = ["briefcase_stroked", "BriefcaseStroked", "Briefcase Stroked", "briefcase_stroked", "BriefcaseStroked"],
+            Keywords = ["briefcase_stroked", "BriefcaseStroked", "briefcase_stroked", "BriefcaseStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BriefcaseStroked)
         },
         new IconInfo()
@@ -964,7 +964,7 @@ public partial class IconInfo
             Name = "bulb",
             Title = "Bulb",
             Creator = () => new Irihi.Iconica.Semi.Icons.Bulb(),
-            Keywords = ["bulb", "Bulb", "Bulb", "bulb", "Bulb"],
+            Keywords = ["bulb", "Bulb", "bulb", "Bulb"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Bulb)
         },
         new IconInfo()
@@ -973,9 +973,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "ButtonStroked",
             Name = "button_stroked",
-            Title = "Button Stroked",
+            Title = "ButtonStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ButtonStroked(),
-            Keywords = ["button_stroked", "ButtonStroked", "Button Stroked", "button_stroked", "ButtonStroked"],
+            Keywords = ["button_stroked", "ButtonStroked", "button_stroked", "ButtonStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ButtonStroked)
         },
         new IconInfo()
@@ -984,9 +984,9 @@ public partial class IconInfo
             CategoryChinese = "品牌",
             ClassName = "BytedanceLogo",
             Name = "bytedance_logo",
-            Title = "Bytedance Logo",
+            Title = "BytedanceLogo",
             Creator = () => new Irihi.Iconica.Semi.Icons.BytedanceLogo(),
-            Keywords = ["bytedance_logo", "BytedanceLogo", "Bytedance Logo", "bytedance_logo", "BytedanceLogo"],
+            Keywords = ["bytedance_logo", "BytedanceLogo", "bytedance_logo", "BytedanceLogo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.BytedanceLogo)
         },
         new IconInfo()
@@ -997,7 +997,7 @@ public partial class IconInfo
             Name = "calendar",
             Title = "Calendar",
             Creator = () => new Irihi.Iconica.Semi.Icons.Calendar(),
-            Keywords = ["calendar", "Calendar", "Calendar", "calendar", "Calendar"],
+            Keywords = ["calendar", "Calendar", "calendar", "Calendar"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Calendar)
         },
         new IconInfo()
@@ -1006,9 +1006,9 @@ public partial class IconInfo
             CategoryChinese = "时间",
             ClassName = "CalendarClock",
             Name = "calendar_clock",
-            Title = "Calendar Clock",
+            Title = "CalendarClock",
             Creator = () => new Irihi.Iconica.Semi.Icons.CalendarClock(),
-            Keywords = ["calendar_clock", "CalendarClock", "Calendar Clock", "calendar_clock", "CalendarClock"],
+            Keywords = ["calendar_clock", "CalendarClock", "calendar_clock", "CalendarClock"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CalendarClock)
         },
         new IconInfo()
@@ -1017,9 +1017,9 @@ public partial class IconInfo
             CategoryChinese = "时间",
             ClassName = "CalendarClockStroked",
             Name = "calendar_clock_stroked",
-            Title = "Calendar Clock Stroked",
+            Title = "CalendarClockStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CalendarClockStroked(),
-            Keywords = ["calendar_clock_stroked", "CalendarClockStroked", "Calendar Clock Stroked", "calendar_clock_stroked", "CalendarClockStroked"],
+            Keywords = ["calendar_clock_stroked", "CalendarClockStroked", "calendar_clock_stroked", "CalendarClockStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CalendarClockStroked)
         },
         new IconInfo()
@@ -1028,9 +1028,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "CalendarStroked",
             Name = "calendar_stroked",
-            Title = "Calendar Stroked",
+            Title = "CalendarStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CalendarStroked(),
-            Keywords = ["calendar_stroked", "CalendarStroked", "Calendar Stroked", "calendar_stroked", "CalendarStroked"],
+            Keywords = ["calendar_stroked", "CalendarStroked", "calendar_stroked", "CalendarStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CalendarStroked)
         },
         new IconInfo()
@@ -1041,7 +1041,7 @@ public partial class IconInfo
             Name = "camera",
             Title = "Camera",
             Creator = () => new Irihi.Iconica.Semi.Icons.Camera(),
-            Keywords = ["camera", "Camera", "Camera", "camera", "Camera"],
+            Keywords = ["camera", "Camera", "camera", "Camera"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Camera)
         },
         new IconInfo()
@@ -1050,9 +1050,9 @@ public partial class IconInfo
             CategoryChinese = "图像与视频",
             ClassName = "CameraStroked",
             Name = "camera_stroked",
-            Title = "Camera Stroked",
+            Title = "CameraStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CameraStroked(),
-            Keywords = ["camera_stroked", "CameraStroked", "Camera Stroked", "camera_stroked", "CameraStroked"],
+            Keywords = ["camera_stroked", "CameraStroked", "camera_stroked", "CameraStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CameraStroked)
         },
         new IconInfo()
@@ -1061,9 +1061,9 @@ public partial class IconInfo
             CategoryChinese = "图表与图示",
             ClassName = "CandlestickChartStroked",
             Name = "candlestick_chart_stroked",
-            Title = "Candlestick Chart Stroked",
+            Title = "CandlestickChartStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CandlestickChartStroked(),
-            Keywords = ["candlestick_chart_stroked", "CandlestickChartStroked", "Candlestick Chart Stroked", "candlestick_chart_stroked", "CandlestickChartStroked"],
+            Keywords = ["candlestick_chart_stroked", "CandlestickChartStroked", "candlestick_chart_stroked", "CandlestickChartStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CandlestickChartStroked)
         },
         new IconInfo()
@@ -1074,7 +1074,7 @@ public partial class IconInfo
             Name = "caretdown",
             Title = "Caretdown",
             Creator = () => new Irihi.Iconica.Semi.Icons.Caretdown(),
-            Keywords = ["caretdown", "Caretdown", "Caretdown", "caretdown", "Caretdown"],
+            Keywords = ["caretdown", "Caretdown", "caretdown", "Caretdown"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Caretdown)
         },
         new IconInfo()
@@ -1085,7 +1085,7 @@ public partial class IconInfo
             Name = "caretup",
             Title = "Caretup",
             Creator = () => new Irihi.Iconica.Semi.Icons.Caretup(),
-            Keywords = ["caretup", "Caretup", "Caretup", "caretup", "Caretup"],
+            Keywords = ["caretup", "Caretup", "caretup", "Caretup"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Caretup)
         },
         new IconInfo()
@@ -1094,9 +1094,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "CarouselStroked",
             Name = "carousel_stroked",
-            Title = "Carousel Stroked",
+            Title = "CarouselStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CarouselStroked(),
-            Keywords = ["carousel_stroked", "CarouselStroked", "Carousel Stroked", "carousel_stroked", "CarouselStroked"],
+            Keywords = ["carousel_stroked", "CarouselStroked", "carousel_stroked", "CarouselStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CarouselStroked)
         },
         new IconInfo()
@@ -1107,7 +1107,7 @@ public partial class IconInfo
             Name = "cart",
             Title = "Cart",
             Creator = () => new Irihi.Iconica.Semi.Icons.Cart(),
-            Keywords = ["cart", "Cart", "Cart", "cart", "Cart"],
+            Keywords = ["cart", "Cart", "cart", "Cart"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Cart)
         },
         new IconInfo()
@@ -1116,9 +1116,9 @@ public partial class IconInfo
             CategoryChinese = "商业",
             ClassName = "CartStroked",
             Name = "cart_stroked",
-            Title = "Cart Stroked",
+            Title = "CartStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CartStroked(),
-            Keywords = ["cart_stroked", "CartStroked", "Cart Stroked", "cart_stroked", "CartStroked"],
+            Keywords = ["cart_stroked", "CartStroked", "cart_stroked", "CartStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CartStroked)
         },
     ];
@@ -1131,9 +1131,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "CaseSensitive",
             Name = "case_sensitive",
-            Title = "Case Sensitive",
+            Title = "CaseSensitive",
             Creator = () => new Irihi.Iconica.Semi.Icons.CaseSensitive(),
-            Keywords = ["case_sensitive", "CaseSensitive", "Case Sensitive", "case_sensitive", "CaseSensitive"],
+            Keywords = ["case_sensitive", "CaseSensitive", "case_sensitive", "CaseSensitive"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CaseSensitive)
         },
         new IconInfo()
@@ -1142,9 +1142,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "CenterLeftStroked",
             Name = "center_left_stroked",
-            Title = "Center Left Stroked",
+            Title = "CenterLeftStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CenterLeftStroked(),
-            Keywords = ["center_left_stroked", "CenterLeftStroked", "Center Left Stroked", "center_left_stroked", "CenterLeftStroked"],
+            Keywords = ["center_left_stroked", "CenterLeftStroked", "center_left_stroked", "CenterLeftStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CenterLeftStroked)
         },
         new IconInfo()
@@ -1153,9 +1153,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "CenterRightStroked",
             Name = "center_right_stroked",
-            Title = "Center Right Stroked",
+            Title = "CenterRightStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CenterRightStroked(),
-            Keywords = ["center_right_stroked", "CenterRightStroked", "Center Right Stroked", "center_right_stroked", "CenterRightStroked"],
+            Keywords = ["center_right_stroked", "CenterRightStroked", "center_right_stroked", "CenterRightStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CenterRightStroked)
         },
         new IconInfo()
@@ -1164,9 +1164,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ChainStroked",
             Name = "chain_stroked",
-            Title = "Chain Stroked",
+            Title = "ChainStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ChainStroked(),
-            Keywords = ["chain_stroked", "ChainStroked", "Chain Stroked", "chain_stroked", "ChainStroked"],
+            Keywords = ["chain_stroked", "ChainStroked", "chain_stroked", "ChainStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ChainStroked)
         },
         new IconInfo()
@@ -1175,9 +1175,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "CheckChoiceStroked",
             Name = "check_choice_stroked",
-            Title = "Check Choice Stroked",
+            Title = "CheckChoiceStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CheckChoiceStroked(),
-            Keywords = ["check_choice_stroked", "CheckChoiceStroked", "Check Choice Stroked", "check_choice_stroked", "CheckChoiceStroked"],
+            Keywords = ["check_choice_stroked", "CheckChoiceStroked", "check_choice_stroked", "CheckChoiceStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CheckChoiceStroked)
         },
         new IconInfo()
@@ -1186,9 +1186,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "CheckCircleStroked",
             Name = "check_circle_stroked",
-            Title = "Check Circle Stroked",
+            Title = "CheckCircleStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CheckCircleStroked(),
-            Keywords = ["check_circle_stroked", "CheckCircleStroked", "Check Circle Stroked", "check_circle_stroked", "CheckCircleStroked"],
+            Keywords = ["check_circle_stroked", "CheckCircleStroked", "check_circle_stroked", "CheckCircleStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CheckCircleStroked)
         },
         new IconInfo()
@@ -1197,9 +1197,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "CheckList",
             Name = "check_list",
-            Title = "Check List",
+            Title = "CheckList",
             Creator = () => new Irihi.Iconica.Semi.Icons.CheckList(),
-            Keywords = ["check_list", "CheckList", "Check List", "check_list", "CheckList"],
+            Keywords = ["check_list", "CheckList", "check_list", "CheckList"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CheckList)
         },
         new IconInfo()
@@ -1208,9 +1208,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "CheckboxIndeterminate",
             Name = "checkbox_indeterminate",
-            Title = "Checkbox Indeterminate",
+            Title = "CheckboxIndeterminate",
             Creator = () => new Irihi.Iconica.Semi.Icons.CheckboxIndeterminate(),
-            Keywords = ["checkbox_indeterminate", "CheckboxIndeterminate", "Checkbox Indeterminate", "checkbox_indeterminate", "CheckboxIndeterminate"],
+            Keywords = ["checkbox_indeterminate", "CheckboxIndeterminate", "checkbox_indeterminate", "CheckboxIndeterminate"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CheckboxIndeterminate)
         },
         new IconInfo()
@@ -1219,9 +1219,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "CheckboxTick",
             Name = "checkbox_tick",
-            Title = "Checkbox Tick",
+            Title = "CheckboxTick",
             Creator = () => new Irihi.Iconica.Semi.Icons.CheckboxTick(),
-            Keywords = ["checkbox_tick", "CheckboxTick", "Checkbox Tick", "checkbox_tick", "CheckboxTick"],
+            Keywords = ["checkbox_tick", "CheckboxTick", "checkbox_tick", "CheckboxTick"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CheckboxTick)
         },
         new IconInfo()
@@ -1230,9 +1230,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ChecklistStroked",
             Name = "checklist_stroked",
-            Title = "Checklist Stroked",
+            Title = "ChecklistStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ChecklistStroked(),
-            Keywords = ["checklist_stroked", "ChecklistStroked", "Checklist Stroked", "checklist_stroked", "ChecklistStroked"],
+            Keywords = ["checklist_stroked", "ChecklistStroked", "checklist_stroked", "ChecklistStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ChecklistStroked)
         },
         new IconInfo()
@@ -1241,9 +1241,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "ChevronDown",
             Name = "chevron_down",
-            Title = "Chevron Down",
+            Title = "ChevronDown",
             Creator = () => new Irihi.Iconica.Semi.Icons.ChevronDown(),
-            Keywords = ["chevron_down", "ChevronDown", "Chevron Down", "chevron_down", "ChevronDown"],
+            Keywords = ["chevron_down", "ChevronDown", "chevron_down", "ChevronDown"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ChevronDown)
         },
         new IconInfo()
@@ -1252,9 +1252,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ChevronDownStroked",
             Name = "chevron_down_stroked",
-            Title = "Chevron Down Stroked",
+            Title = "ChevronDownStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ChevronDownStroked(),
-            Keywords = ["chevron_down_stroked", "ChevronDownStroked", "Chevron Down Stroked", "chevron_down_stroked", "ChevronDownStroked"],
+            Keywords = ["chevron_down_stroked", "ChevronDownStroked", "chevron_down_stroked", "ChevronDownStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ChevronDownStroked)
         },
         new IconInfo()
@@ -1263,9 +1263,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "ChevronLeft",
             Name = "chevron_left",
-            Title = "Chevron Left",
+            Title = "ChevronLeft",
             Creator = () => new Irihi.Iconica.Semi.Icons.ChevronLeft(),
-            Keywords = ["chevron_left", "ChevronLeft", "Chevron Left", "chevron_left", "ChevronLeft"],
+            Keywords = ["chevron_left", "ChevronLeft", "chevron_left", "ChevronLeft"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ChevronLeft)
         },
         new IconInfo()
@@ -1274,9 +1274,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "ChevronRight",
             Name = "chevron_right",
-            Title = "Chevron Right",
+            Title = "ChevronRight",
             Creator = () => new Irihi.Iconica.Semi.Icons.ChevronRight(),
-            Keywords = ["chevron_right", "ChevronRight", "Chevron Right", "chevron_right", "ChevronRight"],
+            Keywords = ["chevron_right", "ChevronRight", "chevron_right", "ChevronRight"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ChevronRight)
         },
         new IconInfo()
@@ -1285,9 +1285,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ChevronRightStroked",
             Name = "chevron_right_stroked",
-            Title = "Chevron Right Stroked",
+            Title = "ChevronRightStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ChevronRightStroked(),
-            Keywords = ["chevron_right_stroked", "ChevronRightStroked", "Chevron Right Stroked", "chevron_right_stroked", "ChevronRightStroked"],
+            Keywords = ["chevron_right_stroked", "ChevronRightStroked", "chevron_right_stroked", "ChevronRightStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ChevronRightStroked)
         },
         new IconInfo()
@@ -1296,9 +1296,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "ChevronUp",
             Name = "chevron_up",
-            Title = "Chevron Up",
+            Title = "ChevronUp",
             Creator = () => new Irihi.Iconica.Semi.Icons.ChevronUp(),
-            Keywords = ["chevron_up", "ChevronUp", "Chevron Up", "chevron_up", "ChevronUp"],
+            Keywords = ["chevron_up", "ChevronUp", "chevron_up", "ChevronUp"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ChevronUp)
         },
         new IconInfo()
@@ -1307,9 +1307,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "ChevronUpDown",
             Name = "chevron_up_down",
-            Title = "Chevron Up Down",
+            Title = "ChevronUpDown",
             Creator = () => new Irihi.Iconica.Semi.Icons.ChevronUpDown(),
-            Keywords = ["chevron_up_down", "ChevronUpDown", "Chevron Up Down", "chevron_up_down", "ChevronUpDown"],
+            Keywords = ["chevron_up_down", "ChevronUpDown", "chevron_up_down", "ChevronUpDown"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ChevronUpDown)
         },
         new IconInfo()
@@ -1320,7 +1320,7 @@ public partial class IconInfo
             Name = "clear",
             Title = "Clear",
             Creator = () => new Irihi.Iconica.Semi.Icons.Clear(),
-            Keywords = ["clear", "Clear", "Clear", "clear", "Clear"],
+            Keywords = ["clear", "Clear", "clear", "Clear"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Clear)
         },
         new IconInfo()
@@ -1331,7 +1331,7 @@ public partial class IconInfo
             Name = "clock",
             Title = "Clock",
             Creator = () => new Irihi.Iconica.Semi.Icons.Clock(),
-            Keywords = ["clock", "Clock", "Clock", "clock", "Clock"],
+            Keywords = ["clock", "Clock", "clock", "Clock"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Clock)
         },
         new IconInfo()
@@ -1340,9 +1340,9 @@ public partial class IconInfo
             CategoryChinese = "时间",
             ClassName = "ClockStroked",
             Name = "clock_stroked",
-            Title = "Clock Stroked",
+            Title = "ClockStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ClockStroked(),
-            Keywords = ["clock_stroked", "ClockStroked", "Clock Stroked", "clock_stroked", "ClockStroked"],
+            Keywords = ["clock_stroked", "ClockStroked", "clock_stroked", "ClockStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ClockStroked)
         },
         new IconInfo()
@@ -1353,7 +1353,7 @@ public partial class IconInfo
             Name = "close",
             Title = "Close",
             Creator = () => new Irihi.Iconica.Semi.Icons.Close(),
-            Keywords = ["close", "Close", "Close", "close", "Close"],
+            Keywords = ["close", "Close", "close", "Close"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Close)
         },
         new IconInfo()
@@ -1364,7 +1364,7 @@ public partial class IconInfo
             Name = "cloud",
             Title = "Cloud",
             Creator = () => new Irihi.Iconica.Semi.Icons.Cloud(),
-            Keywords = ["cloud", "Cloud", "Cloud", "cloud", "Cloud"],
+            Keywords = ["cloud", "Cloud", "cloud", "Cloud"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Cloud)
         },
         new IconInfo()
@@ -1373,9 +1373,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "CloudStroked",
             Name = "cloud_stroked",
-            Title = "Cloud Stroked",
+            Title = "CloudStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CloudStroked(),
-            Keywords = ["cloud_stroked", "CloudStroked", "Cloud Stroked", "cloud_stroked", "CloudStroked"],
+            Keywords = ["cloud_stroked", "CloudStroked", "cloud_stroked", "CloudStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CloudStroked)
         },
         new IconInfo()
@@ -1384,9 +1384,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "CloudUploadStroked",
             Name = "cloud_upload_stroked",
-            Title = "Cloud Upload Stroked",
+            Title = "CloudUploadStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CloudUploadStroked(),
-            Keywords = ["cloud_upload_stroked", "CloudUploadStroked", "Cloud Upload Stroked", "cloud_upload_stroked", "CloudUploadStroked"],
+            Keywords = ["cloud_upload_stroked", "CloudUploadStroked", "cloud_upload_stroked", "CloudUploadStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CloudUploadStroked)
         },
         new IconInfo()
@@ -1397,7 +1397,7 @@ public partial class IconInfo
             Name = "code",
             Title = "Code",
             Creator = () => new Irihi.Iconica.Semi.Icons.Code(),
-            Keywords = ["code", "Code", "Code", "code", "Code"],
+            Keywords = ["code", "Code", "code", "Code"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Code)
         },
         new IconInfo()
@@ -1406,9 +1406,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "CodeStroked",
             Name = "code_stroked",
-            Title = "Code Stroked",
+            Title = "CodeStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CodeStroked(),
-            Keywords = ["code_stroked", "CodeStroked", "Code Stroked", "code_stroked", "CodeStroked"],
+            Keywords = ["code_stroked", "CodeStroked", "code_stroked", "CodeStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CodeStroked)
         },
         new IconInfo()
@@ -1417,9 +1417,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "CoinMoney",
             Name = "coin_money",
-            Title = "Coin Money",
+            Title = "CoinMoney",
             Creator = () => new Irihi.Iconica.Semi.Icons.CoinMoney(),
-            Keywords = ["coin_money", "CoinMoney", "Coin Money", "coin_money", "CoinMoney"],
+            Keywords = ["coin_money", "CoinMoney", "coin_money", "CoinMoney"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CoinMoney)
         },
         new IconInfo()
@@ -1428,9 +1428,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "CoinMoneyStroked",
             Name = "coin_money_stroked",
-            Title = "Coin Money Stroked",
+            Title = "CoinMoneyStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CoinMoneyStroked(),
-            Keywords = ["coin_money_stroked", "CoinMoneyStroked", "Coin Money Stroked", "coin_money_stroked", "CoinMoneyStroked"],
+            Keywords = ["coin_money_stroked", "CoinMoneyStroked", "coin_money_stroked", "CoinMoneyStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CoinMoneyStroked)
         },
         new IconInfo()
@@ -1439,9 +1439,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "ColorPalette",
             Name = "color_palette",
-            Title = "Color Palette",
+            Title = "ColorPalette",
             Creator = () => new Irihi.Iconica.Semi.Icons.ColorPalette(),
-            Keywords = ["color_palette", "ColorPalette", "Color Palette", "color_palette", "ColorPalette"],
+            Keywords = ["color_palette", "ColorPalette", "color_palette", "ColorPalette"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ColorPalette)
         },
         new IconInfo()
@@ -1450,9 +1450,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ColumnsStroked",
             Name = "columns_stroked",
-            Title = "Columns Stroked",
+            Title = "ColumnsStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ColumnsStroked(),
-            Keywords = ["columns_stroked", "ColumnsStroked", "Columns Stroked", "columns_stroked", "ColumnsStroked"],
+            Keywords = ["columns_stroked", "ColumnsStroked", "columns_stroked", "ColumnsStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ColumnsStroked)
         },
         new IconInfo()
@@ -1463,7 +1463,7 @@ public partial class IconInfo
             Name = "command",
             Title = "Command",
             Creator = () => new Irihi.Iconica.Semi.Icons.Command(),
-            Keywords = ["command", "Command", "Command", "command", "Command"],
+            Keywords = ["command", "Command", "command", "Command"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Command)
         },
         new IconInfo()
@@ -1474,7 +1474,7 @@ public partial class IconInfo
             Name = "comment",
             Title = "Comment",
             Creator = () => new Irihi.Iconica.Semi.Icons.Comment(),
-            Keywords = ["comment", "Comment", "Comment", "comment", "Comment"],
+            Keywords = ["comment", "Comment", "comment", "Comment"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Comment)
         },
         new IconInfo()
@@ -1483,9 +1483,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "CommentStroked",
             Name = "comment_stroked",
-            Title = "Comment Stroked",
+            Title = "CommentStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CommentStroked(),
-            Keywords = ["comment_stroked", "CommentStroked", "Comment Stroked", "comment_stroked", "CommentStroked"],
+            Keywords = ["comment_stroked", "CommentStroked", "comment_stroked", "CommentStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CommentStroked)
         },
         new IconInfo()
@@ -1496,7 +1496,7 @@ public partial class IconInfo
             Name = "component",
             Title = "Component",
             Creator = () => new Irihi.Iconica.Semi.Icons.Component(),
-            Keywords = ["component", "Component", "Component", "component", "Component"],
+            Keywords = ["component", "Component", "component", "Component"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Component)
         },
         new IconInfo()
@@ -1505,9 +1505,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "ComponentPlaceholderStroked",
             Name = "component_placeholder_stroked",
-            Title = "Component Placeholder Stroked",
+            Title = "ComponentPlaceholderStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ComponentPlaceholderStroked(),
-            Keywords = ["component_placeholder_stroked", "ComponentPlaceholderStroked", "Component Placeholder Stroked", "component_placeholder_stroked", "ComponentPlaceholderStroked"],
+            Keywords = ["component_placeholder_stroked", "ComponentPlaceholderStroked", "component_placeholder_stroked", "ComponentPlaceholderStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ComponentPlaceholderStroked)
         },
         new IconInfo()
@@ -1516,9 +1516,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "ComponentStroked",
             Name = "component_stroked",
-            Title = "Component Stroked",
+            Title = "ComponentStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ComponentStroked(),
-            Keywords = ["component_stroked", "ComponentStroked", "Component Stroked", "component_stroked", "ComponentStroked"],
+            Keywords = ["component_stroked", "ComponentStroked", "component_stroked", "ComponentStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ComponentStroked)
         },
         new IconInfo()
@@ -1527,9 +1527,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ConfigStroked",
             Name = "config_stroked",
-            Title = "Config Stroked",
+            Title = "ConfigStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ConfigStroked(),
-            Keywords = ["config_stroked", "ConfigStroked", "Config Stroked", "config_stroked", "ConfigStroked"],
+            Keywords = ["config_stroked", "ConfigStroked", "config_stroked", "ConfigStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ConfigStroked)
         },
         new IconInfo()
@@ -1538,9 +1538,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "ConnectionPoint1",
             Name = "connection_point_1",
-            Title = "Connection Point1",
+            Title = "ConnectionPoint1",
             Creator = () => new Irihi.Iconica.Semi.Icons.ConnectionPoint1(),
-            Keywords = ["connection_point_1", "ConnectionPoint1", "Connection Point1", "connection_point_1", "ConnectionPoint1"],
+            Keywords = ["connection_point_1", "ConnectionPoint1", "connection_point_1", "ConnectionPoint1"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ConnectionPoint1)
         },
         new IconInfo()
@@ -1549,9 +1549,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "ConnectionPoint2",
             Name = "connection_point_2",
-            Title = "Connection Point2",
+            Title = "ConnectionPoint2",
             Creator = () => new Irihi.Iconica.Semi.Icons.ConnectionPoint2(),
-            Keywords = ["connection_point_2", "ConnectionPoint2", "Connection Point2", "connection_point_2", "ConnectionPoint2"],
+            Keywords = ["connection_point_2", "ConnectionPoint2", "connection_point_2", "ConnectionPoint2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ConnectionPoint2)
         },
         new IconInfo()
@@ -1562,7 +1562,7 @@ public partial class IconInfo
             Name = "contrast",
             Title = "Contrast",
             Creator = () => new Irihi.Iconica.Semi.Icons.Contrast(),
-            Keywords = ["contrast", "Contrast", "Contrast", "contrast", "Contrast"],
+            Keywords = ["contrast", "Contrast", "contrast", "Contrast"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Contrast)
         },
         new IconInfo()
@@ -1573,7 +1573,7 @@ public partial class IconInfo
             Name = "copy",
             Title = "Copy",
             Creator = () => new Irihi.Iconica.Semi.Icons.Copy(),
-            Keywords = ["copy", "Copy", "Copy", "copy", "Copy"],
+            Keywords = ["copy", "Copy", "copy", "Copy"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Copy)
         },
         new IconInfo()
@@ -1582,9 +1582,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "CopyAdd",
             Name = "copy_add",
-            Title = "Copy Add",
+            Title = "CopyAdd",
             Creator = () => new Irihi.Iconica.Semi.Icons.CopyAdd(),
-            Keywords = ["copy_add", "CopyAdd", "Copy Add", "copy_add", "CopyAdd"],
+            Keywords = ["copy_add", "CopyAdd", "copy_add", "CopyAdd"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CopyAdd)
         },
         new IconInfo()
@@ -1593,9 +1593,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "CopyStroked",
             Name = "copy_stroked",
-            Title = "Copy Stroked",
+            Title = "CopyStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CopyStroked(),
-            Keywords = ["copy_stroked", "CopyStroked", "Copy Stroked", "copy_stroked", "CopyStroked"],
+            Keywords = ["copy_stroked", "CopyStroked", "copy_stroked", "CopyStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CopyStroked)
         },
         new IconInfo()
@@ -1604,9 +1604,9 @@ public partial class IconInfo
             CategoryChinese = "编辑器",
             ClassName = "CornerRadiusStroked",
             Name = "corner_radius_stroked",
-            Title = "Corner Radius Stroked",
+            Title = "CornerRadiusStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CornerRadiusStroked(),
-            Keywords = ["corner_radius_stroked", "CornerRadiusStroked", "Corner Radius Stroked", "corner_radius_stroked", "CornerRadiusStroked"],
+            Keywords = ["corner_radius_stroked", "CornerRadiusStroked", "corner_radius_stroked", "CornerRadiusStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CornerRadiusStroked)
         },
         new IconInfo()
@@ -1615,9 +1615,9 @@ public partial class IconInfo
             CategoryChinese = "商业",
             ClassName = "CreditCard",
             Name = "credit_card",
-            Title = "Credit Card",
+            Title = "CreditCard",
             Creator = () => new Irihi.Iconica.Semi.Icons.CreditCard(),
-            Keywords = ["credit_card", "CreditCard", "Credit Card", "credit_card", "CreditCard"],
+            Keywords = ["credit_card", "CreditCard", "credit_card", "CreditCard"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CreditCard)
         },
         new IconInfo()
@@ -1626,9 +1626,9 @@ public partial class IconInfo
             CategoryChinese = "商业",
             ClassName = "CreditCardStroked",
             Name = "credit_card_stroked",
-            Title = "Credit Card Stroked",
+            Title = "CreditCardStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CreditCardStroked(),
-            Keywords = ["credit_card_stroked", "CreditCardStroked", "Credit Card Stroked", "credit_card_stroked", "CreditCardStroked"],
+            Keywords = ["credit_card_stroked", "CreditCardStroked", "credit_card_stroked", "CreditCardStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CreditCardStroked)
         },
         new IconInfo()
@@ -1639,7 +1639,7 @@ public partial class IconInfo
             Name = "crop",
             Title = "Crop",
             Creator = () => new Irihi.Iconica.Semi.Icons.Crop(),
-            Keywords = ["crop", "Crop", "Crop", "crop", "Crop"],
+            Keywords = ["crop", "Crop", "crop", "Crop"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Crop)
         },
         new IconInfo()
@@ -1648,9 +1648,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "CrossCircleStroked",
             Name = "cross_circle_stroked",
-            Title = "Cross Circle Stroked",
+            Title = "CrossCircleStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CrossCircleStroked(),
-            Keywords = ["cross_circle_stroked", "CrossCircleStroked", "Cross Circle Stroked", "cross_circle_stroked", "CrossCircleStroked"],
+            Keywords = ["cross_circle_stroked", "CrossCircleStroked", "cross_circle_stroked", "CrossCircleStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CrossCircleStroked)
         },
         new IconInfo()
@@ -1659,9 +1659,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "CrossStroked",
             Name = "cross_stroked",
-            Title = "Cross Stroked",
+            Title = "CrossStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CrossStroked(),
-            Keywords = ["cross_stroked", "CrossStroked", "Cross Stroked", "cross_stroked", "CrossStroked"],
+            Keywords = ["cross_stroked", "CrossStroked", "cross_stroked", "CrossStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CrossStroked)
         },
         new IconInfo()
@@ -1672,7 +1672,7 @@ public partial class IconInfo
             Name = "crown",
             Title = "Crown",
             Creator = () => new Irihi.Iconica.Semi.Icons.Crown(),
-            Keywords = ["crown", "Crown", "Crown", "crown", "Crown"],
+            Keywords = ["crown", "Crown", "crown", "Crown"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Crown)
         },
         new IconInfo()
@@ -1681,9 +1681,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "CrownStroked",
             Name = "crown_stroked",
-            Title = "Crown Stroked",
+            Title = "CrownStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CrownStroked(),
-            Keywords = ["crown_stroked", "CrownStroked", "Crown Stroked", "crown_stroked", "CrownStroked"],
+            Keywords = ["crown_stroked", "CrownStroked", "crown_stroked", "CrownStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CrownStroked)
         },
         new IconInfo()
@@ -1692,9 +1692,9 @@ public partial class IconInfo
             CategoryChinese = "无障碍",
             ClassName = "CustomerSupport",
             Name = "customer_support",
-            Title = "Customer Support",
+            Title = "CustomerSupport",
             Creator = () => new Irihi.Iconica.Semi.Icons.CustomerSupport(),
-            Keywords = ["customer_support", "CustomerSupport", "Customer Support", "customer_support", "CustomerSupport"],
+            Keywords = ["customer_support", "CustomerSupport", "customer_support", "CustomerSupport"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CustomerSupport)
         },
         new IconInfo()
@@ -1703,9 +1703,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "CustomerSupportStroked",
             Name = "customer_support_stroked",
-            Title = "Customer Support Stroked",
+            Title = "CustomerSupportStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.CustomerSupportStroked(),
-            Keywords = ["customer_support_stroked", "CustomerSupportStroked", "Customer Support Stroked", "customer_support_stroked", "CustomerSupportStroked"],
+            Keywords = ["customer_support_stroked", "CustomerSupportStroked", "customer_support_stroked", "CustomerSupportStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.CustomerSupportStroked)
         },
         new IconInfo()
@@ -1716,7 +1716,7 @@ public partial class IconInfo
             Name = "customize",
             Title = "Customize",
             Creator = () => new Irihi.Iconica.Semi.Icons.Customize(),
-            Keywords = ["customize", "Customize", "Customize", "customize", "Customize"],
+            Keywords = ["customize", "Customize", "customize", "Customize"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Customize)
         },
         new IconInfo()
@@ -1727,7 +1727,7 @@ public partial class IconInfo
             Name = "delete",
             Title = "Delete",
             Creator = () => new Irihi.Iconica.Semi.Icons.Delete(),
-            Keywords = ["delete", "Delete", "Delete", "delete", "Delete"],
+            Keywords = ["delete", "Delete", "delete", "Delete"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Delete)
         },
         new IconInfo()
@@ -1736,9 +1736,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "DeleteStroked",
             Name = "delete_stroked",
-            Title = "Delete Stroked",
+            Title = "DeleteStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.DeleteStroked(),
-            Keywords = ["delete_stroked", "DeleteStroked", "Delete Stroked", "delete_stroked", "DeleteStroked"],
+            Keywords = ["delete_stroked", "DeleteStroked", "delete_stroked", "DeleteStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.DeleteStroked)
         },
         new IconInfo()
@@ -1749,7 +1749,7 @@ public partial class IconInfo
             Name = "descend",
             Title = "Descend",
             Creator = () => new Irihi.Iconica.Semi.Icons.Descend(),
-            Keywords = ["descend", "Descend", "Descend", "descend", "Descend"],
+            Keywords = ["descend", "Descend", "descend", "Descend"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Descend)
         },
         new IconInfo()
@@ -1760,7 +1760,7 @@ public partial class IconInfo
             Name = "descend2",
             Title = "Descend2",
             Creator = () => new Irihi.Iconica.Semi.Icons.Descend2(),
-            Keywords = ["descend2", "Descend2", "Descend2", "descend2", "Descend2"],
+            Keywords = ["descend2", "Descend2", "descend2", "Descend2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Descend2)
         },
         new IconInfo()
@@ -1771,7 +1771,7 @@ public partial class IconInfo
             Name = "desktop",
             Title = "Desktop",
             Creator = () => new Irihi.Iconica.Semi.Icons.Desktop(),
-            Keywords = ["desktop", "Desktop", "Desktop", "desktop", "Desktop"],
+            Keywords = ["desktop", "Desktop", "desktop", "Desktop"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Desktop)
         },
         new IconInfo()
@@ -1782,7 +1782,7 @@ public partial class IconInfo
             Name = "disc",
             Title = "Disc",
             Creator = () => new Irihi.Iconica.Semi.Icons.Disc(),
-            Keywords = ["disc", "Disc", "Disc", "disc", "Disc"],
+            Keywords = ["disc", "Disc", "disc", "Disc"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Disc)
         },
         new IconInfo()
@@ -1791,9 +1791,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "DislikeThumb",
             Name = "dislike_thumb",
-            Title = "Dislike Thumb",
+            Title = "DislikeThumb",
             Creator = () => new Irihi.Iconica.Semi.Icons.DislikeThumb(),
-            Keywords = ["dislike_thumb", "DislikeThumb", "Dislike Thumb", "dislike_thumb", "DislikeThumb"],
+            Keywords = ["dislike_thumb", "DislikeThumb", "dislike_thumb", "DislikeThumb"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.DislikeThumb)
         },
         new IconInfo()
@@ -1804,7 +1804,7 @@ public partial class IconInfo
             Name = "divide",
             Title = "Divide",
             Creator = () => new Irihi.Iconica.Semi.Icons.Divide(),
-            Keywords = ["divide", "Divide", "Divide", "divide", "Divide"],
+            Keywords = ["divide", "Divide", "divide", "Divide"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Divide)
         },
         new IconInfo()
@@ -1813,9 +1813,9 @@ public partial class IconInfo
             CategoryChinese = "品牌",
             ClassName = "DongchediLogo",
             Name = "dongchedi_logo",
-            Title = "Dongchedi Logo",
+            Title = "DongchediLogo",
             Creator = () => new Irihi.Iconica.Semi.Icons.DongchediLogo(),
-            Keywords = ["dongchedi_logo", "DongchediLogo", "Dongchedi Logo", "dongchedi_logo", "DongchediLogo"],
+            Keywords = ["dongchedi_logo", "DongchediLogo", "dongchedi_logo", "DongchediLogo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.DongchediLogo)
         },
         new IconInfo()
@@ -1824,9 +1824,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "DoubleChevronLeft",
             Name = "double_chevron_left",
-            Title = "Double Chevron Left",
+            Title = "DoubleChevronLeft",
             Creator = () => new Irihi.Iconica.Semi.Icons.DoubleChevronLeft(),
-            Keywords = ["double_chevron_left", "DoubleChevronLeft", "Double Chevron Left", "double_chevron_left", "DoubleChevronLeft"],
+            Keywords = ["double_chevron_left", "DoubleChevronLeft", "double_chevron_left", "DoubleChevronLeft"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.DoubleChevronLeft)
         },
         new IconInfo()
@@ -1835,9 +1835,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "DoubleChevronRight",
             Name = "double_chevron_right",
-            Title = "Double Chevron Right",
+            Title = "DoubleChevronRight",
             Creator = () => new Irihi.Iconica.Semi.Icons.DoubleChevronRight(),
-            Keywords = ["double_chevron_right", "DoubleChevronRight", "Double Chevron Right", "double_chevron_right", "DoubleChevronRight"],
+            Keywords = ["double_chevron_right", "DoubleChevronRight", "double_chevron_right", "DoubleChevronRight"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.DoubleChevronRight)
         },
         new IconInfo()
@@ -1846,9 +1846,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "DownCircle",
             Name = "down_circle",
-            Title = "Down Circle",
+            Title = "DownCircle",
             Creator = () => new Irihi.Iconica.Semi.Icons.DownCircle(),
-            Keywords = ["down_circle", "DownCircle", "Down Circle", "down_circle", "DownCircle"],
+            Keywords = ["down_circle", "DownCircle", "down_circle", "DownCircle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.DownCircle)
         },
         new IconInfo()
@@ -1857,9 +1857,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "DownCircleStroked",
             Name = "down_circle_stroked",
-            Title = "Down Circle Stroked",
+            Title = "DownCircleStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.DownCircleStroked(),
-            Keywords = ["down_circle_stroked", "DownCircleStroked", "Down Circle Stroked", "down_circle_stroked", "DownCircleStroked"],
+            Keywords = ["down_circle_stroked", "DownCircleStroked", "down_circle_stroked", "DownCircleStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.DownCircleStroked)
         },
         new IconInfo()
@@ -1870,7 +1870,7 @@ public partial class IconInfo
             Name = "download",
             Title = "Download",
             Creator = () => new Irihi.Iconica.Semi.Icons.Download(),
-            Keywords = ["download", "Download", "Download", "download", "Download"],
+            Keywords = ["download", "Download", "download", "Download"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Download)
         },
         new IconInfo()
@@ -1879,9 +1879,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "DownloadStroked",
             Name = "download_stroked",
-            Title = "Download Stroked",
+            Title = "DownloadStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.DownloadStroked(),
-            Keywords = ["download_stroked", "DownloadStroked", "Download Stroked", "download_stroked", "DownloadStroked"],
+            Keywords = ["download_stroked", "DownloadStroked", "download_stroked", "DownloadStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.DownloadStroked)
         },
         new IconInfo()
@@ -1892,7 +1892,7 @@ public partial class IconInfo
             Name = "duration",
             Title = "Duration",
             Creator = () => new Irihi.Iconica.Semi.Icons.Duration(),
-            Keywords = ["duration", "Duration", "Duration", "duration", "Duration"],
+            Keywords = ["duration", "Duration", "duration", "Duration"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Duration)
         },
         new IconInfo()
@@ -1903,7 +1903,7 @@ public partial class IconInfo
             Name = "edit",
             Title = "Edit",
             Creator = () => new Irihi.Iconica.Semi.Icons.Edit(),
-            Keywords = ["edit", "Edit", "Edit", "edit", "Edit"],
+            Keywords = ["edit", "Edit", "edit", "Edit"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Edit)
         },
         new IconInfo()
@@ -1914,7 +1914,7 @@ public partial class IconInfo
             Name = "edit_2",
             Title = "Edit2",
             Creator = () => new Irihi.Iconica.Semi.Icons.Edit2(),
-            Keywords = ["edit_2", "Edit2", "Edit2", "edit_2", "Edit2"],
+            Keywords = ["edit_2", "Edit2", "edit_2", "Edit2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Edit2)
         },
         new IconInfo()
@@ -1923,9 +1923,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "Edit2Stroked",
             Name = "edit_2_stroked",
-            Title = "Edit2 Stroked",
+            Title = "Edit2Stroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.Edit2Stroked(),
-            Keywords = ["edit_2_stroked", "Edit2Stroked", "Edit2 Stroked", "edit_2_stroked", "Edit2Stroked"],
+            Keywords = ["edit_2_stroked", "Edit2Stroked", "edit_2_stroked", "Edit2Stroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Edit2Stroked)
         },
         new IconInfo()
@@ -1934,9 +1934,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "EditStroked",
             Name = "edit_stroked",
-            Title = "Edit Stroked",
+            Title = "EditStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.EditStroked(),
-            Keywords = ["edit_stroked", "EditStroked", "Edit Stroked", "edit_stroked", "EditStroked"],
+            Keywords = ["edit_stroked", "EditStroked", "edit_stroked", "EditStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.EditStroked)
         },
         new IconInfo()
@@ -1945,9 +1945,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ElementStroked",
             Name = "element_stroked",
-            Title = "Element Stroked",
+            Title = "ElementStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ElementStroked(),
-            Keywords = ["element_stroked", "ElementStroked", "Element Stroked", "element_stroked", "ElementStroked"],
+            Keywords = ["element_stroked", "ElementStroked", "element_stroked", "ElementStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ElementStroked)
         },
         new IconInfo()
@@ -1958,7 +1958,7 @@ public partial class IconInfo
             Name = "emoji",
             Title = "Emoji",
             Creator = () => new Irihi.Iconica.Semi.Icons.Emoji(),
-            Keywords = ["emoji", "Emoji", "Emoji", "emoji", "Emoji"],
+            Keywords = ["emoji", "Emoji", "emoji", "Emoji"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Emoji)
         },
         new IconInfo()
@@ -1969,7 +1969,7 @@ public partial class IconInfo
             Name = "excel",
             Title = "Excel",
             Creator = () => new Irihi.Iconica.Semi.Icons.Excel(),
-            Keywords = ["excel", "Excel", "Excel", "excel", "Excel"],
+            Keywords = ["excel", "Excel", "excel", "Excel"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Excel)
         },
         new IconInfo()
@@ -1980,7 +1980,7 @@ public partial class IconInfo
             Name = "exit",
             Title = "Exit",
             Creator = () => new Irihi.Iconica.Semi.Icons.Exit(),
-            Keywords = ["exit", "Exit", "Exit", "exit", "Exit"],
+            Keywords = ["exit", "Exit", "exit", "Exit"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Exit)
         },
         new IconInfo()
@@ -1991,7 +1991,7 @@ public partial class IconInfo
             Name = "expand",
             Title = "Expand",
             Creator = () => new Irihi.Iconica.Semi.Icons.Expand(),
-            Keywords = ["expand", "Expand", "Expand", "expand", "Expand"],
+            Keywords = ["expand", "Expand", "expand", "Expand"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Expand)
         },
         new IconInfo()
@@ -2002,7 +2002,7 @@ public partial class IconInfo
             Name = "export",
             Title = "Export",
             Creator = () => new Irihi.Iconica.Semi.Icons.Export(),
-            Keywords = ["export", "Export", "Export", "export", "Export"],
+            Keywords = ["export", "Export", "export", "Export"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Export)
         },
         new IconInfo()
@@ -2011,9 +2011,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "ExternalOpen",
             Name = "external_open",
-            Title = "External Open",
+            Title = "ExternalOpen",
             Creator = () => new Irihi.Iconica.Semi.Icons.ExternalOpen(),
-            Keywords = ["external_open", "ExternalOpen", "External Open", "external_open", "ExternalOpen"],
+            Keywords = ["external_open", "ExternalOpen", "external_open", "ExternalOpen"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ExternalOpen)
         },
         new IconInfo()
@@ -2022,9 +2022,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "ExternalOpenStroked",
             Name = "external_open_stroked",
-            Title = "External Open Stroked",
+            Title = "ExternalOpenStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ExternalOpenStroked(),
-            Keywords = ["external_open_stroked", "ExternalOpenStroked", "External Open Stroked", "external_open_stroked", "ExternalOpenStroked"],
+            Keywords = ["external_open_stroked", "ExternalOpenStroked", "external_open_stroked", "ExternalOpenStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ExternalOpenStroked)
         },
         new IconInfo()
@@ -2033,9 +2033,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "EyeClosed",
             Name = "eye_closed",
-            Title = "Eye Closed",
+            Title = "EyeClosed",
             Creator = () => new Irihi.Iconica.Semi.Icons.EyeClosed(),
-            Keywords = ["eye_closed", "EyeClosed", "Eye Closed", "eye_closed", "EyeClosed"],
+            Keywords = ["eye_closed", "EyeClosed", "eye_closed", "EyeClosed"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.EyeClosed)
         },
         new IconInfo()
@@ -2044,9 +2044,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "EyeClosedSolid",
             Name = "eye_closed_solid",
-            Title = "Eye Closed Solid",
+            Title = "EyeClosedSolid",
             Creator = () => new Irihi.Iconica.Semi.Icons.EyeClosedSolid(),
-            Keywords = ["eye_closed_solid", "EyeClosedSolid", "Eye Closed Solid", "eye_closed_solid", "EyeClosedSolid"],
+            Keywords = ["eye_closed_solid", "EyeClosedSolid", "eye_closed_solid", "EyeClosedSolid"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.EyeClosedSolid)
         },
         new IconInfo()
@@ -2055,9 +2055,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "EyeClosedSolidStroked",
             Name = "eye_closed_solid_stroked",
-            Title = "Eye Closed Solid Stroked",
+            Title = "EyeClosedSolidStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.EyeClosedSolidStroked(),
-            Keywords = ["eye_closed_solid_stroked", "EyeClosedSolidStroked", "Eye Closed Solid Stroked", "eye_closed_solid_stroked", "EyeClosedSolidStroked"],
+            Keywords = ["eye_closed_solid_stroked", "EyeClosedSolidStroked", "eye_closed_solid_stroked", "EyeClosedSolidStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.EyeClosedSolidStroked)
         },
         new IconInfo()
@@ -2066,9 +2066,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "EyeClosedStroked",
             Name = "eye_closed_stroked",
-            Title = "Eye Closed Stroked",
+            Title = "EyeClosedStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.EyeClosedStroked(),
-            Keywords = ["eye_closed_stroked", "EyeClosedStroked", "Eye Closed Stroked", "eye_closed_stroked", "EyeClosedStroked"],
+            Keywords = ["eye_closed_stroked", "EyeClosedStroked", "eye_closed_stroked", "EyeClosedStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.EyeClosedStroked)
         },
         new IconInfo()
@@ -2077,9 +2077,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "EyeOpened",
             Name = "eye_opened",
-            Title = "Eye Opened",
+            Title = "EyeOpened",
             Creator = () => new Irihi.Iconica.Semi.Icons.EyeOpened(),
-            Keywords = ["eye_opened", "EyeOpened", "Eye Opened", "eye_opened", "EyeOpened"],
+            Keywords = ["eye_opened", "EyeOpened", "eye_opened", "EyeOpened"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.EyeOpened)
         },
         new IconInfo()
@@ -2088,9 +2088,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "EyeOpenedStroked",
             Name = "eye_opened_stroked",
-            Title = "Eye Opened Stroked",
+            Title = "EyeOpenedStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.EyeOpenedStroked(),
-            Keywords = ["eye_opened_stroked", "EyeOpenedStroked", "Eye Opened Stroked", "eye_opened_stroked", "EyeOpenedStroked"],
+            Keywords = ["eye_opened_stroked", "EyeOpenedStroked", "eye_opened_stroked", "EyeOpenedStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.EyeOpenedStroked)
         },
         new IconInfo()
@@ -2101,7 +2101,7 @@ public partial class IconInfo
             Name = "eyedropper",
             Title = "Eyedropper",
             Creator = () => new Irihi.Iconica.Semi.Icons.Eyedropper(),
-            Keywords = ["eyedropper", "Eyedropper", "Eyedropper", "eyedropper", "Eyedropper"],
+            Keywords = ["eyedropper", "Eyedropper", "eyedropper", "Eyedropper"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Eyedropper)
         },
         new IconInfo()
@@ -2112,7 +2112,7 @@ public partial class IconInfo
             Name = "facebook",
             Title = "Facebook",
             Creator = () => new Irihi.Iconica.Semi.Icons.Facebook(),
-            Keywords = ["facebook", "Facebook", "Facebook", "facebook", "Facebook"],
+            Keywords = ["facebook", "Facebook", "facebook", "Facebook"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Facebook)
         },
         new IconInfo()
@@ -2121,9 +2121,9 @@ public partial class IconInfo
             CategoryChinese = "品牌",
             ClassName = "FaceuLogo",
             Name = "faceu_logo",
-            Title = "Faceu Logo",
+            Title = "FaceuLogo",
             Creator = () => new Irihi.Iconica.Semi.Icons.FaceuLogo(),
-            Keywords = ["faceu_logo", "FaceuLogo", "Faceu Logo", "faceu_logo", "FaceuLogo"],
+            Keywords = ["faceu_logo", "FaceuLogo", "faceu_logo", "FaceuLogo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FaceuLogo)
         },
         new IconInfo()
@@ -2132,9 +2132,9 @@ public partial class IconInfo
             CategoryChinese = "音乐",
             ClassName = "FastForward",
             Name = "fast_forward",
-            Title = "Fast Forward",
+            Title = "FastForward",
             Creator = () => new Irihi.Iconica.Semi.Icons.FastForward(),
-            Keywords = ["fast_forward", "FastForward", "Fast Forward", "fast_forward", "FastForward"],
+            Keywords = ["fast_forward", "FastForward", "fast_forward", "FastForward"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FastForward)
         },
         new IconInfo()
@@ -2143,9 +2143,9 @@ public partial class IconInfo
             CategoryChinese = "Other",
             ClassName = "FastFoward",
             Name = "fast_foward",
-            Title = "Fast Foward",
+            Title = "FastFoward",
             Creator = () => new Irihi.Iconica.Semi.Icons.FastFoward(),
-            Keywords = ["fast_foward", "FastFoward", "Fast Foward", "fast_foward", "FastFoward"],
+            Keywords = ["fast_foward", "FastFoward", "fast_foward", "FastFoward"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FastFoward)
         },
         new IconInfo()
@@ -2154,9 +2154,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "FavoriteList",
             Name = "favorite_list",
-            Title = "Favorite List",
+            Title = "FavoriteList",
             Creator = () => new Irihi.Iconica.Semi.Icons.FavoriteList(),
-            Keywords = ["favorite_list", "FavoriteList", "Favorite List", "favorite_list", "FavoriteList"],
+            Keywords = ["favorite_list", "FavoriteList", "favorite_list", "FavoriteList"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FavoriteList)
         },
         new IconInfo()
@@ -2165,9 +2165,9 @@ public partial class IconInfo
             CategoryChinese = "品牌",
             ClassName = "FeishuLogo",
             Name = "feishu_logo",
-            Title = "Feishu Logo",
+            Title = "FeishuLogo",
             Creator = () => new Irihi.Iconica.Semi.Icons.FeishuLogo(),
-            Keywords = ["feishu_logo", "FeishuLogo", "Feishu Logo", "feishu_logo", "FeishuLogo"],
+            Keywords = ["feishu_logo", "FeishuLogo", "feishu_logo", "FeishuLogo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FeishuLogo)
         },
         new IconInfo()
@@ -2178,7 +2178,7 @@ public partial class IconInfo
             Name = "female",
             Title = "Female",
             Creator = () => new Irihi.Iconica.Semi.Icons.Female(),
-            Keywords = ["female", "Female", "Female", "female", "Female"],
+            Keywords = ["female", "Female", "female", "Female"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Female)
         },
         new IconInfo()
@@ -2189,7 +2189,7 @@ public partial class IconInfo
             Name = "figma",
             Title = "Figma",
             Creator = () => new Irihi.Iconica.Semi.Icons.Figma(),
-            Keywords = ["figma", "Figma", "Figma", "figma", "Figma"],
+            Keywords = ["figma", "Figma", "figma", "Figma"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Figma)
         },
         new IconInfo()
@@ -2200,7 +2200,7 @@ public partial class IconInfo
             Name = "file",
             Title = "File",
             Creator = () => new Irihi.Iconica.Semi.Icons.File(),
-            Keywords = ["file", "File", "File", "file", "File"],
+            Keywords = ["file", "File", "file", "File"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.File)
         },
         new IconInfo()
@@ -2209,9 +2209,9 @@ public partial class IconInfo
             CategoryChinese = "编辑器",
             ClassName = "FillStroked",
             Name = "fill_stroked",
-            Title = "Fill Stroked",
+            Title = "FillStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.FillStroked(),
-            Keywords = ["fill_stroked", "FillStroked", "Fill Stroked", "fill_stroked", "FillStroked"],
+            Keywords = ["fill_stroked", "FillStroked", "fill_stroked", "FillStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FillStroked)
         },
         new IconInfo()
@@ -2220,9 +2220,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "FilledArrowDown",
             Name = "filled_arrow_down",
-            Title = "Filled Arrow Down",
+            Title = "FilledArrowDown",
             Creator = () => new Irihi.Iconica.Semi.Icons.FilledArrowDown(),
-            Keywords = ["filled_arrow_down", "FilledArrowDown", "Filled Arrow Down", "filled_arrow_down", "FilledArrowDown"],
+            Keywords = ["filled_arrow_down", "FilledArrowDown", "filled_arrow_down", "FilledArrowDown"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FilledArrowDown)
         },
     ];
@@ -2235,9 +2235,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "FilledArrowUp",
             Name = "filled_arrow_up",
-            Title = "Filled Arrow Up",
+            Title = "FilledArrowUp",
             Creator = () => new Irihi.Iconica.Semi.Icons.FilledArrowUp(),
-            Keywords = ["filled_arrow_up", "FilledArrowUp", "Filled Arrow Up", "filled_arrow_up", "FilledArrowUp"],
+            Keywords = ["filled_arrow_up", "FilledArrowUp", "filled_arrow_up", "FilledArrowUp"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FilledArrowUp)
         },
         new IconInfo()
@@ -2246,9 +2246,9 @@ public partial class IconInfo
             CategoryChinese = "图像与视频",
             ClassName = "FilpVertical",
             Name = "filp_vertical",
-            Title = "Filp Vertical",
+            Title = "FilpVertical",
             Creator = () => new Irihi.Iconica.Semi.Icons.FilpVertical(),
-            Keywords = ["filp_vertical", "FilpVertical", "Filp Vertical", "filp_vertical", "FilpVertical"],
+            Keywords = ["filp_vertical", "FilpVertical", "filp_vertical", "FilpVertical"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FilpVertical)
         },
         new IconInfo()
@@ -2259,7 +2259,7 @@ public partial class IconInfo
             Name = "filter",
             Title = "Filter",
             Creator = () => new Irihi.Iconica.Semi.Icons.Filter(),
-            Keywords = ["filter", "Filter", "Filter", "filter", "Filter"],
+            Keywords = ["filter", "Filter", "filter", "Filter"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Filter)
         },
         new IconInfo()
@@ -2268,9 +2268,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "FilterStroked",
             Name = "filter_stroked",
-            Title = "Filter Stroked",
+            Title = "FilterStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.FilterStroked(),
-            Keywords = ["filter_stroked", "FilterStroked", "Filter Stroked", "filter_stroked", "FilterStroked"],
+            Keywords = ["filter_stroked", "FilterStroked", "filter_stroked", "FilterStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FilterStroked)
         },
         new IconInfo()
@@ -2279,9 +2279,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "FingerLeftStroked",
             Name = "finger_left_stroked",
-            Title = "Finger Left Stroked",
+            Title = "FingerLeftStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.FingerLeftStroked(),
-            Keywords = ["finger_left_stroked", "FingerLeftStroked", "Finger Left Stroked", "finger_left_stroked", "FingerLeftStroked"],
+            Keywords = ["finger_left_stroked", "FingerLeftStroked", "finger_left_stroked", "FingerLeftStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FingerLeftStroked)
         },
         new IconInfo()
@@ -2290,9 +2290,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "FixedStroked",
             Name = "fixed_stroked",
-            Title = "Fixed Stroked",
+            Title = "FixedStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.FixedStroked(),
-            Keywords = ["fixed_stroked", "FixedStroked", "Fixed Stroked", "fixed_stroked", "FixedStroked"],
+            Keywords = ["fixed_stroked", "FixedStroked", "fixed_stroked", "FixedStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FixedStroked)
         },
         new IconInfo()
@@ -2303,7 +2303,7 @@ public partial class IconInfo
             Name = "flag",
             Title = "Flag",
             Creator = () => new Irihi.Iconica.Semi.Icons.Flag(),
-            Keywords = ["flag", "Flag", "Flag", "flag", "Flag"],
+            Keywords = ["flag", "Flag", "flag", "Flag"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Flag)
         },
         new IconInfo()
@@ -2312,9 +2312,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "FlagStroked",
             Name = "flag_stroked",
-            Title = "Flag Stroked",
+            Title = "FlagStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.FlagStroked(),
-            Keywords = ["flag_stroked", "FlagStroked", "Flag Stroked", "flag_stroked", "FlagStroked"],
+            Keywords = ["flag_stroked", "FlagStroked", "flag_stroked", "FlagStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FlagStroked)
         },
         new IconInfo()
@@ -2323,9 +2323,9 @@ public partial class IconInfo
             CategoryChinese = "图像与视频",
             ClassName = "FlipHorizontal",
             Name = "flip_horizontal",
-            Title = "Flip Horizontal",
+            Title = "FlipHorizontal",
             Creator = () => new Irihi.Iconica.Semi.Icons.FlipHorizontal(),
-            Keywords = ["flip_horizontal", "FlipHorizontal", "Flip Horizontal", "flip_horizontal", "FlipHorizontal"],
+            Keywords = ["flip_horizontal", "FlipHorizontal", "flip_horizontal", "FlipHorizontal"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FlipHorizontal)
         },
         new IconInfo()
@@ -2334,9 +2334,9 @@ public partial class IconInfo
             CategoryChinese = "图表与图示",
             ClassName = "FlowChartStroked",
             Name = "flow_chart_stroked",
-            Title = "Flow Chart Stroked",
+            Title = "FlowChartStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.FlowChartStroked(),
-            Keywords = ["flow_chart_stroked", "FlowChartStroked", "Flow Chart Stroked", "flow_chart_stroked", "FlowChartStroked"],
+            Keywords = ["flow_chart_stroked", "FlowChartStroked", "flow_chart_stroked", "FlowChartStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FlowChartStroked)
         },
         new IconInfo()
@@ -2347,7 +2347,7 @@ public partial class IconInfo
             Name = "folder",
             Title = "Folder",
             Creator = () => new Irihi.Iconica.Semi.Icons.Folder(),
-            Keywords = ["folder", "Folder", "Folder", "folder", "Folder"],
+            Keywords = ["folder", "Folder", "folder", "Folder"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Folder)
         },
         new IconInfo()
@@ -2356,9 +2356,9 @@ public partial class IconInfo
             CategoryChinese = "文件与文件夹",
             ClassName = "FolderOpen",
             Name = "folder_open",
-            Title = "Folder Open",
+            Title = "FolderOpen",
             Creator = () => new Irihi.Iconica.Semi.Icons.FolderOpen(),
-            Keywords = ["folder_open", "FolderOpen", "Folder Open", "folder_open", "FolderOpen"],
+            Keywords = ["folder_open", "FolderOpen", "folder_open", "FolderOpen"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FolderOpen)
         },
         new IconInfo()
@@ -2367,9 +2367,9 @@ public partial class IconInfo
             CategoryChinese = "文件与文件夹",
             ClassName = "FolderOpenStroked",
             Name = "folder_open_stroked",
-            Title = "Folder Open Stroked",
+            Title = "FolderOpenStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.FolderOpenStroked(),
-            Keywords = ["folder_open_stroked", "FolderOpenStroked", "Folder Open Stroked", "folder_open_stroked", "FolderOpenStroked"],
+            Keywords = ["folder_open_stroked", "FolderOpenStroked", "folder_open_stroked", "FolderOpenStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FolderOpenStroked)
         },
         new IconInfo()
@@ -2378,9 +2378,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "FolderStroked",
             Name = "folder_stroked",
-            Title = "Folder Stroked",
+            Title = "FolderStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.FolderStroked(),
-            Keywords = ["folder_stroked", "FolderStroked", "Folder Stroked", "folder_stroked", "FolderStroked"],
+            Keywords = ["folder_stroked", "FolderStroked", "folder_stroked", "FolderStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FolderStroked)
         },
         new IconInfo()
@@ -2389,9 +2389,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "FollowStroked",
             Name = "follow_stroked",
-            Title = "Follow Stroked",
+            Title = "FollowStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.FollowStroked(),
-            Keywords = ["follow_stroked", "FollowStroked", "Follow Stroked", "follow_stroked", "FollowStroked"],
+            Keywords = ["follow_stroked", "FollowStroked", "follow_stroked", "FollowStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FollowStroked)
         },
         new IconInfo()
@@ -2402,7 +2402,7 @@ public partial class IconInfo
             Name = "font",
             Title = "Font",
             Creator = () => new Irihi.Iconica.Semi.Icons.Font(),
-            Keywords = ["font", "Font", "Font", "font", "Font"],
+            Keywords = ["font", "Font", "font", "Font"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Font)
         },
         new IconInfo()
@@ -2411,9 +2411,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "FontColor",
             Name = "font_color",
-            Title = "Font Color",
+            Title = "FontColor",
             Creator = () => new Irihi.Iconica.Semi.Icons.FontColor(),
-            Keywords = ["font_color", "FontColor", "Font Color", "font_color", "FontColor"],
+            Keywords = ["font_color", "FontColor", "font_color", "FontColor"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FontColor)
         },
         new IconInfo()
@@ -2424,7 +2424,7 @@ public partial class IconInfo
             Name = "forward",
             Title = "Forward",
             Creator = () => new Irihi.Iconica.Semi.Icons.Forward(),
-            Keywords = ["forward", "Forward", "Forward", "forward", "Forward"],
+            Keywords = ["forward", "Forward", "forward", "Forward"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Forward)
         },
         new IconInfo()
@@ -2433,9 +2433,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ForwardStroked",
             Name = "forward_stroked",
-            Title = "Forward Stroked",
+            Title = "ForwardStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ForwardStroked(),
-            Keywords = ["forward_stroked", "ForwardStroked", "Forward Stroked", "forward_stroked", "ForwardStroked"],
+            Keywords = ["forward_stroked", "ForwardStroked", "forward_stroked", "ForwardStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ForwardStroked)
         },
         new IconInfo()
@@ -2444,9 +2444,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "FullScreenStroked",
             Name = "full_screen_stroked",
-            Title = "Full Screen Stroked",
+            Title = "FullScreenStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.FullScreenStroked(),
-            Keywords = ["full_screen_stroked", "FullScreenStroked", "Full Screen Stroked", "full_screen_stroked", "FullScreenStroked"],
+            Keywords = ["full_screen_stroked", "FullScreenStroked", "full_screen_stroked", "FullScreenStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.FullScreenStroked)
         },
         new IconInfo()
@@ -2457,7 +2457,7 @@ public partial class IconInfo
             Name = "gallery",
             Title = "Gallery",
             Creator = () => new Irihi.Iconica.Semi.Icons.Gallery(),
-            Keywords = ["gallery", "Gallery", "Gallery", "gallery", "Gallery"],
+            Keywords = ["gallery", "Gallery", "gallery", "Gallery"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Gallery)
         },
         new IconInfo()
@@ -2468,7 +2468,7 @@ public partial class IconInfo
             Name = "gift",
             Title = "Gift",
             Creator = () => new Irihi.Iconica.Semi.Icons.Gift(),
-            Keywords = ["gift", "Gift", "Gift", "gift", "Gift"],
+            Keywords = ["gift", "Gift", "gift", "Gift"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Gift)
         },
         new IconInfo()
@@ -2477,9 +2477,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "GiftStroked",
             Name = "gift_stroked",
-            Title = "Gift Stroked",
+            Title = "GiftStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.GiftStroked(),
-            Keywords = ["gift_stroked", "GiftStroked", "Gift Stroked", "gift_stroked", "GiftStroked"],
+            Keywords = ["gift_stroked", "GiftStroked", "gift_stroked", "GiftStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.GiftStroked)
         },
         new IconInfo()
@@ -2490,7 +2490,7 @@ public partial class IconInfo
             Name = "git",
             Title = "Git",
             Creator = () => new Irihi.Iconica.Semi.Icons.Git(),
-            Keywords = ["git", "Git", "Git", "git", "Git"],
+            Keywords = ["git", "Git", "git", "Git"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Git)
         },
         new IconInfo()
@@ -2499,9 +2499,9 @@ public partial class IconInfo
             CategoryChinese = "品牌",
             ClassName = "GithubLogo",
             Name = "github_logo",
-            Title = "Github Logo",
+            Title = "GithubLogo",
             Creator = () => new Irihi.Iconica.Semi.Icons.GithubLogo(),
-            Keywords = ["github_logo", "GithubLogo", "Github Logo", "github_logo", "GithubLogo"],
+            Keywords = ["github_logo", "GithubLogo", "github_logo", "GithubLogo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.GithubLogo)
         },
         new IconInfo()
@@ -2510,9 +2510,9 @@ public partial class IconInfo
             CategoryChinese = "品牌",
             ClassName = "GitlabLogo",
             Name = "gitlab_logo",
-            Title = "Gitlab Logo",
+            Title = "GitlabLogo",
             Creator = () => new Irihi.Iconica.Semi.Icons.GitlabLogo(),
-            Keywords = ["gitlab_logo", "GitlabLogo", "Gitlab Logo", "gitlab_logo", "GitlabLogo"],
+            Keywords = ["gitlab_logo", "GitlabLogo", "gitlab_logo", "GitlabLogo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.GitlabLogo)
         },
         new IconInfo()
@@ -2523,7 +2523,7 @@ public partial class IconInfo
             Name = "globe",
             Title = "Globe",
             Creator = () => new Irihi.Iconica.Semi.Icons.Globe(),
-            Keywords = ["globe", "Globe", "Globe", "globe", "Globe"],
+            Keywords = ["globe", "Globe", "globe", "Globe"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Globe)
         },
         new IconInfo()
@@ -2532,9 +2532,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "GlobeStroke",
             Name = "globe_stroke",
-            Title = "Globe Stroke",
+            Title = "GlobeStroke",
             Creator = () => new Irihi.Iconica.Semi.Icons.GlobeStroke(),
-            Keywords = ["globe_stroke", "GlobeStroke", "Globe Stroke", "globe_stroke", "GlobeStroke"],
+            Keywords = ["globe_stroke", "GlobeStroke", "globe_stroke", "GlobeStroke"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.GlobeStroke)
         },
         new IconInfo()
@@ -2543,9 +2543,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "GlobeStrokeStroked",
             Name = "globe_stroke_stroked",
-            Title = "Globe Stroke Stroked",
+            Title = "GlobeStrokeStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.GlobeStrokeStroked(),
-            Keywords = ["globe_stroke_stroked", "GlobeStrokeStroked", "Globe Stroke Stroked", "globe_stroke_stroked", "GlobeStrokeStroked"],
+            Keywords = ["globe_stroke_stroked", "GlobeStrokeStroked", "globe_stroke_stroked", "GlobeStrokeStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.GlobeStrokeStroked)
         },
         new IconInfo()
@@ -2554,9 +2554,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "GlobeStroked",
             Name = "globe_stroked",
-            Title = "Globe Stroked",
+            Title = "GlobeStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.GlobeStroked(),
-            Keywords = ["globe_stroked", "GlobeStroked", "Globe Stroked", "globe_stroked", "GlobeStroked"],
+            Keywords = ["globe_stroked", "GlobeStroked", "globe_stroked", "GlobeStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.GlobeStroked)
         },
         new IconInfo()
@@ -2565,9 +2565,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "GridRectangle",
             Name = "grid-rectangle",
-            Title = "Grid Rectangle",
+            Title = "GridRectangle",
             Creator = () => new Irihi.Iconica.Semi.Icons.GridRectangle(),
-            Keywords = ["grid-rectangle", "GridRectangle", "Grid Rectangle", "grid-rectangle", "GridRectangle"],
+            Keywords = ["grid-rectangle", "GridRectangle", "grid-rectangle", "GridRectangle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.GridRectangle)
         },
         new IconInfo()
@@ -2576,9 +2576,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "GridSquare",
             Name = "grid-square",
-            Title = "Grid Square",
+            Title = "GridSquare",
             Creator = () => new Irihi.Iconica.Semi.Icons.GridSquare(),
-            Keywords = ["grid-square", "GridSquare", "Grid Square", "grid-square", "GridSquare"],
+            Keywords = ["grid-square", "GridSquare", "grid-square", "GridSquare"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.GridSquare)
         },
         new IconInfo()
@@ -2587,9 +2587,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "GridStroked",
             Name = "grid_stroked",
-            Title = "Grid Stroked",
+            Title = "GridStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.GridStroked(),
-            Keywords = ["grid_stroked", "GridStroked", "Grid Stroked", "grid_stroked", "GridStroked"],
+            Keywords = ["grid_stroked", "GridStroked", "grid_stroked", "GridStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.GridStroked)
         },
         new IconInfo()
@@ -2598,9 +2598,9 @@ public partial class IconInfo
             CategoryChinese = "布局",
             ClassName = "GridView",
             Name = "grid_view",
-            Title = "Grid View",
+            Title = "GridView",
             Creator = () => new Irihi.Iconica.Semi.Icons.GridView(),
-            Keywords = ["grid_view", "GridView", "Grid View", "grid_view", "GridView"],
+            Keywords = ["grid_view", "GridView", "grid_view", "GridView"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.GridView)
         },
         new IconInfo()
@@ -2609,9 +2609,9 @@ public partial class IconInfo
             CategoryChinese = "布局",
             ClassName = "GridView1",
             Name = "grid_view1",
-            Title = "Grid View1",
+            Title = "GridView1",
             Creator = () => new Irihi.Iconica.Semi.Icons.GridView1(),
-            Keywords = ["grid_view1", "GridView1", "Grid View1", "grid_view1", "GridView1"],
+            Keywords = ["grid_view1", "GridView1", "grid_view1", "GridView1"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.GridView1)
         },
         new IconInfo()
@@ -2622,7 +2622,7 @@ public partial class IconInfo
             Name = "h1",
             Title = "H1",
             Creator = () => new Irihi.Iconica.Semi.Icons.H1(),
-            Keywords = ["h1", "H1", "H1", "h1", "H1"],
+            Keywords = ["h1", "H1", "h1", "H1"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.H1)
         },
         new IconInfo()
@@ -2633,7 +2633,7 @@ public partial class IconInfo
             Name = "h2",
             Title = "H2",
             Creator = () => new Irihi.Iconica.Semi.Icons.H2(),
-            Keywords = ["h2", "H2", "H2", "h2", "H2"],
+            Keywords = ["h2", "H2", "h2", "H2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.H2)
         },
         new IconInfo()
@@ -2644,7 +2644,7 @@ public partial class IconInfo
             Name = "h3",
             Title = "H3",
             Creator = () => new Irihi.Iconica.Semi.Icons.H3(),
-            Keywords = ["h3", "H3", "H3", "h3", "H3"],
+            Keywords = ["h3", "H3", "h3", "H3"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.H3)
         },
         new IconInfo()
@@ -2655,7 +2655,7 @@ public partial class IconInfo
             Name = "h4",
             Title = "H4",
             Creator = () => new Irihi.Iconica.Semi.Icons.H4(),
-            Keywords = ["h4", "H4", "H4", "h4", "H4"],
+            Keywords = ["h4", "H4", "h4", "H4"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.H4)
         },
         new IconInfo()
@@ -2666,7 +2666,7 @@ public partial class IconInfo
             Name = "h5",
             Title = "H5",
             Creator = () => new Irihi.Iconica.Semi.Icons.H5(),
-            Keywords = ["h5", "H5", "H5", "h5", "H5"],
+            Keywords = ["h5", "H5", "h5", "H5"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.H5)
         },
         new IconInfo()
@@ -2677,7 +2677,7 @@ public partial class IconInfo
             Name = "h6",
             Title = "H6",
             Creator = () => new Irihi.Iconica.Semi.Icons.H6(),
-            Keywords = ["h6", "H6", "H6", "h6", "H6"],
+            Keywords = ["h6", "H6", "h6", "H6"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.H6)
         },
         new IconInfo()
@@ -2688,7 +2688,7 @@ public partial class IconInfo
             Name = "h7",
             Title = "H7",
             Creator = () => new Irihi.Iconica.Semi.Icons.H7(),
-            Keywords = ["h7", "H7", "H7", "h7", "H7"],
+            Keywords = ["h7", "H7", "h7", "H7"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.H7)
         },
         new IconInfo()
@@ -2699,7 +2699,7 @@ public partial class IconInfo
             Name = "h8",
             Title = "H8",
             Creator = () => new Irihi.Iconica.Semi.Icons.H8(),
-            Keywords = ["h8", "H8", "H8", "h8", "H8"],
+            Keywords = ["h8", "H8", "h8", "H8"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.H8)
         },
         new IconInfo()
@@ -2710,7 +2710,7 @@ public partial class IconInfo
             Name = "h9",
             Title = "H9",
             Creator = () => new Irihi.Iconica.Semi.Icons.H9(),
-            Keywords = ["h9", "H9", "H9", "h9", "H9"],
+            Keywords = ["h9", "H9", "h9", "H9"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.H9)
         },
         new IconInfo()
@@ -2721,7 +2721,7 @@ public partial class IconInfo
             Name = "handle",
             Title = "Handle",
             Creator = () => new Irihi.Iconica.Semi.Icons.Handle(),
-            Keywords = ["handle", "Handle", "Handle", "handle", "Handle"],
+            Keywords = ["handle", "Handle", "handle", "Handle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Handle)
         },
         new IconInfo()
@@ -2732,7 +2732,7 @@ public partial class IconInfo
             Name = "hash",
             Title = "Hash",
             Creator = () => new Irihi.Iconica.Semi.Icons.Hash(),
-            Keywords = ["hash", "Hash", "Hash", "hash", "Hash"],
+            Keywords = ["hash", "Hash", "hash", "Hash"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Hash)
         },
         new IconInfo()
@@ -2741,9 +2741,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "HeartStroked",
             Name = "heart_stroked",
-            Title = "Heart Stroked",
+            Title = "HeartStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.HeartStroked(),
-            Keywords = ["heart_stroked", "HeartStroked", "Heart Stroked", "heart_stroked", "HeartStroked"],
+            Keywords = ["heart_stroked", "HeartStroked", "heart_stroked", "HeartStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.HeartStroked)
         },
         new IconInfo()
@@ -2754,7 +2754,7 @@ public partial class IconInfo
             Name = "helm",
             Title = "Helm",
             Creator = () => new Irihi.Iconica.Semi.Icons.Helm(),
-            Keywords = ["helm", "Helm", "Helm", "helm", "Helm"],
+            Keywords = ["helm", "Helm", "helm", "Helm"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Helm)
         },
         new IconInfo()
@@ -2763,9 +2763,9 @@ public partial class IconInfo
             CategoryChinese = "无障碍",
             ClassName = "HelpCircle",
             Name = "help_circle",
-            Title = "Help Circle",
+            Title = "HelpCircle",
             Creator = () => new Irihi.Iconica.Semi.Icons.HelpCircle(),
-            Keywords = ["help_circle", "HelpCircle", "Help Circle", "help_circle", "HelpCircle"],
+            Keywords = ["help_circle", "HelpCircle", "help_circle", "HelpCircle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.HelpCircle)
         },
         new IconInfo()
@@ -2774,9 +2774,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "HelpCircleStroked",
             Name = "help_circle_stroked",
-            Title = "Help Circle Stroked",
+            Title = "HelpCircleStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.HelpCircleStroked(),
-            Keywords = ["help_circle_stroked", "HelpCircleStroked", "Help Circle Stroked", "help_circle_stroked", "HelpCircleStroked"],
+            Keywords = ["help_circle_stroked", "HelpCircleStroked", "help_circle_stroked", "HelpCircleStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.HelpCircleStroked)
         },
         new IconInfo()
@@ -2787,7 +2787,7 @@ public partial class IconInfo
             Name = "histogram",
             Title = "Histogram",
             Creator = () => new Irihi.Iconica.Semi.Icons.Histogram(),
-            Keywords = ["histogram", "Histogram", "Histogram", "histogram", "Histogram"],
+            Keywords = ["histogram", "Histogram", "histogram", "Histogram"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Histogram)
         },
         new IconInfo()
@@ -2798,7 +2798,7 @@ public partial class IconInfo
             Name = "history",
             Title = "History",
             Creator = () => new Irihi.Iconica.Semi.Icons.History(),
-            Keywords = ["history", "History", "History", "history", "History"],
+            Keywords = ["history", "History", "history", "History"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.History)
         },
         new IconInfo()
@@ -2809,7 +2809,7 @@ public partial class IconInfo
             Name = "hn",
             Title = "Hn",
             Creator = () => new Irihi.Iconica.Semi.Icons.Hn(),
-            Keywords = ["hn", "Hn", "Hn", "hn", "Hn"],
+            Keywords = ["hn", "Hn", "hn", "Hn"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Hn)
         },
         new IconInfo()
@@ -2820,7 +2820,7 @@ public partial class IconInfo
             Name = "home",
             Title = "Home",
             Creator = () => new Irihi.Iconica.Semi.Icons.Home(),
-            Keywords = ["home", "Home", "Home", "home", "Home"],
+            Keywords = ["home", "Home", "home", "Home"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Home)
         },
         new IconInfo()
@@ -2829,9 +2829,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "HomeStroked",
             Name = "home_stroked",
-            Title = "Home Stroked",
+            Title = "HomeStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.HomeStroked(),
-            Keywords = ["home_stroked", "HomeStroked", "Home Stroked", "home_stroked", "HomeStroked"],
+            Keywords = ["home_stroked", "HomeStroked", "home_stroked", "HomeStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.HomeStroked)
         },
         new IconInfo()
@@ -2842,7 +2842,7 @@ public partial class IconInfo
             Name = "horn",
             Title = "Horn",
             Creator = () => new Irihi.Iconica.Semi.Icons.Horn(),
-            Keywords = ["horn", "Horn", "Horn", "horn", "Horn"],
+            Keywords = ["horn", "Horn", "horn", "Horn"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Horn)
         },
         new IconInfo()
@@ -2851,9 +2851,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "HornStroked",
             Name = "horn_stroked",
-            Title = "Horn Stroked",
+            Title = "HornStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.HornStroked(),
-            Keywords = ["horn_stroked", "HornStroked", "Horn Stroked", "horn_stroked", "HornStroked"],
+            Keywords = ["horn_stroked", "HornStroked", "horn_stroked", "HornStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.HornStroked)
         },
         new IconInfo()
@@ -2864,7 +2864,7 @@ public partial class IconInfo
             Name = "hourglass",
             Title = "Hourglass",
             Creator = () => new Irihi.Iconica.Semi.Icons.Hourglass(),
-            Keywords = ["hourglass", "Hourglass", "Hourglass", "hourglass", "Hourglass"],
+            Keywords = ["hourglass", "Hourglass", "hourglass", "Hourglass"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Hourglass)
         },
         new IconInfo()
@@ -2873,9 +2873,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "HourglassStroked",
             Name = "hourglass_stroked",
-            Title = "Hourglass Stroked",
+            Title = "HourglassStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.HourglassStroked(),
-            Keywords = ["hourglass_stroked", "HourglassStroked", "Hourglass Stroked", "hourglass_stroked", "HourglassStroked"],
+            Keywords = ["hourglass_stroked", "HourglassStroked", "hourglass_stroked", "HourglassStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.HourglassStroked)
         },
         new IconInfo()
@@ -2884,9 +2884,9 @@ public partial class IconInfo
             CategoryChinese = "商业",
             ClassName = "IdCard",
             Name = "id_card",
-            Title = "Id Card",
+            Title = "IdCard",
             Creator = () => new Irihi.Iconica.Semi.Icons.IdCard(),
-            Keywords = ["id_card", "IdCard", "Id Card", "id_card", "IdCard"],
+            Keywords = ["id_card", "IdCard", "id_card", "IdCard"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.IdCard)
         },
         new IconInfo()
@@ -2895,9 +2895,9 @@ public partial class IconInfo
             CategoryChinese = "商业",
             ClassName = "IdCardStroked",
             Name = "id_card_stroked",
-            Title = "Id Card Stroked",
+            Title = "IdCardStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.IdCardStroked(),
-            Keywords = ["id_card_stroked", "IdCardStroked", "Id Card Stroked", "id_card_stroked", "IdCardStroked"],
+            Keywords = ["id_card_stroked", "IdCardStroked", "id_card_stroked", "IdCardStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.IdCardStroked)
         },
         new IconInfo()
@@ -2908,7 +2908,7 @@ public partial class IconInfo
             Name = "identity",
             Title = "Identity",
             Creator = () => new Irihi.Iconica.Semi.Icons.Identity(),
-            Keywords = ["identity", "Identity", "Identity", "identity", "Identity"],
+            Keywords = ["identity", "Identity", "identity", "Identity"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Identity)
         },
         new IconInfo()
@@ -2919,7 +2919,7 @@ public partial class IconInfo
             Name = "image",
             Title = "Image",
             Creator = () => new Irihi.Iconica.Semi.Icons.Image(),
-            Keywords = ["image", "Image", "Image", "image", "Image"],
+            Keywords = ["image", "Image", "image", "Image"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Image)
         },
         new IconInfo()
@@ -2928,9 +2928,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ImageStroked",
             Name = "image_stroked",
-            Title = "Image Stroked",
+            Title = "ImageStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ImageStroked(),
-            Keywords = ["image_stroked", "ImageStroked", "Image Stroked", "image_stroked", "ImageStroked"],
+            Keywords = ["image_stroked", "ImageStroked", "image_stroked", "ImageStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ImageStroked)
         },
         new IconInfo()
@@ -2941,7 +2941,7 @@ public partial class IconInfo
             Name = "import",
             Title = "Import",
             Creator = () => new Irihi.Iconica.Semi.Icons.Import(),
-            Keywords = ["import", "Import", "Import", "import", "Import"],
+            Keywords = ["import", "Import", "import", "Import"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Import)
         },
         new IconInfo()
@@ -2952,7 +2952,7 @@ public partial class IconInfo
             Name = "inbox",
             Title = "Inbox",
             Creator = () => new Irihi.Iconica.Semi.Icons.Inbox(),
-            Keywords = ["inbox", "Inbox", "Inbox", "inbox", "Inbox"],
+            Keywords = ["inbox", "Inbox", "inbox", "Inbox"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Inbox)
         },
         new IconInfo()
@@ -2961,9 +2961,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "IndenpentCornersStroked",
             Name = "indenpent_corners_stroked",
-            Title = "Indenpent Corners Stroked",
+            Title = "IndenpentCornersStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.IndenpentCornersStroked(),
-            Keywords = ["indenpent_corners_stroked", "IndenpentCornersStroked", "Indenpent Corners Stroked", "indenpent_corners_stroked", "IndenpentCornersStroked"],
+            Keywords = ["indenpent_corners_stroked", "IndenpentCornersStroked", "indenpent_corners_stroked", "IndenpentCornersStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.IndenpentCornersStroked)
         },
         new IconInfo()
@@ -2972,9 +2972,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "IndentLeft",
             Name = "indent_left",
-            Title = "Indent Left",
+            Title = "IndentLeft",
             Creator = () => new Irihi.Iconica.Semi.Icons.IndentLeft(),
-            Keywords = ["indent_left", "IndentLeft", "Indent Left", "indent_left", "IndentLeft"],
+            Keywords = ["indent_left", "IndentLeft", "indent_left", "IndentLeft"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.IndentLeft)
         },
         new IconInfo()
@@ -2983,9 +2983,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "IndentRight",
             Name = "indent_right",
-            Title = "Indent Right",
+            Title = "IndentRight",
             Creator = () => new Irihi.Iconica.Semi.Icons.IndentRight(),
-            Keywords = ["indent_right", "IndentRight", "Indent Right", "indent_right", "IndentRight"],
+            Keywords = ["indent_right", "IndentRight", "indent_right", "IndentRight"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.IndentRight)
         },
         new IconInfo()
@@ -2994,9 +2994,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "IndependentCornersStroked",
             Name = "independent_corners_stroked",
-            Title = "Independent Corners Stroked",
+            Title = "IndependentCornersStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.IndependentCornersStroked(),
-            Keywords = ["independent_corners_stroked", "IndependentCornersStroked", "Independent Corners Stroked", "independent_corners_stroked", "IndependentCornersStroked"],
+            Keywords = ["independent_corners_stroked", "IndependentCornersStroked", "independent_corners_stroked", "IndependentCornersStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.IndependentCornersStroked)
         },
         new IconInfo()
@@ -3005,9 +3005,9 @@ public partial class IconInfo
             CategoryChinese = "无障碍",
             ClassName = "InfoCircle",
             Name = "info_circle",
-            Title = "Info Circle",
+            Title = "InfoCircle",
             Creator = () => new Irihi.Iconica.Semi.Icons.InfoCircle(),
-            Keywords = ["info_circle", "InfoCircle", "Info Circle", "info_circle", "InfoCircle"],
+            Keywords = ["info_circle", "InfoCircle", "info_circle", "InfoCircle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.InfoCircle)
         },
         new IconInfo()
@@ -3018,7 +3018,7 @@ public partial class IconInfo
             Name = "inherit",
             Title = "Inherit",
             Creator = () => new Irihi.Iconica.Semi.Icons.Inherit(),
-            Keywords = ["inherit", "Inherit", "Inherit", "inherit", "Inherit"],
+            Keywords = ["inherit", "Inherit", "inherit", "Inherit"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Inherit)
         },
         new IconInfo()
@@ -3027,9 +3027,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "InheritStroked",
             Name = "inherit_stroked",
-            Title = "Inherit Stroked",
+            Title = "InheritStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.InheritStroked(),
-            Keywords = ["inherit_stroked", "InheritStroked", "Inherit Stroked", "inherit_stroked", "InheritStroked"],
+            Keywords = ["inherit_stroked", "InheritStroked", "inherit_stroked", "InheritStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.InheritStroked)
         },
         new IconInfo()
@@ -3038,9 +3038,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "InnerSectionStroked",
             Name = "inner_section_stroked",
-            Title = "Inner Section Stroked",
+            Title = "InnerSectionStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.InnerSectionStroked(),
-            Keywords = ["inner_section_stroked", "InnerSectionStroked", "Inner Section Stroked", "inner_section_stroked", "InnerSectionStroked"],
+            Keywords = ["inner_section_stroked", "InnerSectionStroked", "inner_section_stroked", "InnerSectionStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.InnerSectionStroked)
         },
         new IconInfo()
@@ -3051,7 +3051,7 @@ public partial class IconInfo
             Name = "instagram",
             Title = "Instagram",
             Creator = () => new Irihi.Iconica.Semi.Icons.Instagram(),
-            Keywords = ["instagram", "Instagram", "Instagram", "instagram", "Instagram"],
+            Keywords = ["instagram", "Instagram", "instagram", "Instagram"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Instagram)
         },
         new IconInfo()
@@ -3060,9 +3060,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "InteractiveStroked",
             Name = "interactive_stroked",
-            Title = "Interactive Stroked",
+            Title = "InteractiveStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.InteractiveStroked(),
-            Keywords = ["interactive_stroked", "InteractiveStroked", "Interactive Stroked", "interactive_stroked", "InteractiveStroked"],
+            Keywords = ["interactive_stroked", "InteractiveStroked", "interactive_stroked", "InteractiveStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.InteractiveStroked)
         },
         new IconInfo()
@@ -3071,9 +3071,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "InviteStroked",
             Name = "invite_stroked",
-            Title = "Invite Stroked",
+            Title = "InviteStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.InviteStroked(),
-            Keywords = ["invite_stroked", "InviteStroked", "Invite Stroked", "invite_stroked", "InviteStroked"],
+            Keywords = ["invite_stroked", "InviteStroked", "invite_stroked", "InviteStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.InviteStroked)
         },
         new IconInfo()
@@ -3082,9 +3082,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "IssueStroked",
             Name = "issue_stroked",
-            Title = "Issue Stroked",
+            Title = "IssueStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.IssueStroked(),
-            Keywords = ["issue_stroked", "IssueStroked", "Issue Stroked", "issue_stroked", "IssueStroked"],
+            Keywords = ["issue_stroked", "IssueStroked", "issue_stroked", "IssueStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.IssueStroked)
         },
         new IconInfo()
@@ -3095,7 +3095,7 @@ public partial class IconInfo
             Name = "italic",
             Title = "Italic",
             Creator = () => new Irihi.Iconica.Semi.Icons.Italic(),
-            Keywords = ["italic", "Italic", "Italic", "italic", "Italic"],
+            Keywords = ["italic", "Italic", "italic", "Italic"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Italic)
         },
         new IconInfo()
@@ -3106,7 +3106,7 @@ public partial class IconInfo
             Name = "jianying",
             Title = "Jianying",
             Creator = () => new Irihi.Iconica.Semi.Icons.Jianying(),
-            Keywords = ["jianying", "Jianying", "Jianying", "jianying", "Jianying"],
+            Keywords = ["jianying", "Jianying", "jianying", "Jianying"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Jianying)
         },
         new IconInfo()
@@ -3117,7 +3117,7 @@ public partial class IconInfo
             Name = "kanban",
             Title = "Kanban",
             Creator = () => new Irihi.Iconica.Semi.Icons.Kanban(),
-            Keywords = ["kanban", "Kanban", "Kanban", "kanban", "Kanban"],
+            Keywords = ["kanban", "Kanban", "kanban", "Kanban"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Kanban)
         },
         new IconInfo()
@@ -3128,7 +3128,7 @@ public partial class IconInfo
             Name = "key",
             Title = "Key",
             Creator = () => new Irihi.Iconica.Semi.Icons.Key(),
-            Keywords = ["key", "Key", "Key", "key", "Key"],
+            Keywords = ["key", "Key", "key", "Key"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Key)
         },
         new IconInfo()
@@ -3137,9 +3137,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "KeyStroked",
             Name = "key_stroked",
-            Title = "Key Stroked",
+            Title = "KeyStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.KeyStroked(),
-            Keywords = ["key_stroked", "KeyStroked", "Key Stroked", "key_stroked", "KeyStroked"],
+            Keywords = ["key_stroked", "KeyStroked", "key_stroked", "KeyStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.KeyStroked)
         },
         new IconInfo()
@@ -3150,7 +3150,7 @@ public partial class IconInfo
             Name = "language",
             Title = "Language",
             Creator = () => new Irihi.Iconica.Semi.Icons.Language(),
-            Keywords = ["language", "Language", "Language", "language", "Language"],
+            Keywords = ["language", "Language", "language", "Language"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Language)
         },
         new IconInfo()
@@ -3161,7 +3161,7 @@ public partial class IconInfo
             Name = "layers",
             Title = "Layers",
             Creator = () => new Irihi.Iconica.Semi.Icons.Layers(),
-            Keywords = ["layers", "Layers", "Layers", "layers", "Layers"],
+            Keywords = ["layers", "Layers", "layers", "Layers"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Layers)
         },
         new IconInfo()
@@ -3170,9 +3170,9 @@ public partial class IconInfo
             CategoryChinese = "Other",
             ClassName = "LeftCircle",
             Name = "left-circle",
-            Title = "Left Circle",
+            Title = "LeftCircle",
             Creator = () => new Irihi.Iconica.Semi.Icons.LeftCircle(),
-            Keywords = ["left-circle", "LeftCircle", "Left Circle", "left-circle", "LeftCircle"],
+            Keywords = ["left-circle", "LeftCircle", "left-circle", "LeftCircle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.LeftCircle)
         },
         new IconInfo()
@@ -3181,9 +3181,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "LeftCircleStroked",
             Name = "left_circle_stroked",
-            Title = "Left Circle Stroked",
+            Title = "LeftCircleStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.LeftCircleStroked(),
-            Keywords = ["left_circle_stroked", "LeftCircleStroked", "Left Circle Stroked", "left_circle_stroked", "LeftCircleStroked"],
+            Keywords = ["left_circle_stroked", "LeftCircleStroked", "left_circle_stroked", "LeftCircleStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.LeftCircleStroked)
         },
         new IconInfo()
@@ -3192,9 +3192,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "LightningStroked",
             Name = "lightning_stroked",
-            Title = "Lightning Stroked",
+            Title = "LightningStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.LightningStroked(),
-            Keywords = ["lightning_stroked", "LightningStroked", "Lightning Stroked", "lightning_stroked", "LightningStroked"],
+            Keywords = ["lightning_stroked", "LightningStroked", "lightning_stroked", "LightningStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.LightningStroked)
         },
         new IconInfo()
@@ -3203,9 +3203,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "LikeHeart",
             Name = "like_heart",
-            Title = "Like Heart",
+            Title = "LikeHeart",
             Creator = () => new Irihi.Iconica.Semi.Icons.LikeHeart(),
-            Keywords = ["like_heart", "LikeHeart", "Like Heart", "like_heart", "LikeHeart"],
+            Keywords = ["like_heart", "LikeHeart", "like_heart", "LikeHeart"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.LikeHeart)
         },
         new IconInfo()
@@ -3214,9 +3214,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "LikeThumb",
             Name = "like_thumb",
-            Title = "Like Thumb",
+            Title = "LikeThumb",
             Creator = () => new Irihi.Iconica.Semi.Icons.LikeThumb(),
-            Keywords = ["like_thumb", "LikeThumb", "Like Thumb", "like_thumb", "LikeThumb"],
+            Keywords = ["like_thumb", "LikeThumb", "like_thumb", "LikeThumb"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.LikeThumb)
         },
         new IconInfo()
@@ -3225,9 +3225,9 @@ public partial class IconInfo
             CategoryChinese = "图表与图示",
             ClassName = "LineChartStroked",
             Name = "line_chart_stroked",
-            Title = "Line Chart Stroked",
+            Title = "LineChartStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.LineChartStroked(),
-            Keywords = ["line_chart_stroked", "LineChartStroked", "Line Chart Stroked", "line_chart_stroked", "LineChartStroked"],
+            Keywords = ["line_chart_stroked", "LineChartStroked", "line_chart_stroked", "LineChartStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.LineChartStroked)
         },
         new IconInfo()
@@ -3236,9 +3236,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "LineHeight",
             Name = "line_height",
-            Title = "Line Height",
+            Title = "LineHeight",
             Creator = () => new Irihi.Iconica.Semi.Icons.LineHeight(),
-            Keywords = ["line_height", "LineHeight", "Line Height", "line_height", "LineHeight"],
+            Keywords = ["line_height", "LineHeight", "line_height", "LineHeight"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.LineHeight)
         },
         new IconInfo()
@@ -3249,7 +3249,7 @@ public partial class IconInfo
             Name = "link",
             Title = "Link",
             Creator = () => new Irihi.Iconica.Semi.Icons.Link(),
-            Keywords = ["link", "Link", "Link", "link", "Link"],
+            Keywords = ["link", "Link", "link", "Link"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Link)
         },
         new IconInfo()
@@ -3260,7 +3260,7 @@ public partial class IconInfo
             Name = "list",
             Title = "List",
             Creator = () => new Irihi.Iconica.Semi.Icons.List(),
-            Keywords = ["list", "List", "List", "list", "List"],
+            Keywords = ["list", "List", "list", "List"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.List)
         },
         new IconInfo()
@@ -3269,9 +3269,9 @@ public partial class IconInfo
             CategoryChinese = "布局",
             ClassName = "ListView",
             Name = "list_view",
-            Title = "List View",
+            Title = "ListView",
             Creator = () => new Irihi.Iconica.Semi.Icons.ListView(),
-            Keywords = ["list_view", "ListView", "List View", "list_view", "ListView"],
+            Keywords = ["list_view", "ListView", "list_view", "ListView"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ListView)
         },
         new IconInfo()
@@ -3282,7 +3282,7 @@ public partial class IconInfo
             Name = "live",
             Title = "Live",
             Creator = () => new Irihi.Iconica.Semi.Icons.Live(),
-            Keywords = ["live", "Live", "Live", "live", "Live"],
+            Keywords = ["live", "Live", "live", "Live"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Live)
         },
         new IconInfo()
@@ -3293,7 +3293,7 @@ public partial class IconInfo
             Name = "loading",
             Title = "Loading",
             Creator = () => new Irihi.Iconica.Semi.Icons.Loading(),
-            Keywords = ["loading", "Loading", "Loading", "loading", "Loading"],
+            Keywords = ["loading", "Loading", "loading", "Loading"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Loading)
         },
         new IconInfo()
@@ -3304,7 +3304,7 @@ public partial class IconInfo
             Name = "lock",
             Title = "Lock",
             Creator = () => new Irihi.Iconica.Semi.Icons.Lock(),
-            Keywords = ["lock", "Lock", "Lock", "lock", "Lock"],
+            Keywords = ["lock", "Lock", "lock", "Lock"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Lock)
         },
         new IconInfo()
@@ -3313,9 +3313,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "LockStroked",
             Name = "lock_stroked",
-            Title = "Lock Stroked",
+            Title = "LockStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.LockStroked(),
-            Keywords = ["lock_stroked", "LockStroked", "Lock Stroked", "lock_stroked", "LockStroked"],
+            Keywords = ["lock_stroked", "LockStroked", "lock_stroked", "LockStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.LockStroked)
         },
         new IconInfo()
@@ -3324,9 +3324,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "LoopTextStroked",
             Name = "loop_text_stroked",
-            Title = "Loop Text Stroked",
+            Title = "LoopTextStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.LoopTextStroked(),
-            Keywords = ["loop_text_stroked", "LoopTextStroked", "Loop Text Stroked", "loop_text_stroked", "LoopTextStroked"],
+            Keywords = ["loop_text_stroked", "LoopTextStroked", "loop_text_stroked", "LoopTextStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.LoopTextStroked)
         },
     ];
@@ -3341,7 +3341,7 @@ public partial class IconInfo
             Name = "mail",
             Title = "Mail",
             Creator = () => new Irihi.Iconica.Semi.Icons.Mail(),
-            Keywords = ["mail", "Mail", "Mail", "mail", "Mail"],
+            Keywords = ["mail", "Mail", "mail", "Mail"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Mail)
         },
         new IconInfo()
@@ -3350,9 +3350,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "MailStroked",
             Name = "mail_stroked",
-            Title = "Mail Stroked",
+            Title = "MailStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MailStroked(),
-            Keywords = ["mail_stroked", "MailStroked", "Mail Stroked", "mail_stroked", "MailStroked"],
+            Keywords = ["mail_stroked", "MailStroked", "mail_stroked", "MailStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MailStroked)
         },
         new IconInfo()
@@ -3361,9 +3361,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "MailStroked1",
             Name = "mail_stroked_1",
-            Title = "Mail Stroked1",
+            Title = "MailStroked1",
             Creator = () => new Irihi.Iconica.Semi.Icons.MailStroked1(),
-            Keywords = ["mail_stroked_1", "MailStroked1", "Mail Stroked1", "mail_stroked_1", "MailStroked1"],
+            Keywords = ["mail_stroked_1", "MailStroked1", "mail_stroked_1", "MailStroked1"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MailStroked1)
         },
         new IconInfo()
@@ -3374,7 +3374,7 @@ public partial class IconInfo
             Name = "male",
             Title = "Male",
             Creator = () => new Irihi.Iconica.Semi.Icons.Male(),
-            Keywords = ["male", "Male", "Male", "male", "Male"],
+            Keywords = ["male", "Male", "male", "Male"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Male)
         },
         new IconInfo()
@@ -3383,9 +3383,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "MapPin",
             Name = "map_pin",
-            Title = "Map Pin",
+            Title = "MapPin",
             Creator = () => new Irihi.Iconica.Semi.Icons.MapPin(),
-            Keywords = ["map_pin", "MapPin", "Map Pin", "map_pin", "MapPin"],
+            Keywords = ["map_pin", "MapPin", "map_pin", "MapPin"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MapPin)
         },
         new IconInfo()
@@ -3394,9 +3394,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "MapPinStroked",
             Name = "map_pin_stroked",
-            Title = "Map Pin Stroked",
+            Title = "MapPinStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MapPinStroked(),
-            Keywords = ["map_pin_stroked", "MapPinStroked", "Map Pin Stroked", "map_pin_stroked", "MapPinStroked"],
+            Keywords = ["map_pin_stroked", "MapPinStroked", "map_pin_stroked", "MapPinStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MapPinStroked)
         },
         new IconInfo()
@@ -3405,9 +3405,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "MarginLeftStroked",
             Name = "margin_left_stroked",
-            Title = "Margin Left Stroked",
+            Title = "MarginLeftStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MarginLeftStroked(),
-            Keywords = ["margin_left_stroked", "MarginLeftStroked", "Margin Left Stroked", "margin_left_stroked", "MarginLeftStroked"],
+            Keywords = ["margin_left_stroked", "MarginLeftStroked", "margin_left_stroked", "MarginLeftStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MarginLeftStroked)
         },
         new IconInfo()
@@ -3416,9 +3416,9 @@ public partial class IconInfo
             CategoryChinese = "编辑器",
             ClassName = "MarginStroked",
             Name = "margin_stroked",
-            Title = "Margin Stroked",
+            Title = "MarginStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MarginStroked(),
-            Keywords = ["margin_stroked", "MarginStroked", "Margin Stroked", "margin_stroked", "MarginStroked"],
+            Keywords = ["margin_stroked", "MarginStroked", "margin_stroked", "MarginStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MarginStroked)
         },
         new IconInfo()
@@ -3429,7 +3429,7 @@ public partial class IconInfo
             Name = "mark",
             Title = "Mark",
             Creator = () => new Irihi.Iconica.Semi.Icons.Mark(),
-            Keywords = ["mark", "Mark", "Mark", "mark", "Mark"],
+            Keywords = ["mark", "Mark", "mark", "Mark"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Mark)
         },
         new IconInfo()
@@ -3440,7 +3440,7 @@ public partial class IconInfo
             Name = "maximize",
             Title = "Maximize",
             Creator = () => new Irihi.Iconica.Semi.Icons.Maximize(),
-            Keywords = ["maximize", "Maximize", "Maximize", "maximize", "Maximize"],
+            Keywords = ["maximize", "Maximize", "maximize", "Maximize"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Maximize)
         },
         new IconInfo()
@@ -3451,7 +3451,7 @@ public partial class IconInfo
             Name = "maximize2",
             Title = "Maximize2",
             Creator = () => new Irihi.Iconica.Semi.Icons.Maximize2(),
-            Keywords = ["maximize2", "Maximize2", "Maximize2", "maximize2", "Maximize2"],
+            Keywords = ["maximize2", "Maximize2", "maximize2", "Maximize2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Maximize2)
         },
         new IconInfo()
@@ -3460,9 +3460,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "Maximize2Stroked",
             Name = "maximize2_stroked",
-            Title = "Maximize2 Stroked",
+            Title = "Maximize2Stroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.Maximize2Stroked(),
-            Keywords = ["maximize2_stroked", "Maximize2Stroked", "Maximize2 Stroked", "maximize2_stroked", "Maximize2Stroked"],
+            Keywords = ["maximize2_stroked", "Maximize2Stroked", "maximize2_stroked", "Maximize2Stroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Maximize2Stroked)
         },
         new IconInfo()
@@ -3473,7 +3473,7 @@ public partial class IconInfo
             Name = "member",
             Title = "Member",
             Creator = () => new Irihi.Iconica.Semi.Icons.Member(),
-            Keywords = ["member", "Member", "Member", "member", "Member"],
+            Keywords = ["member", "Member", "member", "Member"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Member)
         },
         new IconInfo()
@@ -3484,7 +3484,7 @@ public partial class IconInfo
             Name = "menu",
             Title = "Menu",
             Creator = () => new Irihi.Iconica.Semi.Icons.Menu(),
-            Keywords = ["menu", "Menu", "Menu", "menu", "Menu"],
+            Keywords = ["menu", "Menu", "menu", "Menu"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Menu)
         },
         new IconInfo()
@@ -3495,7 +3495,7 @@ public partial class IconInfo
             Name = "microphone",
             Title = "Microphone",
             Creator = () => new Irihi.Iconica.Semi.Icons.Microphone(),
-            Keywords = ["microphone", "Microphone", "Microphone", "microphone", "Microphone"],
+            Keywords = ["microphone", "Microphone", "microphone", "Microphone"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Microphone)
         },
         new IconInfo()
@@ -3504,9 +3504,9 @@ public partial class IconInfo
             CategoryChinese = "沟通",
             ClassName = "MicrophoneOff",
             Name = "microphone_off",
-            Title = "Microphone Off",
+            Title = "MicrophoneOff",
             Creator = () => new Irihi.Iconica.Semi.Icons.MicrophoneOff(),
-            Keywords = ["microphone_off", "MicrophoneOff", "Microphone Off", "microphone_off", "MicrophoneOff"],
+            Keywords = ["microphone_off", "MicrophoneOff", "microphone_off", "MicrophoneOff"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MicrophoneOff)
         },
         new IconInfo()
@@ -3515,9 +3515,9 @@ public partial class IconInfo
             CategoryChinese = "沟通",
             ClassName = "MicrophoneOffStroked",
             Name = "microphone_off_stroked",
-            Title = "Microphone Off Stroked",
+            Title = "MicrophoneOffStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MicrophoneOffStroked(),
-            Keywords = ["microphone_off_stroked", "MicrophoneOffStroked", "Microphone Off Stroked", "microphone_off_stroked", "MicrophoneOffStroked"],
+            Keywords = ["microphone_off_stroked", "MicrophoneOffStroked", "microphone_off_stroked", "MicrophoneOffStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MicrophoneOffStroked)
         },
         new IconInfo()
@@ -3526,9 +3526,9 @@ public partial class IconInfo
             CategoryChinese = "沟通",
             ClassName = "MicrophoneStroked",
             Name = "microphone_stroked",
-            Title = "Microphone Stroked",
+            Title = "MicrophoneStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MicrophoneStroked(),
-            Keywords = ["microphone_stroked", "MicrophoneStroked", "Microphone Stroked", "microphone_stroked", "MicrophoneStroked"],
+            Keywords = ["microphone_stroked", "MicrophoneStroked", "microphone_stroked", "MicrophoneStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MicrophoneStroked)
         },
         new IconInfo()
@@ -3537,9 +3537,9 @@ public partial class IconInfo
             CategoryChinese = "Other",
             ClassName = "MiniPlayer",
             Name = "mini_player",
-            Title = "Mini Player",
+            Title = "MiniPlayer",
             Creator = () => new Irihi.Iconica.Semi.Icons.MiniPlayer(),
-            Keywords = ["mini_player", "MiniPlayer", "Mini Player", "mini_player", "MiniPlayer"],
+            Keywords = ["mini_player", "MiniPlayer", "mini_player", "MiniPlayer"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MiniPlayer)
         },
         new IconInfo()
@@ -3550,7 +3550,7 @@ public partial class IconInfo
             Name = "minimize",
             Title = "Minimize",
             Creator = () => new Irihi.Iconica.Semi.Icons.Minimize(),
-            Keywords = ["minimize", "Minimize", "Minimize", "minimize", "Minimize"],
+            Keywords = ["minimize", "Minimize", "minimize", "Minimize"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Minimize)
         },
         new IconInfo()
@@ -3561,7 +3561,7 @@ public partial class IconInfo
             Name = "minus",
             Title = "Minus",
             Creator = () => new Irihi.Iconica.Semi.Icons.Minus(),
-            Keywords = ["minus", "Minus", "Minus", "minus", "Minus"],
+            Keywords = ["minus", "Minus", "minus", "Minus"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Minus)
         },
         new IconInfo()
@@ -3570,9 +3570,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "MinusCircle",
             Name = "minus_circle",
-            Title = "Minus Circle",
+            Title = "MinusCircle",
             Creator = () => new Irihi.Iconica.Semi.Icons.MinusCircle(),
-            Keywords = ["minus_circle", "MinusCircle", "Minus Circle", "minus_circle", "MinusCircle"],
+            Keywords = ["minus_circle", "MinusCircle", "minus_circle", "MinusCircle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MinusCircle)
         },
         new IconInfo()
@@ -3581,9 +3581,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "MinusCircleStroked",
             Name = "minus_circle_stroked",
-            Title = "Minus Circle Stroked",
+            Title = "MinusCircleStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MinusCircleStroked(),
-            Keywords = ["minus_circle_stroked", "MinusCircleStroked", "Minus Circle Stroked", "minus_circle_stroked", "MinusCircleStroked"],
+            Keywords = ["minus_circle_stroked", "MinusCircleStroked", "minus_circle_stroked", "MinusCircleStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MinusCircleStroked)
         },
         new IconInfo()
@@ -3592,9 +3592,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "MinusStroked",
             Name = "minus_stroked",
-            Title = "Minus Stroked",
+            Title = "MinusStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MinusStroked(),
-            Keywords = ["minus_stroked", "MinusStroked", "Minus Stroked", "minus_stroked", "MinusStroked"],
+            Keywords = ["minus_stroked", "MinusStroked", "minus_stroked", "MinusStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MinusStroked)
         },
         new IconInfo()
@@ -3603,9 +3603,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "ModalStroked",
             Name = "modal_stroked",
-            Title = "Modal Stroked",
+            Title = "ModalStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ModalStroked(),
-            Keywords = ["modal_stroked", "ModalStroked", "Modal Stroked", "modal_stroked", "ModalStroked"],
+            Keywords = ["modal_stroked", "ModalStroked", "modal_stroked", "ModalStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ModalStroked)
         },
         new IconInfo()
@@ -3614,9 +3614,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "MoneyExchangeStroked",
             Name = "money_exchange_stroked",
-            Title = "Money Exchange Stroked",
+            Title = "MoneyExchangeStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MoneyExchangeStroked(),
-            Keywords = ["money_exchange_stroked", "MoneyExchangeStroked", "Money Exchange Stroked", "money_exchange_stroked", "MoneyExchangeStroked"],
+            Keywords = ["money_exchange_stroked", "MoneyExchangeStroked", "money_exchange_stroked", "MoneyExchangeStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MoneyExchangeStroked)
         },
         new IconInfo()
@@ -3625,9 +3625,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "MonitorStroked",
             Name = "monitor_stroked",
-            Title = "Monitor Stroked",
+            Title = "MonitorStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MonitorStroked(),
-            Keywords = ["monitor_stroked", "MonitorStroked", "Monitor Stroked", "monitor_stroked", "MonitorStroked"],
+            Keywords = ["monitor_stroked", "MonitorStroked", "monitor_stroked", "MonitorStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MonitorStroked)
         },
         new IconInfo()
@@ -3638,7 +3638,7 @@ public partial class IconInfo
             Name = "moon",
             Title = "Moon",
             Creator = () => new Irihi.Iconica.Semi.Icons.Moon(),
-            Keywords = ["moon", "Moon", "Moon", "moon", "Moon"],
+            Keywords = ["moon", "Moon", "moon", "Moon"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Moon)
         },
         new IconInfo()
@@ -3647,9 +3647,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "MoonStroked",
             Name = "moon_stroked",
-            Title = "Moon Stroked",
+            Title = "MoonStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MoonStroked(),
-            Keywords = ["moon_stroked", "MoonStroked", "Moon Stroked", "moon_stroked", "MoonStroked"],
+            Keywords = ["moon_stroked", "MoonStroked", "moon_stroked", "MoonStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MoonStroked)
         },
         new IconInfo()
@@ -3660,7 +3660,7 @@ public partial class IconInfo
             Name = "more",
             Title = "More",
             Creator = () => new Irihi.Iconica.Semi.Icons.More(),
-            Keywords = ["more", "More", "More", "more", "More"],
+            Keywords = ["more", "More", "more", "More"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.More)
         },
         new IconInfo()
@@ -3669,9 +3669,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "MoreStroked",
             Name = "more_stroked",
-            Title = "More Stroked",
+            Title = "MoreStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MoreStroked(),
-            Keywords = ["more_stroked", "MoreStroked", "More Stroked", "more_stroked", "MoreStroked"],
+            Keywords = ["more_stroked", "MoreStroked", "more_stroked", "MoreStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MoreStroked)
         },
         new IconInfo()
@@ -3682,7 +3682,7 @@ public partial class IconInfo
             Name = "music",
             Title = "Music",
             Creator = () => new Irihi.Iconica.Semi.Icons.Music(),
-            Keywords = ["music", "Music", "Music", "music", "Music"],
+            Keywords = ["music", "Music", "music", "Music"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Music)
         },
         new IconInfo()
@@ -3691,9 +3691,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "MusicNoteStroked",
             Name = "music_note_stroked",
-            Title = "Music Note Stroked",
+            Title = "MusicNoteStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MusicNoteStroked(),
-            Keywords = ["music_note_stroked", "MusicNoteStroked", "Music Note Stroked", "music_note_stroked", "MusicNoteStroked"],
+            Keywords = ["music_note_stroked", "MusicNoteStroked", "music_note_stroked", "MusicNoteStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MusicNoteStroked)
         },
         new IconInfo()
@@ -3704,7 +3704,7 @@ public partial class IconInfo
             Name = "mute",
             Title = "Mute",
             Creator = () => new Irihi.Iconica.Semi.Icons.Mute(),
-            Keywords = ["mute", "Mute", "Mute", "mute", "Mute"],
+            Keywords = ["mute", "Mute", "mute", "Mute"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Mute)
         },
         new IconInfo()
@@ -3713,9 +3713,9 @@ public partial class IconInfo
             CategoryChinese = "音乐",
             ClassName = "MuteStroked",
             Name = "mute_stroked",
-            Title = "Mute Stroked",
+            Title = "MuteStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.MuteStroked(),
-            Keywords = ["mute_stroked", "MuteStroked", "Mute Stroked", "mute_stroked", "MuteStroked"],
+            Keywords = ["mute_stroked", "MuteStroked", "mute_stroked", "MuteStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.MuteStroked)
         },
         new IconInfo()
@@ -3724,9 +3724,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "NineGridStroked",
             Name = "nine_grid_stroked",
-            Title = "Nine Grid Stroked",
+            Title = "NineGridStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.NineGridStroked(),
-            Keywords = ["nine_grid_stroked", "NineGridStroked", "Nine Grid Stroked", "nine_grid_stroked", "NineGridStroked"],
+            Keywords = ["nine_grid_stroked", "NineGridStroked", "nine_grid_stroked", "NineGridStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.NineGridStroked)
         },
         new IconInfo()
@@ -3735,9 +3735,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "NoteMoney",
             Name = "note_money",
-            Title = "Note Money",
+            Title = "NoteMoney",
             Creator = () => new Irihi.Iconica.Semi.Icons.NoteMoney(),
-            Keywords = ["note_money", "NoteMoney", "Note Money", "note_money", "NoteMoney"],
+            Keywords = ["note_money", "NoteMoney", "note_money", "NoteMoney"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.NoteMoney)
         },
         new IconInfo()
@@ -3746,9 +3746,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "NoteMoneyStroked",
             Name = "note_money_stroked",
-            Title = "Note Money Stroked",
+            Title = "NoteMoneyStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.NoteMoneyStroked(),
-            Keywords = ["note_money_stroked", "NoteMoneyStroked", "Note Money Stroked", "note_money_stroked", "NoteMoneyStroked"],
+            Keywords = ["note_money_stroked", "NoteMoneyStroked", "note_money_stroked", "NoteMoneyStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.NoteMoneyStroked)
         },
         new IconInfo()
@@ -3759,7 +3759,7 @@ public partial class IconInfo
             Name = "option",
             Title = "Option",
             Creator = () => new Irihi.Iconica.Semi.Icons.Option(),
-            Keywords = ["option", "Option", "Option", "option", "Option"],
+            Keywords = ["option", "Option", "option", "Option"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Option)
         },
         new IconInfo()
@@ -3768,9 +3768,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "OrderedList",
             Name = "ordered_list",
-            Title = "Ordered List",
+            Title = "OrderedList",
             Creator = () => new Irihi.Iconica.Semi.Icons.OrderedList(),
-            Keywords = ["ordered_list", "OrderedList", "Ordered List", "ordered_list", "OrderedList"],
+            Keywords = ["ordered_list", "OrderedList", "ordered_list", "OrderedList"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.OrderedList)
         },
         new IconInfo()
@@ -3779,9 +3779,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "OrderedListStroked",
             Name = "ordered_list_stroked",
-            Title = "Ordered List Stroked",
+            Title = "OrderedListStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.OrderedListStroked(),
-            Keywords = ["ordered_list_stroked", "OrderedListStroked", "Ordered List Stroked", "ordered_list_stroked", "OrderedListStroked"],
+            Keywords = ["ordered_list_stroked", "OrderedListStroked", "ordered_list_stroked", "OrderedListStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.OrderedListStroked)
         },
         new IconInfo()
@@ -3792,7 +3792,7 @@ public partial class IconInfo
             Name = "paperclip",
             Title = "Paperclip",
             Creator = () => new Irihi.Iconica.Semi.Icons.Paperclip(),
-            Keywords = ["paperclip", "Paperclip", "Paperclip", "paperclip", "Paperclip"],
+            Keywords = ["paperclip", "Paperclip", "paperclip", "Paperclip"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Paperclip)
         },
         new IconInfo()
@@ -3801,9 +3801,9 @@ public partial class IconInfo
             CategoryChinese = "文件与文件夹",
             ClassName = "PaperclipStroked",
             Name = "paperclip_stroked",
-            Title = "Paperclip Stroked",
+            Title = "PaperclipStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.PaperclipStroked(),
-            Keywords = ["paperclip_stroked", "PaperclipStroked", "Paperclip Stroked", "paperclip_stroked", "PaperclipStroked"],
+            Keywords = ["paperclip_stroked", "PaperclipStroked", "paperclip_stroked", "PaperclipStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PaperclipStroked)
         },
         new IconInfo()
@@ -3814,7 +3814,7 @@ public partial class IconInfo
             Name = "pause",
             Title = "Pause",
             Creator = () => new Irihi.Iconica.Semi.Icons.Pause(),
-            Keywords = ["pause", "Pause", "Pause", "pause", "Pause"],
+            Keywords = ["pause", "Pause", "pause", "Pause"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Pause)
         },
         new IconInfo()
@@ -3825,7 +3825,7 @@ public partial class IconInfo
             Name = "pdf",
             Title = "Pdf",
             Creator = () => new Irihi.Iconica.Semi.Icons.Pdf(),
-            Keywords = ["pdf", "Pdf", "Pdf", "pdf", "Pdf"],
+            Keywords = ["pdf", "Pdf", "pdf", "Pdf"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Pdf)
         },
         new IconInfo()
@@ -3836,7 +3836,7 @@ public partial class IconInfo
             Name = "percentage",
             Title = "Percentage",
             Creator = () => new Irihi.Iconica.Semi.Icons.Percentage(),
-            Keywords = ["percentage", "Percentage", "Percentage", "percentage", "Percentage"],
+            Keywords = ["percentage", "Percentage", "percentage", "Percentage"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Percentage)
         },
         new IconInfo()
@@ -3847,7 +3847,7 @@ public partial class IconInfo
             Name = "phone",
             Title = "Phone",
             Creator = () => new Irihi.Iconica.Semi.Icons.Phone(),
-            Keywords = ["phone", "Phone", "Phone", "phone", "Phone"],
+            Keywords = ["phone", "Phone", "phone", "Phone"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Phone)
         },
         new IconInfo()
@@ -3856,9 +3856,9 @@ public partial class IconInfo
             CategoryChinese = "设备",
             ClassName = "PhoneStroke",
             Name = "phone_stroke",
-            Title = "Phone Stroke",
+            Title = "PhoneStroke",
             Creator = () => new Irihi.Iconica.Semi.Icons.PhoneStroke(),
-            Keywords = ["phone_stroke", "PhoneStroke", "Phone Stroke", "phone_stroke", "PhoneStroke"],
+            Keywords = ["phone_stroke", "PhoneStroke", "phone_stroke", "PhoneStroke"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PhoneStroke)
         },
         new IconInfo()
@@ -3867,9 +3867,9 @@ public partial class IconInfo
             CategoryChinese = "设备",
             ClassName = "PhoneStroked",
             Name = "phone_stroked",
-            Title = "Phone Stroked",
+            Title = "PhoneStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.PhoneStroked(),
-            Keywords = ["phone_stroked", "PhoneStroked", "Phone Stroked", "phone_stroked", "PhoneStroked"],
+            Keywords = ["phone_stroked", "PhoneStroked", "phone_stroked", "PhoneStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PhoneStroked)
         },
         new IconInfo()
@@ -3878,9 +3878,9 @@ public partial class IconInfo
             CategoryChinese = "图表与图示",
             ClassName = "PieChart2Stroked",
             Name = "pie_chart_2_stroked",
-            Title = "Pie Chart2 Stroked",
+            Title = "PieChart2Stroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.PieChart2Stroked(),
-            Keywords = ["pie_chart_2_stroked", "PieChart2Stroked", "Pie Chart2 Stroked", "pie_chart_2_stroked", "PieChart2Stroked"],
+            Keywords = ["pie_chart_2_stroked", "PieChart2Stroked", "pie_chart_2_stroked", "PieChart2Stroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PieChart2Stroked)
         },
         new IconInfo()
@@ -3889,9 +3889,9 @@ public partial class IconInfo
             CategoryChinese = "图表与图示",
             ClassName = "PieChartStroked",
             Name = "pie_chart_stroked",
-            Title = "Pie Chart Stroked",
+            Title = "PieChartStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.PieChartStroked(),
-            Keywords = ["pie_chart_stroked", "PieChartStroked", "Pie Chart Stroked", "pie_chart_stroked", "PieChartStroked"],
+            Keywords = ["pie_chart_stroked", "PieChartStroked", "pie_chart_stroked", "PieChartStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PieChartStroked)
         },
         new IconInfo()
@@ -3900,9 +3900,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "PiechartH5Stroked",
             Name = "piechart_h5_stroked",
-            Title = "Piechart H5 Stroked",
+            Title = "PiechartH5Stroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.PiechartH5Stroked(),
-            Keywords = ["piechart_h5_stroked", "PiechartH5Stroked", "Piechart H5 Stroked", "piechart_h5_stroked", "PiechartH5Stroked"],
+            Keywords = ["piechart_h5_stroked", "PiechartH5Stroked", "piechart_h5_stroked", "PiechartH5Stroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PiechartH5Stroked)
         },
         new IconInfo()
@@ -3913,7 +3913,7 @@ public partial class IconInfo
             Name = "pin",
             Title = "Pin",
             Creator = () => new Irihi.Iconica.Semi.Icons.Pin(),
-            Keywords = ["pin", "Pin", "Pin", "pin", "Pin"],
+            Keywords = ["pin", "Pin", "pin", "Pin"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Pin)
         },
         new IconInfo()
@@ -3922,9 +3922,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "PinOff",
             Name = "pin_off",
-            Title = "Pin Off",
+            Title = "PinOff",
             Creator = () => new Irihi.Iconica.Semi.Icons.PinOff(),
-            Keywords = ["pin_off", "PinOff", "Pin Off", "pin_off", "PinOff"],
+            Keywords = ["pin_off", "PinOff", "pin_off", "PinOff"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PinOff)
         },
         new IconInfo()
@@ -3933,9 +3933,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "PinOffStroked",
             Name = "pin_off_stroked",
-            Title = "Pin Off Stroked",
+            Title = "PinOffStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.PinOffStroked(),
-            Keywords = ["pin_off_stroked", "PinOffStroked", "Pin Off Stroked", "pin_off_stroked", "PinOffStroked"],
+            Keywords = ["pin_off_stroked", "PinOffStroked", "pin_off_stroked", "PinOffStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PinOffStroked)
         },
         new IconInfo()
@@ -3944,9 +3944,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "PinStroked",
             Name = "pin_stroked",
-            Title = "Pin Stroked",
+            Title = "PinStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.PinStroked(),
-            Keywords = ["pin_stroked", "PinStroked", "Pin Stroked", "pin_stroked", "PinStroked"],
+            Keywords = ["pin_stroked", "PinStroked", "pin_stroked", "PinStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PinStroked)
         },
         new IconInfo()
@@ -3955,9 +3955,9 @@ public partial class IconInfo
             CategoryChinese = "品牌",
             ClassName = "PipixiaLogo",
             Name = "pipixia_logo",
-            Title = "Pipixia Logo",
+            Title = "PipixiaLogo",
             Creator = () => new Irihi.Iconica.Semi.Icons.PipixiaLogo(),
-            Keywords = ["pipixia_logo", "PipixiaLogo", "Pipixia Logo", "pipixia_logo", "PipixiaLogo"],
+            Keywords = ["pipixia_logo", "PipixiaLogo", "pipixia_logo", "PipixiaLogo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PipixiaLogo)
         },
         new IconInfo()
@@ -3968,7 +3968,7 @@ public partial class IconInfo
             Name = "play",
             Title = "Play",
             Creator = () => new Irihi.Iconica.Semi.Icons.Play(),
-            Keywords = ["play", "Play", "Play", "play", "Play"],
+            Keywords = ["play", "Play", "play", "Play"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Play)
         },
         new IconInfo()
@@ -3977,9 +3977,9 @@ public partial class IconInfo
             CategoryChinese = "音乐",
             ClassName = "PlayCircle",
             Name = "play_circle",
-            Title = "Play Circle",
+            Title = "PlayCircle",
             Creator = () => new Irihi.Iconica.Semi.Icons.PlayCircle(),
-            Keywords = ["play_circle", "PlayCircle", "Play Circle", "play_circle", "PlayCircle"],
+            Keywords = ["play_circle", "PlayCircle", "play_circle", "PlayCircle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PlayCircle)
         },
         new IconInfo()
@@ -3990,7 +3990,7 @@ public partial class IconInfo
             Name = "plus",
             Title = "Plus",
             Creator = () => new Irihi.Iconica.Semi.Icons.Plus(),
-            Keywords = ["plus", "Plus", "Plus", "plus", "Plus"],
+            Keywords = ["plus", "Plus", "plus", "Plus"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Plus)
         },
         new IconInfo()
@@ -3999,9 +3999,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "PlusCircle",
             Name = "plus_circle",
-            Title = "Plus Circle",
+            Title = "PlusCircle",
             Creator = () => new Irihi.Iconica.Semi.Icons.PlusCircle(),
-            Keywords = ["plus_circle", "PlusCircle", "Plus Circle", "plus_circle", "PlusCircle"],
+            Keywords = ["plus_circle", "PlusCircle", "plus_circle", "PlusCircle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PlusCircle)
         },
         new IconInfo()
@@ -4010,9 +4010,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "PlusCircleStroked",
             Name = "plus_circle_stroked",
-            Title = "Plus Circle Stroked",
+            Title = "PlusCircleStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.PlusCircleStroked(),
-            Keywords = ["plus_circle_stroked", "PlusCircleStroked", "Plus Circle Stroked", "plus_circle_stroked", "PlusCircleStroked"],
+            Keywords = ["plus_circle_stroked", "PlusCircleStroked", "plus_circle_stroked", "PlusCircleStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PlusCircleStroked)
         },
         new IconInfo()
@@ -4021,9 +4021,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "PlusStroked",
             Name = "plus_stroked",
-            Title = "Plus Stroked",
+            Title = "PlusStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.PlusStroked(),
-            Keywords = ["plus_stroked", "PlusStroked", "Plus Stroked", "plus_stroked", "PlusStroked"],
+            Keywords = ["plus_stroked", "PlusStroked", "plus_stroked", "PlusStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PlusStroked)
         },
         new IconInfo()
@@ -4032,9 +4032,9 @@ public partial class IconInfo
             CategoryChinese = "商业",
             ClassName = "PriceTag",
             Name = "price_tag",
-            Title = "Price Tag",
+            Title = "PriceTag",
             Creator = () => new Irihi.Iconica.Semi.Icons.PriceTag(),
-            Keywords = ["price_tag", "PriceTag", "Price Tag", "price_tag", "PriceTag"],
+            Keywords = ["price_tag", "PriceTag", "price_tag", "PriceTag"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PriceTag)
         },
         new IconInfo()
@@ -4045,7 +4045,7 @@ public partial class IconInfo
             Name = "print",
             Title = "Print",
             Creator = () => new Irihi.Iconica.Semi.Icons.Print(),
-            Keywords = ["print", "Print", "Print", "print", "Print"],
+            Keywords = ["print", "Print", "print", "Print"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Print)
         },
         new IconInfo()
@@ -4056,7 +4056,7 @@ public partial class IconInfo
             Name = "prize",
             Title = "Prize",
             Creator = () => new Irihi.Iconica.Semi.Icons.Prize(),
-            Keywords = ["prize", "Prize", "Prize", "prize", "Prize"],
+            Keywords = ["prize", "Prize", "prize", "Prize"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Prize)
         },
         new IconInfo()
@@ -4065,9 +4065,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "PrizeStroked",
             Name = "prize_stroked",
-            Title = "Prize Stroked",
+            Title = "PrizeStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.PrizeStroked(),
-            Keywords = ["prize_stroked", "PrizeStroked", "Prize Stroked", "prize_stroked", "PrizeStroked"],
+            Keywords = ["prize_stroked", "PrizeStroked", "prize_stroked", "PrizeStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.PrizeStroked)
         },
         new IconInfo()
@@ -4078,7 +4078,7 @@ public partial class IconInfo
             Name = "pulse",
             Title = "Pulse",
             Creator = () => new Irihi.Iconica.Semi.Icons.Pulse(),
-            Keywords = ["pulse", "Pulse", "Pulse", "pulse", "Pulse"],
+            Keywords = ["pulse", "Pulse", "pulse", "Pulse"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Pulse)
         },
         new IconInfo()
@@ -4089,7 +4089,7 @@ public partial class IconInfo
             Name = "puzzle",
             Title = "Puzzle",
             Creator = () => new Irihi.Iconica.Semi.Icons.Puzzle(),
-            Keywords = ["puzzle", "Puzzle", "Puzzle", "puzzle", "Puzzle"],
+            Keywords = ["puzzle", "Puzzle", "puzzle", "Puzzle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Puzzle)
         },
         new IconInfo()
@@ -4100,7 +4100,7 @@ public partial class IconInfo
             Name = "qingyan",
             Title = "Qingyan",
             Creator = () => new Irihi.Iconica.Semi.Icons.Qingyan(),
-            Keywords = ["qingyan", "Qingyan", "Qingyan", "qingyan", "Qingyan"],
+            Keywords = ["qingyan", "Qingyan", "qingyan", "Qingyan"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Qingyan)
         },
         new IconInfo()
@@ -4109,9 +4109,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "QrCode",
             Name = "qr_code",
-            Title = "Qr Code",
+            Title = "QrCode",
             Creator = () => new Irihi.Iconica.Semi.Icons.QrCode(),
-            Keywords = ["qr_code", "QrCode", "Qr Code", "qr_code", "QrCode"],
+            Keywords = ["qr_code", "QrCode", "qr_code", "QrCode"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.QrCode)
         },
         new IconInfo()
@@ -4122,7 +4122,7 @@ public partial class IconInfo
             Name = "quit",
             Title = "Quit",
             Creator = () => new Irihi.Iconica.Semi.Icons.Quit(),
-            Keywords = ["quit", "Quit", "Quit", "quit", "Quit"],
+            Keywords = ["quit", "Quit", "quit", "Quit"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Quit)
         },
         new IconInfo()
@@ -4133,7 +4133,7 @@ public partial class IconInfo
             Name = "quote",
             Title = "Quote",
             Creator = () => new Irihi.Iconica.Semi.Icons.Quote(),
-            Keywords = ["quote", "Quote", "Quote", "quote", "Quote"],
+            Keywords = ["quote", "Quote", "quote", "Quote"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Quote)
         },
         new IconInfo()
@@ -4144,7 +4144,7 @@ public partial class IconInfo
             Name = "radio",
             Title = "Radio",
             Creator = () => new Irihi.Iconica.Semi.Icons.Radio(),
-            Keywords = ["radio", "Radio", "Radio", "radio", "Radio"],
+            Keywords = ["radio", "Radio", "radio", "Radio"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Radio)
         },
         new IconInfo()
@@ -4153,9 +4153,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "RankingCardStroked",
             Name = "ranking_card_stroked",
-            Title = "Ranking Card Stroked",
+            Title = "RankingCardStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.RankingCardStroked(),
-            Keywords = ["ranking_card_stroked", "RankingCardStroked", "Ranking Card Stroked", "ranking_card_stroked", "RankingCardStroked"],
+            Keywords = ["ranking_card_stroked", "RankingCardStroked", "ranking_card_stroked", "RankingCardStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.RankingCardStroked)
         },
         new IconInfo()
@@ -4164,9 +4164,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "RealSize",
             Name = "real_size",
-            Title = "Real Size",
+            Title = "RealSize",
             Creator = () => new Irihi.Iconica.Semi.Icons.RealSize(),
-            Keywords = ["real_size", "RealSize", "Real Size", "real_size", "RealSize"],
+            Keywords = ["real_size", "RealSize", "real_size", "RealSize"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.RealSize)
         },
         new IconInfo()
@@ -4175,9 +4175,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "RealSizeStroked",
             Name = "real_size_stroked",
-            Title = "Real Size Stroked",
+            Title = "RealSizeStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.RealSizeStroked(),
-            Keywords = ["real_size_stroked", "RealSizeStroked", "Real Size Stroked", "real_size_stroked", "RealSizeStroked"],
+            Keywords = ["real_size_stroked", "RealSizeStroked", "real_size_stroked", "RealSizeStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.RealSizeStroked)
         },
         new IconInfo()
@@ -4188,7 +4188,7 @@ public partial class IconInfo
             Name = "redo",
             Title = "Redo",
             Creator = () => new Irihi.Iconica.Semi.Icons.Redo(),
-            Keywords = ["redo", "Redo", "Redo", "redo", "Redo"],
+            Keywords = ["redo", "Redo", "redo", "Redo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Redo)
         },
         new IconInfo()
@@ -4197,9 +4197,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "RedoStroked",
             Name = "redo_stroked",
-            Title = "Redo Stroked",
+            Title = "RedoStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.RedoStroked(),
-            Keywords = ["redo_stroked", "RedoStroked", "Redo Stroked", "redo_stroked", "RedoStroked"],
+            Keywords = ["redo_stroked", "RedoStroked", "redo_stroked", "RedoStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.RedoStroked)
         },
         new IconInfo()
@@ -4210,7 +4210,7 @@ public partial class IconInfo
             Name = "refresh",
             Title = "Refresh",
             Creator = () => new Irihi.Iconica.Semi.Icons.Refresh(),
-            Keywords = ["refresh", "Refresh", "Refresh", "refresh", "Refresh"],
+            Keywords = ["refresh", "Refresh", "refresh", "Refresh"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Refresh)
         },
         new IconInfo()
@@ -4221,7 +4221,7 @@ public partial class IconInfo
             Name = "refresh2",
             Title = "Refresh2",
             Creator = () => new Irihi.Iconica.Semi.Icons.Refresh2(),
-            Keywords = ["refresh2", "Refresh2", "Refresh2", "refresh2", "Refresh2"],
+            Keywords = ["refresh2", "Refresh2", "refresh2", "Refresh2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Refresh2)
         },
         new IconInfo()
@@ -4230,9 +4230,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "RegExp",
             Name = "reg_exp",
-            Title = "Reg Exp",
+            Title = "RegExp",
             Creator = () => new Irihi.Iconica.Semi.Icons.RegExp(),
-            Keywords = ["reg_exp", "RegExp", "Reg Exp", "reg_exp", "RegExp"],
+            Keywords = ["reg_exp", "RegExp", "reg_exp", "RegExp"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.RegExp)
         },
         new IconInfo()
@@ -4243,7 +4243,7 @@ public partial class IconInfo
             Name = "reply",
             Title = "Reply",
             Creator = () => new Irihi.Iconica.Semi.Icons.Reply(),
-            Keywords = ["reply", "Reply", "Reply", "reply", "Reply"],
+            Keywords = ["reply", "Reply", "reply", "Reply"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Reply)
         },
         new IconInfo()
@@ -4252,9 +4252,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ReplyStroked",
             Name = "reply_stroked",
-            Title = "Reply Stroked",
+            Title = "ReplyStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ReplyStroked(),
-            Keywords = ["reply_stroked", "ReplyStroked", "Reply Stroked", "reply_stroked", "ReplyStroked"],
+            Keywords = ["reply_stroked", "ReplyStroked", "reply_stroked", "ReplyStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ReplyStroked)
         },
         new IconInfo()
@@ -4265,7 +4265,7 @@ public partial class IconInfo
             Name = "resso",
             Title = "Resso",
             Creator = () => new Irihi.Iconica.Semi.Icons.Resso(),
-            Keywords = ["resso", "Resso", "Resso", "resso", "Resso"],
+            Keywords = ["resso", "Resso", "resso", "Resso"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Resso)
         },
         new IconInfo()
@@ -4276,7 +4276,7 @@ public partial class IconInfo
             Name = "restart",
             Title = "Restart",
             Creator = () => new Irihi.Iconica.Semi.Icons.Restart(),
-            Keywords = ["restart", "Restart", "Restart", "restart", "Restart"],
+            Keywords = ["restart", "Restart", "restart", "Restart"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Restart)
         },
         new IconInfo()
@@ -4287,7 +4287,7 @@ public partial class IconInfo
             Name = "restore",
             Title = "Restore",
             Creator = () => new Irihi.Iconica.Semi.Icons.Restore(),
-            Keywords = ["restore", "Restore", "Restore", "restore", "Restore"],
+            Keywords = ["restore", "Restore", "restore", "Restore"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Restore)
         },
         new IconInfo()
@@ -4296,9 +4296,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "RestoreStroked",
             Name = "restore_stroked",
-            Title = "Restore Stroked",
+            Title = "RestoreStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.RestoreStroked(),
-            Keywords = ["restore_stroked", "RestoreStroked", "Restore Stroked", "restore_stroked", "RestoreStroked"],
+            Keywords = ["restore_stroked", "RestoreStroked", "restore_stroked", "RestoreStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.RestoreStroked)
         },
         new IconInfo()
@@ -4307,9 +4307,9 @@ public partial class IconInfo
             CategoryChinese = "图表与图示",
             ClassName = "RingChartStroked",
             Name = "ring_chart_stroked",
-            Title = "Ring Chart Stroked",
+            Title = "RingChartStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.RingChartStroked(),
-            Keywords = ["ring_chart_stroked", "RingChartStroked", "Ring Chart Stroked", "ring_chart_stroked", "RingChartStroked"],
+            Keywords = ["ring_chart_stroked", "RingChartStroked", "ring_chart_stroked", "RingChartStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.RingChartStroked)
         },
         new IconInfo()
@@ -4320,7 +4320,7 @@ public partial class IconInfo
             Name = "rotate",
             Title = "Rotate",
             Creator = () => new Irihi.Iconica.Semi.Icons.Rotate(),
-            Keywords = ["rotate", "Rotate", "Rotate", "rotate", "Rotate"],
+            Keywords = ["rotate", "Rotate", "rotate", "Rotate"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Rotate)
         },
         new IconInfo()
@@ -4329,9 +4329,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "RotationStroked",
             Name = "rotation_stroked",
-            Title = "Rotation Stroked",
+            Title = "RotationStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.RotationStroked(),
-            Keywords = ["rotation_stroked", "RotationStroked", "Rotation Stroked", "rotation_stroked", "RotationStroked"],
+            Keywords = ["rotation_stroked", "RotationStroked", "rotation_stroked", "RotationStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.RotationStroked)
         },
         new IconInfo()
@@ -4342,7 +4342,7 @@ public partial class IconInfo
             Name = "route",
             Title = "Route",
             Creator = () => new Irihi.Iconica.Semi.Icons.Route(),
-            Keywords = ["route", "Route", "Route", "route", "Route"],
+            Keywords = ["route", "Route", "route", "Route"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Route)
         },
         new IconInfo()
@@ -4351,9 +4351,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "RowsStroked",
             Name = "rows_stroked",
-            Title = "Rows Stroked",
+            Title = "RowsStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.RowsStroked(),
-            Keywords = ["rows_stroked", "RowsStroked", "Rows Stroked", "rows_stroked", "RowsStroked"],
+            Keywords = ["rows_stroked", "RowsStroked", "rows_stroked", "RowsStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.RowsStroked)
         },
         new IconInfo()
@@ -4364,7 +4364,7 @@ public partial class IconInfo
             Name = "safe",
             Title = "Safe",
             Creator = () => new Irihi.Iconica.Semi.Icons.Safe(),
-            Keywords = ["safe", "Safe", "Safe", "safe", "Safe"],
+            Keywords = ["safe", "Safe", "safe", "Safe"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Safe)
         },
         new IconInfo()
@@ -4373,9 +4373,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "SafeStroked",
             Name = "safe_stroked",
-            Title = "Safe Stroked",
+            Title = "SafeStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.SafeStroked(),
-            Keywords = ["safe_stroked", "SafeStroked", "Safe Stroked", "safe_stroked", "SafeStroked"],
+            Keywords = ["safe_stroked", "SafeStroked", "safe_stroked", "SafeStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SafeStroked)
         },
         new IconInfo()
@@ -4386,7 +4386,7 @@ public partial class IconInfo
             Name = "save",
             Title = "Save",
             Creator = () => new Irihi.Iconica.Semi.Icons.Save(),
-            Keywords = ["save", "Save", "Save", "save", "Save"],
+            Keywords = ["save", "Save", "save", "Save"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Save)
         },
         new IconInfo()
@@ -4395,9 +4395,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "SaveStroked",
             Name = "save_stroked",
-            Title = "Save Stroked",
+            Title = "SaveStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.SaveStroked(),
-            Keywords = ["save_stroked", "SaveStroked", "Save Stroked", "save_stroked", "SaveStroked"],
+            Keywords = ["save_stroked", "SaveStroked", "save_stroked", "SaveStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SaveStroked)
         },
         new IconInfo()
@@ -4408,7 +4408,7 @@ public partial class IconInfo
             Name = "scan",
             Title = "Scan",
             Creator = () => new Irihi.Iconica.Semi.Icons.Scan(),
-            Keywords = ["scan", "Scan", "Scan", "scan", "Scan"],
+            Keywords = ["scan", "Scan", "scan", "Scan"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Scan)
         },
         new IconInfo()
@@ -4419,7 +4419,7 @@ public partial class IconInfo
             Name = "scissors",
             Title = "Scissors",
             Creator = () => new Irihi.Iconica.Semi.Icons.Scissors(),
-            Keywords = ["scissors", "Scissors", "Scissors", "scissors", "Scissors"],
+            Keywords = ["scissors", "Scissors", "scissors", "Scissors"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Scissors)
         },
         new IconInfo()
@@ -4428,9 +4428,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "ScissorsStroked",
             Name = "scissors_stroked",
-            Title = "Scissors Stroked",
+            Title = "ScissorsStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ScissorsStroked(),
-            Keywords = ["scissors_stroked", "ScissorsStroked", "Scissors Stroked", "scissors_stroked", "ScissorsStroked"],
+            Keywords = ["scissors_stroked", "ScissorsStroked", "scissors_stroked", "ScissorsStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ScissorsStroked)
         },
     ];
@@ -4445,7 +4445,7 @@ public partial class IconInfo
             Name = "search",
             Title = "Search",
             Creator = () => new Irihi.Iconica.Semi.Icons.Search(),
-            Keywords = ["search", "Search", "Search", "search", "Search"],
+            Keywords = ["search", "Search", "search", "Search"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Search)
         },
         new IconInfo()
@@ -4454,9 +4454,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "SearchStroked",
             Name = "search_stroked",
-            Title = "Search Stroked",
+            Title = "SearchStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.SearchStroked(),
-            Keywords = ["search_stroked", "SearchStroked", "Search Stroked", "search_stroked", "SearchStroked"],
+            Keywords = ["search_stroked", "SearchStroked", "search_stroked", "SearchStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SearchStroked)
         },
         new IconInfo()
@@ -4465,9 +4465,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "SectionStroked",
             Name = "section_stroked",
-            Title = "Section Stroked",
+            Title = "SectionStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.SectionStroked(),
-            Keywords = ["section_stroked", "SectionStroked", "Section Stroked", "section_stroked", "SectionStroked"],
+            Keywords = ["section_stroked", "SectionStroked", "section_stroked", "SectionStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SectionStroked)
         },
         new IconInfo()
@@ -4476,9 +4476,9 @@ public partial class IconInfo
             CategoryChinese = "品牌",
             ClassName = "SemiLogo",
             Name = "semi_logo",
-            Title = "Semi Logo",
+            Title = "SemiLogo",
             Creator = () => new Irihi.Iconica.Semi.Icons.SemiLogo(),
-            Keywords = ["semi_logo", "SemiLogo", "Semi Logo", "semi_logo", "SemiLogo"],
+            Keywords = ["semi_logo", "SemiLogo", "semi_logo", "SemiLogo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SemiLogo)
         },
         new IconInfo()
@@ -4489,7 +4489,7 @@ public partial class IconInfo
             Name = "send",
             Title = "Send",
             Creator = () => new Irihi.Iconica.Semi.Icons.Send(),
-            Keywords = ["send", "Send", "Send", "send", "Send"],
+            Keywords = ["send", "Send", "send", "Send"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Send)
         },
         new IconInfo()
@@ -4498,9 +4498,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "SendMsgStroked",
             Name = "send_msg_stroked",
-            Title = "Send Msg Stroked",
+            Title = "SendMsgStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.SendMsgStroked(),
-            Keywords = ["send_msg_stroked", "SendMsgStroked", "Send Msg Stroked", "send_msg_stroked", "SendMsgStroked"],
+            Keywords = ["send_msg_stroked", "SendMsgStroked", "send_msg_stroked", "SendMsgStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SendMsgStroked)
         },
         new IconInfo()
@@ -4509,9 +4509,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "SendStroked",
             Name = "send_stroked",
-            Title = "Send Stroked",
+            Title = "SendStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.SendStroked(),
-            Keywords = ["send_stroked", "SendStroked", "Send Stroked", "send_stroked", "SendStroked"],
+            Keywords = ["send_stroked", "SendStroked", "send_stroked", "SendStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SendStroked)
         },
         new IconInfo()
@@ -4522,7 +4522,7 @@ public partial class IconInfo
             Name = "server",
             Title = "Server",
             Creator = () => new Irihi.Iconica.Semi.Icons.Server(),
-            Keywords = ["server", "Server", "Server", "server", "Server"],
+            Keywords = ["server", "Server", "server", "Server"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Server)
         },
         new IconInfo()
@@ -4531,9 +4531,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ServerStroked",
             Name = "server_stroked",
-            Title = "Server Stroked",
+            Title = "ServerStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ServerStroked(),
-            Keywords = ["server_stroked", "ServerStroked", "Server Stroked", "server_stroked", "ServerStroked"],
+            Keywords = ["server_stroked", "ServerStroked", "server_stroked", "ServerStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ServerStroked)
         },
         new IconInfo()
@@ -4544,7 +4544,7 @@ public partial class IconInfo
             Name = "setting",
             Title = "Setting",
             Creator = () => new Irihi.Iconica.Semi.Icons.Setting(),
-            Keywords = ["setting", "Setting", "Setting", "setting", "Setting"],
+            Keywords = ["setting", "Setting", "setting", "Setting"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Setting)
         },
         new IconInfo()
@@ -4553,9 +4553,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "SettingStroked",
             Name = "setting_stroked",
-            Title = "Setting Stroked",
+            Title = "SettingStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.SettingStroked(),
-            Keywords = ["setting_stroked", "SettingStroked", "Setting Stroked", "setting_stroked", "SettingStroked"],
+            Keywords = ["setting_stroked", "SettingStroked", "setting_stroked", "SettingStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SettingStroked)
         },
         new IconInfo()
@@ -4566,7 +4566,7 @@ public partial class IconInfo
             Name = "share",
             Title = "Share",
             Creator = () => new Irihi.Iconica.Semi.Icons.Share(),
-            Keywords = ["share", "Share", "Share", "share", "Share"],
+            Keywords = ["share", "Share", "share", "Share"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Share)
         },
         new IconInfo()
@@ -4575,9 +4575,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "ShareMoneyStroked",
             Name = "share_money_stroked",
-            Title = "Share Money Stroked",
+            Title = "ShareMoneyStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ShareMoneyStroked(),
-            Keywords = ["share_money_stroked", "ShareMoneyStroked", "Share Money Stroked", "share_money_stroked", "ShareMoneyStroked"],
+            Keywords = ["share_money_stroked", "ShareMoneyStroked", "share_money_stroked", "ShareMoneyStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ShareMoneyStroked)
         },
         new IconInfo()
@@ -4586,9 +4586,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ShareStroked",
             Name = "share_stroked",
-            Title = "Share Stroked",
+            Title = "ShareStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ShareStroked(),
-            Keywords = ["share_stroked", "ShareStroked", "Share Stroked", "share_stroked", "ShareStroked"],
+            Keywords = ["share_stroked", "ShareStroked", "share_stroked", "ShareStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ShareStroked)
         },
         new IconInfo()
@@ -4599,7 +4599,7 @@ public partial class IconInfo
             Name = "shield",
             Title = "Shield",
             Creator = () => new Irihi.Iconica.Semi.Icons.Shield(),
-            Keywords = ["shield", "Shield", "Shield", "shield", "Shield"],
+            Keywords = ["shield", "Shield", "shield", "Shield"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Shield)
         },
         new IconInfo()
@@ -4608,9 +4608,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "ShieldStroked",
             Name = "shield_stroked",
-            Title = "Shield Stroked",
+            Title = "ShieldStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ShieldStroked(),
-            Keywords = ["shield_stroked", "ShieldStroked", "Shield Stroked", "shield_stroked", "ShieldStroked"],
+            Keywords = ["shield_stroked", "ShieldStroked", "shield_stroked", "ShieldStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ShieldStroked)
         },
         new IconInfo()
@@ -4621,7 +4621,7 @@ public partial class IconInfo
             Name = "shift",
             Title = "Shift",
             Creator = () => new Irihi.Iconica.Semi.Icons.Shift(),
-            Keywords = ["shift", "Shift", "Shift", "shift", "Shift"],
+            Keywords = ["shift", "Shift", "shift", "Shift"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Shift)
         },
         new IconInfo()
@@ -4630,9 +4630,9 @@ public partial class IconInfo
             CategoryChinese = "商业",
             ClassName = "ShoppingBag",
             Name = "shopping_bag",
-            Title = "Shopping Bag",
+            Title = "ShoppingBag",
             Creator = () => new Irihi.Iconica.Semi.Icons.ShoppingBag(),
-            Keywords = ["shopping_bag", "ShoppingBag", "Shopping Bag", "shopping_bag", "ShoppingBag"],
+            Keywords = ["shopping_bag", "ShoppingBag", "shopping_bag", "ShoppingBag"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ShoppingBag)
         },
         new IconInfo()
@@ -4641,9 +4641,9 @@ public partial class IconInfo
             CategoryChinese = "商业",
             ClassName = "ShoppingBagStroked",
             Name = "shopping_bag_stroked",
-            Title = "Shopping Bag Stroked",
+            Title = "ShoppingBagStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ShoppingBagStroked(),
-            Keywords = ["shopping_bag_stroked", "ShoppingBagStroked", "Shopping Bag Stroked", "shopping_bag_stroked", "ShoppingBagStroked"],
+            Keywords = ["shopping_bag_stroked", "ShoppingBagStroked", "shopping_bag_stroked", "ShoppingBagStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ShoppingBagStroked)
         },
         new IconInfo()
@@ -4654,7 +4654,7 @@ public partial class IconInfo
             Name = "shrink",
             Title = "Shrink",
             Creator = () => new Irihi.Iconica.Semi.Icons.Shrink(),
-            Keywords = ["shrink", "Shrink", "Shrink", "shrink", "Shrink"],
+            Keywords = ["shrink", "Shrink", "shrink", "Shrink"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Shrink)
         },
         new IconInfo()
@@ -4663,9 +4663,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ShrinkScreenStroked",
             Name = "shrink_screen_stroked",
-            Title = "Shrink Screen Stroked",
+            Title = "ShrinkScreenStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ShrinkScreenStroked(),
-            Keywords = ["shrink_screen_stroked", "ShrinkScreenStroked", "Shrink Screen Stroked", "shrink_screen_stroked", "ShrinkScreenStroked"],
+            Keywords = ["shrink_screen_stroked", "ShrinkScreenStroked", "shrink_screen_stroked", "ShrinkScreenStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ShrinkScreenStroked)
         },
         new IconInfo()
@@ -4676,7 +4676,7 @@ public partial class IconInfo
             Name = "sidebar",
             Title = "Sidebar",
             Creator = () => new Irihi.Iconica.Semi.Icons.Sidebar(),
-            Keywords = ["sidebar", "Sidebar", "Sidebar", "sidebar", "Sidebar"],
+            Keywords = ["sidebar", "Sidebar", "sidebar", "Sidebar"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Sidebar)
         },
         new IconInfo()
@@ -4687,7 +4687,7 @@ public partial class IconInfo
             Name = "signal",
             Title = "Signal",
             Creator = () => new Irihi.Iconica.Semi.Icons.Signal(),
-            Keywords = ["signal", "Signal", "Signal", "signal", "Signal"],
+            Keywords = ["signal", "Signal", "signal", "Signal"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Signal)
         },
         new IconInfo()
@@ -4698,7 +4698,7 @@ public partial class IconInfo
             Name = "similarity",
             Title = "Similarity",
             Creator = () => new Irihi.Iconica.Semi.Icons.Similarity(),
-            Keywords = ["similarity", "Similarity", "Similarity", "similarity", "Similarity"],
+            Keywords = ["similarity", "Similarity", "similarity", "Similarity"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Similarity)
         },
         new IconInfo()
@@ -4707,9 +4707,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "SmallTriangleDown",
             Name = "small_triangle_down",
-            Title = "Small Triangle Down",
+            Title = "SmallTriangleDown",
             Creator = () => new Irihi.Iconica.Semi.Icons.SmallTriangleDown(),
-            Keywords = ["small_triangle_down", "SmallTriangleDown", "Small Triangle Down", "small_triangle_down", "SmallTriangleDown"],
+            Keywords = ["small_triangle_down", "SmallTriangleDown", "small_triangle_down", "SmallTriangleDown"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SmallTriangleDown)
         },
         new IconInfo()
@@ -4718,9 +4718,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "SmallTriangleLeft",
             Name = "small_triangle_left",
-            Title = "Small Triangle Left",
+            Title = "SmallTriangleLeft",
             Creator = () => new Irihi.Iconica.Semi.Icons.SmallTriangleLeft(),
-            Keywords = ["small_triangle_left", "SmallTriangleLeft", "Small Triangle Left", "small_triangle_left", "SmallTriangleLeft"],
+            Keywords = ["small_triangle_left", "SmallTriangleLeft", "small_triangle_left", "SmallTriangleLeft"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SmallTriangleLeft)
         },
         new IconInfo()
@@ -4729,9 +4729,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "SmallTriangleRight",
             Name = "small_triangle_right",
-            Title = "Small Triangle Right",
+            Title = "SmallTriangleRight",
             Creator = () => new Irihi.Iconica.Semi.Icons.SmallTriangleRight(),
-            Keywords = ["small_triangle_right", "SmallTriangleRight", "Small Triangle Right", "small_triangle_right", "SmallTriangleRight"],
+            Keywords = ["small_triangle_right", "SmallTriangleRight", "small_triangle_right", "SmallTriangleRight"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SmallTriangleRight)
         },
         new IconInfo()
@@ -4740,9 +4740,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "SmallTriangleTop",
             Name = "small_triangle_top",
-            Title = "Small Triangle Top",
+            Title = "SmallTriangleTop",
             Creator = () => new Irihi.Iconica.Semi.Icons.SmallTriangleTop(),
-            Keywords = ["small_triangle_top", "SmallTriangleTop", "Small Triangle Top", "small_triangle_top", "SmallTriangleTop"],
+            Keywords = ["small_triangle_top", "SmallTriangleTop", "small_triangle_top", "SmallTriangleTop"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SmallTriangleTop)
         },
         new IconInfo()
@@ -4751,9 +4751,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "SmartphoneCheckStroked",
             Name = "smartphone_check_stroked",
-            Title = "Smartphone Check Stroked",
+            Title = "SmartphoneCheckStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.SmartphoneCheckStroked(),
-            Keywords = ["smartphone_check_stroked", "SmartphoneCheckStroked", "Smartphone Check Stroked", "smartphone_check_stroked", "SmartphoneCheckStroked"],
+            Keywords = ["smartphone_check_stroked", "SmartphoneCheckStroked", "smartphone_check_stroked", "SmartphoneCheckStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SmartphoneCheckStroked)
         },
         new IconInfo()
@@ -4762,9 +4762,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "SmartphoneStroked",
             Name = "smartphone_stroked",
-            Title = "Smartphone Stroked",
+            Title = "SmartphoneStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.SmartphoneStroked(),
-            Keywords = ["smartphone_stroked", "SmartphoneStroked", "Smartphone Stroked", "smartphone_stroked", "SmartphoneStroked"],
+            Keywords = ["smartphone_stroked", "SmartphoneStroked", "smartphone_stroked", "SmartphoneStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SmartphoneStroked)
         },
         new IconInfo()
@@ -4775,7 +4775,7 @@ public partial class IconInfo
             Name = "song",
             Title = "Song",
             Creator = () => new Irihi.Iconica.Semi.Icons.Song(),
-            Keywords = ["song", "Song", "Song", "song", "Song"],
+            Keywords = ["song", "Song", "song", "Song"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Song)
         },
         new IconInfo()
@@ -4784,9 +4784,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "SonicStroked",
             Name = "sonic_stroked",
-            Title = "Sonic Stroked",
+            Title = "SonicStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.SonicStroked(),
-            Keywords = ["sonic_stroked", "SonicStroked", "Sonic Stroked", "sonic_stroked", "SonicStroked"],
+            Keywords = ["sonic_stroked", "SonicStroked", "sonic_stroked", "SonicStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SonicStroked)
         },
         new IconInfo()
@@ -4797,7 +4797,7 @@ public partial class IconInfo
             Name = "sort",
             Title = "Sort",
             Creator = () => new Irihi.Iconica.Semi.Icons.Sort(),
-            Keywords = ["sort", "Sort", "Sort", "sort", "Sort"],
+            Keywords = ["sort", "Sort", "sort", "Sort"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Sort)
         },
         new IconInfo()
@@ -4806,9 +4806,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "SortStroked",
             Name = "sort_stroked",
-            Title = "Sort Stroked",
+            Title = "SortStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.SortStroked(),
-            Keywords = ["sort_stroked", "SortStroked", "Sort Stroked", "sort_stroked", "SortStroked"],
+            Keywords = ["sort_stroked", "SortStroked", "sort_stroked", "SortStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SortStroked)
         },
         new IconInfo()
@@ -4817,9 +4817,9 @@ public partial class IconInfo
             CategoryChinese = "代码",
             ClassName = "SourceControl",
             Name = "source_control",
-            Title = "Source Control",
+            Title = "SourceControl",
             Creator = () => new Irihi.Iconica.Semi.Icons.SourceControl(),
-            Keywords = ["source_control", "SourceControl", "Source Control", "source_control", "SourceControl"],
+            Keywords = ["source_control", "SourceControl", "source_control", "SourceControl"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SourceControl)
         },
         new IconInfo()
@@ -4830,7 +4830,7 @@ public partial class IconInfo
             Name = "spin",
             Title = "Spin",
             Creator = () => new Irihi.Iconica.Semi.Icons.Spin(),
-            Keywords = ["spin", "Spin", "Spin", "spin", "Spin"],
+            Keywords = ["spin", "Spin", "spin", "Spin"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Spin)
         },
         new IconInfo()
@@ -4839,9 +4839,9 @@ public partial class IconInfo
             CategoryChinese = "图表与图示",
             ClassName = "StackBarChartStroked",
             Name = "stack_bar_chart_stroked",
-            Title = "Stack Bar Chart Stroked",
+            Title = "StackBarChartStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.StackBarChartStroked(),
-            Keywords = ["stack_bar_chart_stroked", "StackBarChartStroked", "Stack Bar Chart Stroked", "stack_bar_chart_stroked", "StackBarChartStroked"],
+            Keywords = ["stack_bar_chart_stroked", "StackBarChartStroked", "stack_bar_chart_stroked", "StackBarChartStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.StackBarChartStroked)
         },
         new IconInfo()
@@ -4852,7 +4852,7 @@ public partial class IconInfo
             Name = "star",
             Title = "Star",
             Creator = () => new Irihi.Iconica.Semi.Icons.Star(),
-            Keywords = ["star", "Star", "Star", "star", "Star"],
+            Keywords = ["star", "Star", "star", "Star"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Star)
         },
         new IconInfo()
@@ -4861,9 +4861,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "StarStroked",
             Name = "star_stroked",
-            Title = "Star Stroked",
+            Title = "StarStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.StarStroked(),
-            Keywords = ["star_stroked", "StarStroked", "Star Stroked", "star_stroked", "StarStroked"],
+            Keywords = ["star_stroked", "StarStroked", "star_stroked", "StarStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.StarStroked)
         },
         new IconInfo()
@@ -4874,7 +4874,7 @@ public partial class IconInfo
             Name = "stop",
             Title = "Stop",
             Creator = () => new Irihi.Iconica.Semi.Icons.Stop(),
-            Keywords = ["stop", "Stop", "Stop", "stop", "Stop"],
+            Keywords = ["stop", "Stop", "stop", "Stop"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Stop)
         },
         new IconInfo()
@@ -4883,9 +4883,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "StopwatchStroked",
             Name = "stopwatch_stroked",
-            Title = "Stopwatch Stroked",
+            Title = "StopwatchStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.StopwatchStroked(),
-            Keywords = ["stopwatch_stroked", "StopwatchStroked", "Stopwatch Stroked", "stopwatch_stroked", "StopwatchStroked"],
+            Keywords = ["stopwatch_stroked", "StopwatchStroked", "stopwatch_stroked", "StopwatchStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.StopwatchStroked)
         },
         new IconInfo()
@@ -4894,9 +4894,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "StoryStroked",
             Name = "story_stroked",
-            Title = "Story Stroked",
+            Title = "StoryStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.StoryStroked(),
-            Keywords = ["story_stroked", "StoryStroked", "Story Stroked", "story_stroked", "StoryStroked"],
+            Keywords = ["story_stroked", "StoryStroked", "story_stroked", "StoryStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.StoryStroked)
         },
         new IconInfo()
@@ -4905,9 +4905,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "StrikeThrough",
             Name = "strike_through",
-            Title = "Strike Through",
+            Title = "StrikeThrough",
             Creator = () => new Irihi.Iconica.Semi.Icons.StrikeThrough(),
-            Keywords = ["strike_through", "StrikeThrough", "Strike Through", "strike_through", "StrikeThrough"],
+            Keywords = ["strike_through", "StrikeThrough", "strike_through", "StrikeThrough"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.StrikeThrough)
         },
         new IconInfo()
@@ -4918,7 +4918,7 @@ public partial class IconInfo
             Name = "sun",
             Title = "Sun",
             Creator = () => new Irihi.Iconica.Semi.Icons.Sun(),
-            Keywords = ["sun", "Sun", "Sun", "sun", "Sun"],
+            Keywords = ["sun", "Sun", "sun", "Sun"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Sun)
         },
         new IconInfo()
@@ -4927,9 +4927,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "SunStroked",
             Name = "sun_stroked",
-            Title = "Sun Stroked",
+            Title = "SunStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.SunStroked(),
-            Keywords = ["sun_stroked", "SunStroked", "Sun Stroked", "sun_stroked", "SunStroked"],
+            Keywords = ["sun_stroked", "SunStroked", "sun_stroked", "SunStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.SunStroked)
         },
         new IconInfo()
@@ -4940,7 +4940,7 @@ public partial class IconInfo
             Name = "sync",
             Title = "Sync",
             Creator = () => new Irihi.Iconica.Semi.Icons.Sync(),
-            Keywords = ["sync", "Sync", "Sync", "sync", "Sync"],
+            Keywords = ["sync", "Sync", "sync", "Sync"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Sync)
         },
         new IconInfo()
@@ -4949,9 +4949,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "TabArrowStroked",
             Name = "tab_arrow_stroked",
-            Title = "Tab Arrow Stroked",
+            Title = "TabArrowStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TabArrowStroked(),
-            Keywords = ["tab_arrow_stroked", "TabArrowStroked", "Tab Arrow Stroked", "tab_arrow_stroked", "TabArrowStroked"],
+            Keywords = ["tab_arrow_stroked", "TabArrowStroked", "tab_arrow_stroked", "TabArrowStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TabArrowStroked)
         },
         new IconInfo()
@@ -4960,9 +4960,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "TabsStroked",
             Name = "tabs_stroked",
-            Title = "Tabs Stroked",
+            Title = "TabsStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TabsStroked(),
-            Keywords = ["tabs_stroked", "TabsStroked", "Tabs Stroked", "tabs_stroked", "TabsStroked"],
+            Keywords = ["tabs_stroked", "TabsStroked", "tabs_stroked", "TabsStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TabsStroked)
         },
         new IconInfo()
@@ -4971,9 +4971,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "TaskMoneyStroked",
             Name = "task_money_stroked",
-            Title = "Task Money Stroked",
+            Title = "TaskMoneyStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TaskMoneyStroked(),
-            Keywords = ["task_money_stroked", "TaskMoneyStroked", "Task Money Stroked", "task_money_stroked", "TaskMoneyStroked"],
+            Keywords = ["task_money_stroked", "TaskMoneyStroked", "task_money_stroked", "TaskMoneyStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TaskMoneyStroked)
         },
         new IconInfo()
@@ -4984,7 +4984,7 @@ public partial class IconInfo
             Name = "template",
             Title = "Template",
             Creator = () => new Irihi.Iconica.Semi.Icons.Template(),
-            Keywords = ["template", "Template", "Template", "template", "Template"],
+            Keywords = ["template", "Template", "template", "Template"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Template)
         },
         new IconInfo()
@@ -4993,9 +4993,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "TemplateStroked",
             Name = "template_stroked",
-            Title = "Template Stroked",
+            Title = "TemplateStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TemplateStroked(),
-            Keywords = ["template_stroked", "TemplateStroked", "Template Stroked", "template_stroked", "TemplateStroked"],
+            Keywords = ["template_stroked", "TemplateStroked", "template_stroked", "TemplateStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TemplateStroked)
         },
         new IconInfo()
@@ -5006,7 +5006,7 @@ public partial class IconInfo
             Name = "terminal",
             Title = "Terminal",
             Creator = () => new Irihi.Iconica.Semi.Icons.Terminal(),
-            Keywords = ["terminal", "Terminal", "Terminal", "terminal", "Terminal"],
+            Keywords = ["terminal", "Terminal", "terminal", "Terminal"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Terminal)
         },
         new IconInfo()
@@ -5015,9 +5015,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "TestScore",
             Name = "test_score",
-            Title = "Test Score",
+            Title = "TestScore",
             Creator = () => new Irihi.Iconica.Semi.Icons.TestScore(),
-            Keywords = ["test_score", "TestScore", "Test Score", "test_score", "TestScore"],
+            Keywords = ["test_score", "TestScore", "test_score", "TestScore"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TestScore)
         },
         new IconInfo()
@@ -5026,9 +5026,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "TestScoreStroked",
             Name = "test_score_stroked",
-            Title = "Test Score Stroked",
+            Title = "TestScoreStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TestScoreStroked(),
-            Keywords = ["test_score_stroked", "TestScoreStroked", "Test Score Stroked", "test_score_stroked", "TestScoreStroked"],
+            Keywords = ["test_score_stroked", "TestScoreStroked", "test_score_stroked", "TestScoreStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TestScoreStroked)
         },
         new IconInfo()
@@ -5039,7 +5039,7 @@ public partial class IconInfo
             Name = "text",
             Title = "Text",
             Creator = () => new Irihi.Iconica.Semi.Icons.Text(),
-            Keywords = ["text", "Text", "Text", "text", "Text"],
+            Keywords = ["text", "Text", "text", "Text"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Text)
         },
         new IconInfo()
@@ -5048,9 +5048,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "TextRectangle",
             Name = "text_rectangle",
-            Title = "Text Rectangle",
+            Title = "TextRectangle",
             Creator = () => new Irihi.Iconica.Semi.Icons.TextRectangle(),
-            Keywords = ["text_rectangle", "TextRectangle", "Text Rectangle", "text_rectangle", "TextRectangle"],
+            Keywords = ["text_rectangle", "TextRectangle", "text_rectangle", "TextRectangle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TextRectangle)
         },
         new IconInfo()
@@ -5059,9 +5059,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "TextStroked",
             Name = "text_stroked",
-            Title = "Text Stroked",
+            Title = "TextStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TextStroked(),
-            Keywords = ["text_stroked", "TextStroked", "Text Stroked", "text_stroked", "TextStroked"],
+            Keywords = ["text_stroked", "TextStroked", "text_stroked", "TextStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TextStroked)
         },
         new IconInfo()
@@ -5070,9 +5070,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "ThumbUpStroked",
             Name = "thumb_up_stroked",
-            Title = "Thumb Up Stroked",
+            Title = "ThumbUpStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.ThumbUpStroked(),
-            Keywords = ["thumb_up_stroked", "ThumbUpStroked", "Thumb Up Stroked", "thumb_up_stroked", "ThumbUpStroked"],
+            Keywords = ["thumb_up_stroked", "ThumbUpStroked", "thumb_up_stroked", "ThumbUpStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ThumbUpStroked)
         },
         new IconInfo()
@@ -5083,7 +5083,7 @@ public partial class IconInfo
             Name = "tick",
             Title = "Tick",
             Creator = () => new Irihi.Iconica.Semi.Icons.Tick(),
-            Keywords = ["tick", "Tick", "Tick", "tick", "Tick"],
+            Keywords = ["tick", "Tick", "tick", "Tick"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Tick)
         },
         new IconInfo()
@@ -5092,9 +5092,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "TickCircle",
             Name = "tick_circle",
-            Title = "Tick Circle",
+            Title = "TickCircle",
             Creator = () => new Irihi.Iconica.Semi.Icons.TickCircle(),
-            Keywords = ["tick_circle", "TickCircle", "Tick Circle", "tick_circle", "TickCircle"],
+            Keywords = ["tick_circle", "TickCircle", "tick_circle", "TickCircle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TickCircle)
         },
         new IconInfo()
@@ -5103,9 +5103,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "TicketCode",
             Name = "ticket_code",
-            Title = "Ticket Code",
+            Title = "TicketCode",
             Creator = () => new Irihi.Iconica.Semi.Icons.TicketCode(),
-            Keywords = ["ticket_code", "TicketCode", "Ticket Code", "ticket_code", "TicketCode"],
+            Keywords = ["ticket_code", "TicketCode", "ticket_code", "TicketCode"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TicketCode)
         },
         new IconInfo()
@@ -5114,9 +5114,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "TicketCodeExchangeStroked",
             Name = "ticket_code_exchange_stroked",
-            Title = "Ticket Code Exchange Stroked",
+            Title = "TicketCodeExchangeStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TicketCodeExchangeStroked(),
-            Keywords = ["ticket_code_exchange_stroked", "TicketCodeExchangeStroked", "Ticket Code Exchange Stroked", "ticket_code_exchange_stroked", "TicketCodeExchangeStroked"],
+            Keywords = ["ticket_code_exchange_stroked", "TicketCodeExchangeStroked", "ticket_code_exchange_stroked", "TicketCodeExchangeStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TicketCodeExchangeStroked)
         },
         new IconInfo()
@@ -5125,9 +5125,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "TicketCodeStroked",
             Name = "ticket_code_stroked",
-            Title = "Ticket Code Stroked",
+            Title = "TicketCodeStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TicketCodeStroked(),
-            Keywords = ["ticket_code_stroked", "TicketCodeStroked", "Ticket Code Stroked", "ticket_code_stroked", "TicketCodeStroked"],
+            Keywords = ["ticket_code_stroked", "TicketCodeStroked", "ticket_code_stroked", "TicketCodeStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TicketCodeStroked)
         },
         new IconInfo()
@@ -5136,9 +5136,9 @@ public partial class IconInfo
             CategoryChinese = "品牌",
             ClassName = "TiktokLogo",
             Name = "tiktok_logo",
-            Title = "Tiktok Logo",
+            Title = "TiktokLogo",
             Creator = () => new Irihi.Iconica.Semi.Icons.TiktokLogo(),
-            Keywords = ["tiktok_logo", "TiktokLogo", "Tiktok Logo", "tiktok_logo", "TiktokLogo"],
+            Keywords = ["tiktok_logo", "TiktokLogo", "tiktok_logo", "TiktokLogo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TiktokLogo)
         },
         new IconInfo()
@@ -5149,7 +5149,7 @@ public partial class IconInfo
             Name = "top",
             Title = "Top",
             Creator = () => new Irihi.Iconica.Semi.Icons.Top(),
-            Keywords = ["top", "Top", "Top", "top", "Top"],
+            Keywords = ["top", "Top", "top", "Top"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Top)
         },
         new IconInfo()
@@ -5158,9 +5158,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "TopCenterStroked",
             Name = "top_center_stroked",
-            Title = "Top Center Stroked",
+            Title = "TopCenterStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TopCenterStroked(),
-            Keywords = ["top_center_stroked", "TopCenterStroked", "Top Center Stroked", "top_center_stroked", "TopCenterStroked"],
+            Keywords = ["top_center_stroked", "TopCenterStroked", "top_center_stroked", "TopCenterStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TopCenterStroked)
         },
         new IconInfo()
@@ -5169,9 +5169,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "TopLeftStroked",
             Name = "top_left_stroked",
-            Title = "Top Left Stroked",
+            Title = "TopLeftStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TopLeftStroked(),
-            Keywords = ["top_left_stroked", "TopLeftStroked", "Top Left Stroked", "top_left_stroked", "TopLeftStroked"],
+            Keywords = ["top_left_stroked", "TopLeftStroked", "top_left_stroked", "TopLeftStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TopLeftStroked)
         },
         new IconInfo()
@@ -5180,9 +5180,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "TopRightStroked",
             Name = "top_right_stroked",
-            Title = "Top Right Stroked",
+            Title = "TopRightStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TopRightStroked(),
-            Keywords = ["top_right_stroked", "TopRightStroked", "Top Right Stroked", "top_right_stroked", "TopRightStroked"],
+            Keywords = ["top_right_stroked", "TopRightStroked", "top_right_stroked", "TopRightStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TopRightStroked)
         },
         new IconInfo()
@@ -5191,9 +5191,9 @@ public partial class IconInfo
             CategoryChinese = "品牌",
             ClassName = "TopbuzzLogo",
             Name = "topbuzz_logo",
-            Title = "Topbuzz Logo",
+            Title = "TopbuzzLogo",
             Creator = () => new Irihi.Iconica.Semi.Icons.TopbuzzLogo(),
-            Keywords = ["topbuzz_logo", "TopbuzzLogo", "Topbuzz Logo", "topbuzz_logo", "TopbuzzLogo"],
+            Keywords = ["topbuzz_logo", "TopbuzzLogo", "topbuzz_logo", "TopbuzzLogo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TopbuzzLogo)
         },
         new IconInfo()
@@ -5202,9 +5202,9 @@ public partial class IconInfo
             CategoryChinese = "品牌",
             ClassName = "ToutiaoLogo",
             Name = "toutiao_logo",
-            Title = "Toutiao Logo",
+            Title = "ToutiaoLogo",
             Creator = () => new Irihi.Iconica.Semi.Icons.ToutiaoLogo(),
-            Keywords = ["toutiao_logo", "ToutiaoLogo", "Toutiao Logo", "toutiao_logo", "ToutiaoLogo"],
+            Keywords = ["toutiao_logo", "ToutiaoLogo", "toutiao_logo", "ToutiaoLogo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.ToutiaoLogo)
         },
         new IconInfo()
@@ -5213,9 +5213,9 @@ public partial class IconInfo
             CategoryChinese = "编辑器",
             ClassName = "TransparentStroked",
             Name = "transparent_stroked",
-            Title = "Transparent Stroked",
+            Title = "TransparentStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TransparentStroked(),
-            Keywords = ["transparent_stroked", "TransparentStroked", "Transparent Stroked", "transparent_stroked", "TransparentStroked"],
+            Keywords = ["transparent_stroked", "TransparentStroked", "transparent_stroked", "TransparentStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TransparentStroked)
         },
         new IconInfo()
@@ -5224,9 +5224,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "TreeTriangleDown",
             Name = "tree_triangle_down",
-            Title = "Tree Triangle Down",
+            Title = "TreeTriangleDown",
             Creator = () => new Irihi.Iconica.Semi.Icons.TreeTriangleDown(),
-            Keywords = ["tree_triangle_down", "TreeTriangleDown", "Tree Triangle Down", "tree_triangle_down", "TreeTriangleDown"],
+            Keywords = ["tree_triangle_down", "TreeTriangleDown", "tree_triangle_down", "TreeTriangleDown"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TreeTriangleDown)
         },
         new IconInfo()
@@ -5235,9 +5235,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "TreeTriangleRight",
             Name = "tree_triangle_right",
-            Title = "Tree Triangle Right",
+            Title = "TreeTriangleRight",
             Creator = () => new Irihi.Iconica.Semi.Icons.TreeTriangleRight(),
-            Keywords = ["tree_triangle_right", "TreeTriangleRight", "Tree Triangle Right", "tree_triangle_right", "TreeTriangleRight"],
+            Keywords = ["tree_triangle_right", "TreeTriangleRight", "tree_triangle_right", "TreeTriangleRight"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TreeTriangleRight)
         },
         new IconInfo()
@@ -5246,9 +5246,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "TriangleArrow",
             Name = "triangle_arrow",
-            Title = "Triangle Arrow",
+            Title = "TriangleArrow",
             Creator = () => new Irihi.Iconica.Semi.Icons.TriangleArrow(),
-            Keywords = ["triangle_arrow", "TriangleArrow", "Triangle Arrow", "triangle_arrow", "TriangleArrow"],
+            Keywords = ["triangle_arrow", "TriangleArrow", "triangle_arrow", "TriangleArrow"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TriangleArrow)
         },
         new IconInfo()
@@ -5257,9 +5257,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "TriangleArrowVertical",
             Name = "triangle_arrow_vertical",
-            Title = "Triangle Arrow Vertical",
+            Title = "TriangleArrowVertical",
             Creator = () => new Irihi.Iconica.Semi.Icons.TriangleArrowVertical(),
-            Keywords = ["triangle_arrow_vertical", "TriangleArrowVertical", "Triangle Arrow Vertical", "triangle_arrow_vertical", "TriangleArrowVertical"],
+            Keywords = ["triangle_arrow_vertical", "TriangleArrowVertical", "triangle_arrow_vertical", "TriangleArrowVertical"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TriangleArrowVertical)
         },
         new IconInfo()
@@ -5268,9 +5268,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "TriangleDown",
             Name = "triangle_down",
-            Title = "Triangle Down",
+            Title = "TriangleDown",
             Creator = () => new Irihi.Iconica.Semi.Icons.TriangleDown(),
-            Keywords = ["triangle_down", "TriangleDown", "Triangle Down", "triangle_down", "TriangleDown"],
+            Keywords = ["triangle_down", "TriangleDown", "triangle_down", "TriangleDown"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TriangleDown)
         },
         new IconInfo()
@@ -5279,9 +5279,9 @@ public partial class IconInfo
             CategoryChinese = "箭头",
             ClassName = "TriangleUp",
             Name = "triangle_up",
-            Title = "Triangle Up",
+            Title = "TriangleUp",
             Creator = () => new Irihi.Iconica.Semi.Icons.TriangleUp(),
-            Keywords = ["triangle_up", "TriangleUp", "Triangle Up", "triangle_up", "TriangleUp"],
+            Keywords = ["triangle_up", "TriangleUp", "triangle_up", "TriangleUp"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TriangleUp)
         },
         new IconInfo()
@@ -5290,9 +5290,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "TrueFalseStroked",
             Name = "true_false_stroked",
-            Title = "True False Stroked",
+            Title = "TrueFalseStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TrueFalseStroked(),
-            Keywords = ["true_false_stroked", "TrueFalseStroked", "True False Stroked", "true_false_stroked", "TrueFalseStroked"],
+            Keywords = ["true_false_stroked", "TrueFalseStroked", "true_false_stroked", "TrueFalseStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TrueFalseStroked)
         },
         new IconInfo()
@@ -5301,9 +5301,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "TvCheckedStroked",
             Name = "tv_checked_stroked",
-            Title = "Tv Checked Stroked",
+            Title = "TvCheckedStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.TvCheckedStroked(),
-            Keywords = ["tv_checked_stroked", "TvCheckedStroked", "Tv Checked Stroked", "tv_checked_stroked", "TvCheckedStroked"],
+            Keywords = ["tv_checked_stroked", "TvCheckedStroked", "tv_checked_stroked", "TvCheckedStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.TvCheckedStroked)
         },
         new IconInfo()
@@ -5314,7 +5314,7 @@ public partial class IconInfo
             Name = "twitter",
             Title = "Twitter",
             Creator = () => new Irihi.Iconica.Semi.Icons.Twitter(),
-            Keywords = ["twitter", "Twitter", "Twitter", "twitter", "Twitter"],
+            Keywords = ["twitter", "Twitter", "twitter", "Twitter"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Twitter)
         },
         new IconInfo()
@@ -5325,7 +5325,7 @@ public partial class IconInfo
             Name = "typograph",
             Title = "Typograph",
             Creator = () => new Irihi.Iconica.Semi.Icons.Typograph(),
-            Keywords = ["typograph", "Typograph", "Typograph", "typograph", "Typograph"],
+            Keywords = ["typograph", "Typograph", "typograph", "Typograph"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Typograph)
         },
         new IconInfo()
@@ -5334,9 +5334,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "UnChainStroked",
             Name = "un_chain_stroked",
-            Title = "Un Chain Stroked",
+            Title = "UnChainStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.UnChainStroked(),
-            Keywords = ["un_chain_stroked", "UnChainStroked", "Un Chain Stroked", "un_chain_stroked", "UnChainStroked"],
+            Keywords = ["un_chain_stroked", "UnChainStroked", "un_chain_stroked", "UnChainStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UnChainStroked)
         },
         new IconInfo()
@@ -5347,7 +5347,7 @@ public partial class IconInfo
             Name = "underline",
             Title = "Underline",
             Creator = () => new Irihi.Iconica.Semi.Icons.Underline(),
-            Keywords = ["underline", "Underline", "Underline", "underline", "Underline"],
+            Keywords = ["underline", "Underline", "underline", "Underline"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Underline)
         },
         new IconInfo()
@@ -5358,7 +5358,7 @@ public partial class IconInfo
             Name = "undo",
             Title = "Undo",
             Creator = () => new Irihi.Iconica.Semi.Icons.Undo(),
-            Keywords = ["undo", "Undo", "Undo", "undo", "Undo"],
+            Keywords = ["undo", "Undo", "undo", "Undo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Undo)
         },
         new IconInfo()
@@ -5369,7 +5369,7 @@ public partial class IconInfo
             Name = "unlink",
             Title = "Unlink",
             Creator = () => new Irihi.Iconica.Semi.Icons.Unlink(),
-            Keywords = ["unlink", "Unlink", "Unlink", "unlink", "Unlink"],
+            Keywords = ["unlink", "Unlink", "unlink", "Unlink"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Unlink)
         },
         new IconInfo()
@@ -5380,7 +5380,7 @@ public partial class IconInfo
             Name = "unlock",
             Title = "Unlock",
             Creator = () => new Irihi.Iconica.Semi.Icons.Unlock(),
-            Keywords = ["unlock", "Unlock", "Unlock", "unlock", "Unlock"],
+            Keywords = ["unlock", "Unlock", "unlock", "Unlock"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Unlock)
         },
         new IconInfo()
@@ -5389,9 +5389,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "UnlockStroked",
             Name = "unlock_stroked",
-            Title = "Unlock Stroked",
+            Title = "UnlockStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.UnlockStroked(),
-            Keywords = ["unlock_stroked", "UnlockStroked", "Unlock Stroked", "unlock_stroked", "UnlockStroked"],
+            Keywords = ["unlock_stroked", "UnlockStroked", "unlock_stroked", "UnlockStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UnlockStroked)
         },
         new IconInfo()
@@ -5402,7 +5402,7 @@ public partial class IconInfo
             Name = "upload",
             Title = "Upload",
             Creator = () => new Irihi.Iconica.Semi.Icons.Upload(),
-            Keywords = ["upload", "Upload", "Upload", "upload", "Upload"],
+            Keywords = ["upload", "Upload", "upload", "Upload"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Upload)
         },
         new IconInfo()
@@ -5411,9 +5411,9 @@ public partial class IconInfo
             CategoryChinese = "界面",
             ClassName = "UploadError",
             Name = "upload_error",
-            Title = "Upload Error",
+            Title = "UploadError",
             Creator = () => new Irihi.Iconica.Semi.Icons.UploadError(),
-            Keywords = ["upload_error", "UploadError", "Upload Error", "upload_error", "UploadError"],
+            Keywords = ["upload_error", "UploadError", "upload_error", "UploadError"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UploadError)
         },
         new IconInfo()
@@ -5424,7 +5424,7 @@ public partial class IconInfo
             Name = "user",
             Title = "User",
             Creator = () => new Irihi.Iconica.Semi.Icons.User(),
-            Keywords = ["user", "User", "User", "user", "User"],
+            Keywords = ["user", "User", "user", "User"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.User)
         },
         new IconInfo()
@@ -5433,9 +5433,9 @@ public partial class IconInfo
             CategoryChinese = "用户",
             ClassName = "UserAdd",
             Name = "user_add",
-            Title = "User Add",
+            Title = "UserAdd",
             Creator = () => new Irihi.Iconica.Semi.Icons.UserAdd(),
-            Keywords = ["user_add", "UserAdd", "User Add", "user_add", "UserAdd"],
+            Keywords = ["user_add", "UserAdd", "user_add", "UserAdd"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UserAdd)
         },
         new IconInfo()
@@ -5444,9 +5444,9 @@ public partial class IconInfo
             CategoryChinese = "沟通",
             ClassName = "UserCardPhone",
             Name = "user_card_phone",
-            Title = "User Card Phone",
+            Title = "UserCardPhone",
             Creator = () => new Irihi.Iconica.Semi.Icons.UserCardPhone(),
-            Keywords = ["user_card_phone", "UserCardPhone", "User Card Phone", "user_card_phone", "UserCardPhone"],
+            Keywords = ["user_card_phone", "UserCardPhone", "user_card_phone", "UserCardPhone"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UserCardPhone)
         },
         new IconInfo()
@@ -5455,9 +5455,9 @@ public partial class IconInfo
             CategoryChinese = "沟通",
             ClassName = "UserCardVideo",
             Name = "user_card_video",
-            Title = "User Card Video",
+            Title = "UserCardVideo",
             Creator = () => new Irihi.Iconica.Semi.Icons.UserCardVideo(),
-            Keywords = ["user_card_video", "UserCardVideo", "User Card Video", "user_card_video", "UserCardVideo"],
+            Keywords = ["user_card_video", "UserCardVideo", "user_card_video", "UserCardVideo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UserCardVideo)
         },
         new IconInfo()
@@ -5466,9 +5466,9 @@ public partial class IconInfo
             CategoryChinese = "沟通",
             ClassName = "UserCardVideoStroked",
             Name = "user_card_video_stroked",
-            Title = "User Card Video Stroked",
+            Title = "UserCardVideoStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.UserCardVideoStroked(),
-            Keywords = ["user_card_video_stroked", "UserCardVideoStroked", "User Card Video Stroked", "user_card_video_stroked", "UserCardVideoStroked"],
+            Keywords = ["user_card_video_stroked", "UserCardVideoStroked", "user_card_video_stroked", "UserCardVideoStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UserCardVideoStroked)
         },
         new IconInfo()
@@ -5477,9 +5477,9 @@ public partial class IconInfo
             CategoryChinese = "用户",
             ClassName = "UserCircle",
             Name = "user_circle",
-            Title = "User Circle",
+            Title = "UserCircle",
             Creator = () => new Irihi.Iconica.Semi.Icons.UserCircle(),
-            Keywords = ["user_circle", "UserCircle", "User Circle", "user_circle", "UserCircle"],
+            Keywords = ["user_circle", "UserCircle", "user_circle", "UserCircle"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UserCircle)
         },
         new IconInfo()
@@ -5488,9 +5488,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "UserCircleStroked",
             Name = "user_circle_stroked",
-            Title = "User Circle Stroked",
+            Title = "UserCircleStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.UserCircleStroked(),
-            Keywords = ["user_circle_stroked", "UserCircleStroked", "User Circle Stroked", "user_circle_stroked", "UserCircleStroked"],
+            Keywords = ["user_circle_stroked", "UserCircleStroked", "user_circle_stroked", "UserCircleStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UserCircleStroked)
         },
         new IconInfo()
@@ -5499,9 +5499,9 @@ public partial class IconInfo
             CategoryChinese = "用户",
             ClassName = "UserGroup",
             Name = "user_group",
-            Title = "User Group",
+            Title = "UserGroup",
             Creator = () => new Irihi.Iconica.Semi.Icons.UserGroup(),
-            Keywords = ["user_group", "UserGroup", "User Group", "user_group", "UserGroup"],
+            Keywords = ["user_group", "UserGroup", "user_group", "UserGroup"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UserGroup)
         },
         new IconInfo()
@@ -5510,9 +5510,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "UserList",
             Name = "user_list",
-            Title = "User List",
+            Title = "UserList",
             Creator = () => new Irihi.Iconica.Semi.Icons.UserList(),
-            Keywords = ["user_list", "UserList", "User List", "user_list", "UserList"],
+            Keywords = ["user_list", "UserList", "user_list", "UserList"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UserList)
         },
         new IconInfo()
@@ -5521,9 +5521,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "UserListStroked",
             Name = "user_list_stroked",
-            Title = "User List Stroked",
+            Title = "UserListStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.UserListStroked(),
-            Keywords = ["user_list_stroked", "UserListStroked", "User List Stroked", "user_list_stroked", "UserListStroked"],
+            Keywords = ["user_list_stroked", "UserListStroked", "user_list_stroked", "UserListStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UserListStroked)
         },
         new IconInfo()
@@ -5532,9 +5532,9 @@ public partial class IconInfo
             CategoryChinese = "用户",
             ClassName = "UserSetting",
             Name = "user_setting",
-            Title = "User Setting",
+            Title = "UserSetting",
             Creator = () => new Irihi.Iconica.Semi.Icons.UserSetting(),
-            Keywords = ["user_setting", "UserSetting", "User Setting", "user_setting", "UserSetting"],
+            Keywords = ["user_setting", "UserSetting", "user_setting", "UserSetting"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UserSetting)
         },
     ];
@@ -5547,9 +5547,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "UserStroked",
             Name = "user_stroked",
-            Title = "User Stroked",
+            Title = "UserStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.UserStroked(),
-            Keywords = ["user_stroked", "UserStroked", "User Stroked", "user_stroked", "UserStroked"],
+            Keywords = ["user_stroked", "UserStroked", "user_stroked", "UserStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.UserStroked)
         },
         new IconInfo()
@@ -5558,9 +5558,9 @@ public partial class IconInfo
             CategoryChinese = "图表与图示",
             ClassName = "VennChartStroked",
             Name = "venn_chart_stroked",
-            Title = "Venn Chart Stroked",
+            Title = "VennChartStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.VennChartStroked(),
-            Keywords = ["venn_chart_stroked", "VennChartStroked", "Venn Chart Stroked", "venn_chart_stroked", "VennChartStroked"],
+            Keywords = ["venn_chart_stroked", "VennChartStroked", "venn_chart_stroked", "VennChartStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.VennChartStroked)
         },
         new IconInfo()
@@ -5571,7 +5571,7 @@ public partial class IconInfo
             Name = "verify",
             Title = "Verify",
             Creator = () => new Irihi.Iconica.Semi.Icons.Verify(),
-            Keywords = ["verify", "Verify", "Verify", "verify", "Verify"],
+            Keywords = ["verify", "Verify", "verify", "Verify"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Verify)
         },
         new IconInfo()
@@ -5580,9 +5580,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "VersionStroked",
             Name = "version_stroked",
-            Title = "Version Stroked",
+            Title = "VersionStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.VersionStroked(),
-            Keywords = ["version_stroked", "VersionStroked", "Version Stroked", "version_stroked", "VersionStroked"],
+            Keywords = ["version_stroked", "VersionStroked", "version_stroked", "VersionStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.VersionStroked)
         },
         new IconInfo()
@@ -5593,7 +5593,7 @@ public partial class IconInfo
             Name = "video",
             Title = "Video",
             Creator = () => new Irihi.Iconica.Semi.Icons.Video(),
-            Keywords = ["video", "Video", "Video", "video", "Video"],
+            Keywords = ["video", "Video", "video", "Video"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Video)
         },
         new IconInfo()
@@ -5602,9 +5602,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "VideoDouyinStroked",
             Name = "video_douyin_stroked",
-            Title = "Video Douyin Stroked",
+            Title = "VideoDouyinStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.VideoDouyinStroked(),
-            Keywords = ["video_douyin_stroked", "VideoDouyinStroked", "Video Douyin Stroked", "video_douyin_stroked", "VideoDouyinStroked"],
+            Keywords = ["video_douyin_stroked", "VideoDouyinStroked", "video_douyin_stroked", "VideoDouyinStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.VideoDouyinStroked)
         },
         new IconInfo()
@@ -5613,9 +5613,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "VideoListStroked",
             Name = "video_list_stroked",
-            Title = "Video List Stroked",
+            Title = "VideoListStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.VideoListStroked(),
-            Keywords = ["video_list_stroked", "VideoListStroked", "Video List Stroked", "video_list_stroked", "VideoListStroked"],
+            Keywords = ["video_list_stroked", "VideoListStroked", "video_list_stroked", "VideoListStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.VideoListStroked)
         },
         new IconInfo()
@@ -5624,9 +5624,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "VideoStroked",
             Name = "video_stroked",
-            Title = "Video Stroked",
+            Title = "VideoStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.VideoStroked(),
-            Keywords = ["video_stroked", "VideoStroked", "Video Stroked", "video_stroked", "VideoStroked"],
+            Keywords = ["video_stroked", "VideoStroked", "video_stroked", "VideoStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.VideoStroked)
         },
         new IconInfo()
@@ -5635,9 +5635,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "VideoUrlStroked",
             Name = "video_url_stroked",
-            Title = "Video Url Stroked",
+            Title = "VideoUrlStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.VideoUrlStroked(),
-            Keywords = ["video_url_stroked", "VideoUrlStroked", "Video Url Stroked", "video_url_stroked", "VideoUrlStroked"],
+            Keywords = ["video_url_stroked", "VideoUrlStroked", "video_url_stroked", "VideoUrlStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.VideoUrlStroked)
         },
         new IconInfo()
@@ -5646,9 +5646,9 @@ public partial class IconInfo
             CategoryChinese = "品牌",
             ClassName = "VigoLogo",
             Name = "vigo_logo",
-            Title = "Vigo Logo",
+            Title = "VigoLogo",
             Creator = () => new Irihi.Iconica.Semi.Icons.VigoLogo(),
-            Keywords = ["vigo_logo", "VigoLogo", "Vigo Logo", "vigo_logo", "VigoLogo"],
+            Keywords = ["vigo_logo", "VigoLogo", "vigo_logo", "VigoLogo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.VigoLogo)
         },
         new IconInfo()
@@ -5659,7 +5659,7 @@ public partial class IconInfo
             Name = "volume_1",
             Title = "Volume1",
             Creator = () => new Irihi.Iconica.Semi.Icons.Volume1(),
-            Keywords = ["volume_1", "Volume1", "Volume1", "volume_1", "Volume1"],
+            Keywords = ["volume_1", "Volume1", "volume_1", "Volume1"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Volume1)
         },
         new IconInfo()
@@ -5668,9 +5668,9 @@ public partial class IconInfo
             CategoryChinese = "音乐",
             ClassName = "Volume1Stroked",
             Name = "volume_1_stroked",
-            Title = "Volume1 Stroked",
+            Title = "Volume1Stroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.Volume1Stroked(),
-            Keywords = ["volume_1_stroked", "Volume1Stroked", "Volume1 Stroked", "volume_1_stroked", "Volume1Stroked"],
+            Keywords = ["volume_1_stroked", "Volume1Stroked", "volume_1_stroked", "Volume1Stroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Volume1Stroked)
         },
         new IconInfo()
@@ -5681,7 +5681,7 @@ public partial class IconInfo
             Name = "volume_2",
             Title = "Volume2",
             Creator = () => new Irihi.Iconica.Semi.Icons.Volume2(),
-            Keywords = ["volume_2", "Volume2", "Volume2", "volume_2", "Volume2"],
+            Keywords = ["volume_2", "Volume2", "volume_2", "Volume2"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Volume2)
         },
         new IconInfo()
@@ -5690,9 +5690,9 @@ public partial class IconInfo
             CategoryChinese = "音乐",
             ClassName = "Volume2Stroked",
             Name = "volume_2_stroked",
-            Title = "Volume2 Stroked",
+            Title = "Volume2Stroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.Volume2Stroked(),
-            Keywords = ["volume_2_stroked", "Volume2Stroked", "Volume2 Stroked", "volume_2_stroked", "Volume2Stroked"],
+            Keywords = ["volume_2_stroked", "Volume2Stroked", "volume_2_stroked", "Volume2Stroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Volume2Stroked)
         },
         new IconInfo()
@@ -5701,9 +5701,9 @@ public partial class IconInfo
             CategoryChinese = "音乐",
             ClassName = "VolumeSilentStroked",
             Name = "volume_silent_stroked",
-            Title = "Volume Silent Stroked",
+            Title = "VolumeSilentStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.VolumeSilentStroked(),
-            Keywords = ["volume_silent_stroked", "VolumeSilentStroked", "Volume Silent Stroked", "volume_silent_stroked", "VolumeSilentStroked"],
+            Keywords = ["volume_silent_stroked", "VolumeSilentStroked", "volume_silent_stroked", "VolumeSilentStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.VolumeSilentStroked)
         },
         new IconInfo()
@@ -5712,9 +5712,9 @@ public partial class IconInfo
             CategoryChinese = "音乐",
             ClassName = "VolumnSilent",
             Name = "volumn_silent",
-            Title = "Volumn Silent",
+            Title = "VolumnSilent",
             Creator = () => new Irihi.Iconica.Semi.Icons.VolumnSilent(),
-            Keywords = ["volumn_silent", "VolumnSilent", "Volumn Silent", "volumn_silent", "VolumnSilent"],
+            Keywords = ["volumn_silent", "VolumnSilent", "volumn_silent", "VolumnSilent"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.VolumnSilent)
         },
         new IconInfo()
@@ -5723,9 +5723,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "VoteStroked",
             Name = "vote_stroked",
-            Title = "Vote Stroked",
+            Title = "VoteStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.VoteStroked(),
-            Keywords = ["vote_stroked", "VoteStroked", "Vote Stroked", "vote_stroked", "VoteStroked"],
+            Keywords = ["vote_stroked", "VoteStroked", "vote_stroked", "VoteStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.VoteStroked)
         },
         new IconInfo()
@@ -5734,9 +5734,9 @@ public partial class IconInfo
             CategoryChinese = "魔法定制",
             ClassName = "VoteVideoStroked",
             Name = "vote_video_stroked",
-            Title = "Vote Video Stroked",
+            Title = "VoteVideoStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.VoteVideoStroked(),
-            Keywords = ["vote_video_stroked", "VoteVideoStroked", "Vote Video Stroked", "vote_video_stroked", "VoteVideoStroked"],
+            Keywords = ["vote_video_stroked", "VoteVideoStroked", "vote_video_stroked", "VoteVideoStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.VoteVideoStroked)
         },
         new IconInfo()
@@ -5747,7 +5747,7 @@ public partial class IconInfo
             Name = "weibo",
             Title = "Weibo",
             Creator = () => new Irihi.Iconica.Semi.Icons.Weibo(),
-            Keywords = ["weibo", "Weibo", "Weibo", "weibo", "Weibo"],
+            Keywords = ["weibo", "Weibo", "weibo", "Weibo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Weibo)
         },
         new IconInfo()
@@ -5756,9 +5756,9 @@ public partial class IconInfo
             CategoryChinese = "写作",
             ClassName = "WholeWord",
             Name = "whole_word",
-            Title = "Whole Word",
+            Title = "WholeWord",
             Creator = () => new Irihi.Iconica.Semi.Icons.WholeWord(),
-            Keywords = ["whole_word", "WholeWord", "Whole Word", "whole_word", "WholeWord"],
+            Keywords = ["whole_word", "WholeWord", "whole_word", "WholeWord"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.WholeWord)
         },
         new IconInfo()
@@ -5769,7 +5769,7 @@ public partial class IconInfo
             Name = "wifi",
             Title = "Wifi",
             Creator = () => new Irihi.Iconica.Semi.Icons.Wifi(),
-            Keywords = ["wifi", "Wifi", "Wifi", "wifi", "Wifi"],
+            Keywords = ["wifi", "Wifi", "wifi", "Wifi"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Wifi)
         },
         new IconInfo()
@@ -5778,9 +5778,9 @@ public partial class IconInfo
             CategoryChinese = "基础",
             ClassName = "WindowAdaptionStroked",
             Name = "window_adaption_stroked",
-            Title = "Window Adaption Stroked",
+            Title = "WindowAdaptionStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.WindowAdaptionStroked(),
-            Keywords = ["window_adaption_stroked", "WindowAdaptionStroked", "Window Adaption Stroked", "window_adaption_stroked", "WindowAdaptionStroked"],
+            Keywords = ["window_adaption_stroked", "WindowAdaptionStroked", "window_adaption_stroked", "WindowAdaptionStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.WindowAdaptionStroked)
         },
         new IconInfo()
@@ -5791,7 +5791,7 @@ public partial class IconInfo
             Name = "word",
             Title = "Word",
             Creator = () => new Irihi.Iconica.Semi.Icons.Word(),
-            Keywords = ["word", "Word", "Word", "word", "Word"],
+            Keywords = ["word", "Word", "word", "Word"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Word)
         },
         new IconInfo()
@@ -5802,7 +5802,7 @@ public partial class IconInfo
             Name = "wrench",
             Title = "Wrench",
             Creator = () => new Irihi.Iconica.Semi.Icons.Wrench(),
-            Keywords = ["wrench", "Wrench", "Wrench", "wrench", "Wrench"],
+            Keywords = ["wrench", "Wrench", "wrench", "Wrench"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Wrench)
         },
         new IconInfo()
@@ -5811,9 +5811,9 @@ public partial class IconInfo
             CategoryChinese = "物品",
             ClassName = "WrenchStroked",
             Name = "wrench_stroked",
-            Title = "Wrench Stroked",
+            Title = "WrenchStroked",
             Creator = () => new Irihi.Iconica.Semi.Icons.WrenchStroked(),
-            Keywords = ["wrench_stroked", "WrenchStroked", "Wrench Stroked", "wrench_stroked", "WrenchStroked"],
+            Keywords = ["wrench_stroked", "WrenchStroked", "wrench_stroked", "WrenchStroked"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.WrenchStroked)
         },
         new IconInfo()
@@ -5822,9 +5822,9 @@ public partial class IconInfo
             CategoryChinese = "品牌",
             ClassName = "XiguaLogo",
             Name = "xigua_logo",
-            Title = "Xigua Logo",
+            Title = "XiguaLogo",
             Creator = () => new Irihi.Iconica.Semi.Icons.XiguaLogo(),
-            Keywords = ["xigua_logo", "XiguaLogo", "Xigua Logo", "xigua_logo", "XiguaLogo"],
+            Keywords = ["xigua_logo", "XiguaLogo", "xigua_logo", "XiguaLogo"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.XiguaLogo)
         },
         new IconInfo()
@@ -5835,7 +5835,7 @@ public partial class IconInfo
             Name = "youtube",
             Title = "Youtube",
             Creator = () => new Irihi.Iconica.Semi.Icons.Youtube(),
-            Keywords = ["youtube", "Youtube", "Youtube", "youtube", "Youtube"],
+            Keywords = ["youtube", "Youtube", "youtube", "Youtube"],
             IconType = typeof(Irihi.Iconica.Semi.Icons.Youtube)
         },
         new IconInfo()
@@ -5846,7 +5846,7 @@ public partial class IconInfo
             Name = "accessibility",
             Title = "Accessibility",
             Creator = () => new Irihi.Iconica.Semi.Lab.Accessibility(),
-            Keywords = ["accessibility", "Accessibility", "Accessibility", "accessibility", "Accessibility"],
+            Keywords = ["accessibility", "Accessibility", "accessibility", "Accessibility"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Accessibility)
         },
         new IconInfo()
@@ -5857,7 +5857,7 @@ public partial class IconInfo
             Name = "anchor",
             Title = "Anchor",
             Creator = () => new Irihi.Iconica.Semi.Lab.Anchor(),
-            Keywords = ["anchor", "Anchor", "Anchor", "anchor", "Anchor"],
+            Keywords = ["anchor", "Anchor", "anchor", "Anchor"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Anchor)
         },
         new IconInfo()
@@ -5868,7 +5868,7 @@ public partial class IconInfo
             Name = "autocomplete",
             Title = "Autocomplete",
             Creator = () => new Irihi.Iconica.Semi.Lab.Autocomplete(),
-            Keywords = ["autocomplete", "Autocomplete", "Autocomplete", "autocomplete", "Autocomplete"],
+            Keywords = ["autocomplete", "Autocomplete", "autocomplete", "Autocomplete"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Autocomplete)
         },
         new IconInfo()
@@ -5879,7 +5879,7 @@ public partial class IconInfo
             Name = "avatar",
             Title = "Avatar",
             Creator = () => new Irihi.Iconica.Semi.Lab.Avatar(),
-            Keywords = ["avatar", "Avatar", "Avatar", "avatar", "Avatar"],
+            Keywords = ["avatar", "Avatar", "avatar", "Avatar"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Avatar)
         },
         new IconInfo()
@@ -5888,9 +5888,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "BackTop",
             Name = "back-top",
-            Title = "Back Top",
+            Title = "BackTop",
             Creator = () => new Irihi.Iconica.Semi.Lab.BackTop(),
-            Keywords = ["back-top", "BackTop", "Back Top", "back-top", "BackTop"],
+            Keywords = ["back-top", "BackTop", "back-top", "BackTop"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.BackTop)
         },
         new IconInfo()
@@ -5899,9 +5899,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "BadgeStar",
             Name = "badge-star",
-            Title = "Badge Star",
+            Title = "BadgeStar",
             Creator = () => new Irihi.Iconica.Semi.Lab.BadgeStar(),
-            Keywords = ["badge-star", "BadgeStar", "Badge Star", "badge-star", "BadgeStar"],
+            Keywords = ["badge-star", "BadgeStar", "badge-star", "BadgeStar"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.BadgeStar)
         },
         new IconInfo()
@@ -5912,7 +5912,7 @@ public partial class IconInfo
             Name = "badge",
             Title = "Badge",
             Creator = () => new Irihi.Iconica.Semi.Lab.Badge(),
-            Keywords = ["badge", "Badge", "Badge", "badge", "Badge"],
+            Keywords = ["badge", "Badge", "badge", "Badge"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Badge)
         },
         new IconInfo()
@@ -5923,7 +5923,7 @@ public partial class IconInfo
             Name = "banner",
             Title = "Banner",
             Creator = () => new Irihi.Iconica.Semi.Lab.Banner(),
-            Keywords = ["banner", "Banner", "Banner", "banner", "Banner"],
+            Keywords = ["banner", "Banner", "banner", "Banner"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Banner)
         },
         new IconInfo()
@@ -5934,7 +5934,7 @@ public partial class IconInfo
             Name = "breadcrumb",
             Title = "Breadcrumb",
             Creator = () => new Irihi.Iconica.Semi.Lab.Breadcrumb(),
-            Keywords = ["breadcrumb", "Breadcrumb", "Breadcrumb", "breadcrumb", "Breadcrumb"],
+            Keywords = ["breadcrumb", "Breadcrumb", "breadcrumb", "Breadcrumb"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Breadcrumb)
         },
         new IconInfo()
@@ -5945,7 +5945,7 @@ public partial class IconInfo
             Name = "button",
             Title = "Button",
             Creator = () => new Irihi.Iconica.Semi.Lab.Button(),
-            Keywords = ["button", "Button", "Button", "button", "Button"],
+            Keywords = ["button", "Button", "button", "Button"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Button)
         },
         new IconInfo()
@@ -5956,7 +5956,7 @@ public partial class IconInfo
             Name = "calendar",
             Title = "Calendar",
             Creator = () => new Irihi.Iconica.Semi.Lab.Calendar(),
-            Keywords = ["calendar", "Calendar", "Calendar", "calendar", "Calendar"],
+            Keywords = ["calendar", "Calendar", "calendar", "Calendar"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Calendar)
         },
         new IconInfo()
@@ -5967,7 +5967,7 @@ public partial class IconInfo
             Name = "card",
             Title = "Card",
             Creator = () => new Irihi.Iconica.Semi.Lab.Card(),
-            Keywords = ["card", "Card", "Card", "card", "Card"],
+            Keywords = ["card", "Card", "card", "Card"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Card)
         },
         new IconInfo()
@@ -5978,7 +5978,7 @@ public partial class IconInfo
             Name = "carousel",
             Title = "Carousel",
             Creator = () => new Irihi.Iconica.Semi.Lab.Carousel(),
-            Keywords = ["carousel", "Carousel", "Carousel", "carousel", "Carousel"],
+            Keywords = ["carousel", "Carousel", "carousel", "Carousel"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Carousel)
         },
         new IconInfo()
@@ -5989,7 +5989,7 @@ public partial class IconInfo
             Name = "cascader",
             Title = "Cascader",
             Creator = () => new Irihi.Iconica.Semi.Lab.Cascader(),
-            Keywords = ["cascader", "Cascader", "Cascader", "cascader", "Cascader"],
+            Keywords = ["cascader", "Cascader", "cascader", "Cascader"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Cascader)
         },
         new IconInfo()
@@ -6000,7 +6000,7 @@ public partial class IconInfo
             Name = "changelog",
             Title = "Changelog",
             Creator = () => new Irihi.Iconica.Semi.Lab.Changelog(),
-            Keywords = ["changelog", "Changelog", "Changelog", "changelog", "Changelog"],
+            Keywords = ["changelog", "Changelog", "changelog", "Changelog"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Changelog)
         },
         new IconInfo()
@@ -6011,7 +6011,7 @@ public partial class IconInfo
             Name = "chart",
             Title = "Chart",
             Creator = () => new Irihi.Iconica.Semi.Lab.Chart(),
-            Keywords = ["chart", "Chart", "Chart", "chart", "Chart"],
+            Keywords = ["chart", "Chart", "chart", "Chart"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Chart)
         },
         new IconInfo()
@@ -6022,7 +6022,7 @@ public partial class IconInfo
             Name = "chat",
             Title = "Chat",
             Creator = () => new Irihi.Iconica.Semi.Lab.Chat(),
-            Keywords = ["chat", "Chat", "Chat", "chat", "Chat"],
+            Keywords = ["chat", "Chat", "chat", "Chat"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Chat)
         },
         new IconInfo()
@@ -6033,7 +6033,7 @@ public partial class IconInfo
             Name = "checkbox",
             Title = "Checkbox",
             Creator = () => new Irihi.Iconica.Semi.Lab.Checkbox(),
-            Keywords = ["checkbox", "Checkbox", "Checkbox", "checkbox", "Checkbox"],
+            Keywords = ["checkbox", "Checkbox", "checkbox", "Checkbox"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Checkbox)
         },
         new IconInfo()
@@ -6042,9 +6042,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "CodeHighlight",
             Name = "code-highlight",
-            Title = "Code Highlight",
+            Title = "CodeHighlight",
             Creator = () => new Irihi.Iconica.Semi.Lab.CodeHighlight(),
-            Keywords = ["code-highlight", "CodeHighlight", "Code Highlight", "code-highlight", "CodeHighlight"],
+            Keywords = ["code-highlight", "CodeHighlight", "code-highlight", "CodeHighlight"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.CodeHighlight)
         },
         new IconInfo()
@@ -6055,7 +6055,7 @@ public partial class IconInfo
             Name = "collapse",
             Title = "Collapse",
             Creator = () => new Irihi.Iconica.Semi.Lab.Collapse(),
-            Keywords = ["collapse", "Collapse", "Collapse", "collapse", "Collapse"],
+            Keywords = ["collapse", "Collapse", "collapse", "Collapse"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Collapse)
         },
         new IconInfo()
@@ -6066,7 +6066,7 @@ public partial class IconInfo
             Name = "collapsible",
             Title = "Collapsible",
             Creator = () => new Irihi.Iconica.Semi.Lab.Collapsible(),
-            Keywords = ["collapsible", "Collapsible", "Collapsible", "collapsible", "Collapsible"],
+            Keywords = ["collapsible", "Collapsible", "collapsible", "Collapsible"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Collapsible)
         },
         new IconInfo()
@@ -6075,9 +6075,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "ColorPlatteNew",
             Name = "color-platte-new",
-            Title = "Color Platte New",
+            Title = "ColorPlatteNew",
             Creator = () => new Irihi.Iconica.Semi.Lab.ColorPlatteNew(),
-            Keywords = ["color-platte-new", "ColorPlatteNew", "Color Platte New", "color-platte-new", "ColorPlatteNew"],
+            Keywords = ["color-platte-new", "ColorPlatteNew", "color-platte-new", "ColorPlatteNew"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.ColorPlatteNew)
         },
         new IconInfo()
@@ -6086,9 +6086,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "ColorPlatte",
             Name = "color-platte",
-            Title = "Color Platte",
+            Title = "ColorPlatte",
             Creator = () => new Irihi.Iconica.Semi.Lab.ColorPlatte(),
-            Keywords = ["color-platte", "ColorPlatte", "Color Platte", "color-platte", "ColorPlatte"],
+            Keywords = ["color-platte", "ColorPlatte", "color-platte", "ColorPlatte"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.ColorPlatte)
         },
         new IconInfo()
@@ -6099,7 +6099,7 @@ public partial class IconInfo
             Name = "config",
             Title = "Config",
             Creator = () => new Irihi.Iconica.Semi.Lab.Config(),
-            Keywords = ["config", "Config", "Config", "config", "Config"],
+            Keywords = ["config", "Config", "config", "Config"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Config)
         },
         new IconInfo()
@@ -6108,9 +6108,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "DarkMode",
             Name = "dark-mode",
-            Title = "Dark Mode",
+            Title = "DarkMode",
             Creator = () => new Irihi.Iconica.Semi.Lab.DarkMode(),
-            Keywords = ["dark-mode", "DarkMode", "Dark Mode", "dark-mode", "DarkMode"],
+            Keywords = ["dark-mode", "DarkMode", "dark-mode", "DarkMode"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.DarkMode)
         },
         new IconInfo()
@@ -6119,9 +6119,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "DatePicker",
             Name = "date-picker",
-            Title = "Date Picker",
+            Title = "DatePicker",
             Creator = () => new Irihi.Iconica.Semi.Lab.DatePicker(),
-            Keywords = ["date-picker", "DatePicker", "Date Picker", "date-picker", "DatePicker"],
+            Keywords = ["date-picker", "DatePicker", "date-picker", "DatePicker"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.DatePicker)
         },
         new IconInfo()
@@ -6132,7 +6132,7 @@ public partial class IconInfo
             Name = "descriptions",
             Title = "Descriptions",
             Creator = () => new Irihi.Iconica.Semi.Lab.Descriptions(),
-            Keywords = ["descriptions", "Descriptions", "Descriptions", "descriptions", "Descriptions"],
+            Keywords = ["descriptions", "Descriptions", "descriptions", "Descriptions"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Descriptions)
         },
         new IconInfo()
@@ -6143,7 +6143,7 @@ public partial class IconInfo
             Name = "divider",
             Title = "Divider",
             Creator = () => new Irihi.Iconica.Semi.Lab.Divider(),
-            Keywords = ["divider", "Divider", "Divider", "divider", "Divider"],
+            Keywords = ["divider", "Divider", "divider", "Divider"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Divider)
         },
         new IconInfo()
@@ -6154,7 +6154,7 @@ public partial class IconInfo
             Name = "dropdown",
             Title = "Dropdown",
             Creator = () => new Irihi.Iconica.Semi.Lab.Dropdown(),
-            Keywords = ["dropdown", "Dropdown", "Dropdown", "dropdown", "Dropdown"],
+            Keywords = ["dropdown", "Dropdown", "dropdown", "Dropdown"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Dropdown)
         },
         new IconInfo()
@@ -6165,7 +6165,7 @@ public partial class IconInfo
             Name = "empty",
             Title = "Empty",
             Creator = () => new Irihi.Iconica.Semi.Lab.Empty(),
-            Keywords = ["empty", "Empty", "Empty", "empty", "Empty"],
+            Keywords = ["empty", "Empty", "empty", "Empty"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Empty)
         },
         new IconInfo()
@@ -6176,7 +6176,7 @@ public partial class IconInfo
             Name = "faq",
             Title = "Faq",
             Creator = () => new Irihi.Iconica.Semi.Lab.Faq(),
-            Keywords = ["faq", "Faq", "Faq", "faq", "Faq"],
+            Keywords = ["faq", "Faq", "faq", "Faq"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Faq)
         },
         new IconInfo()
@@ -6187,7 +6187,7 @@ public partial class IconInfo
             Name = "form",
             Title = "Form",
             Creator = () => new Irihi.Iconica.Semi.Lab.Form(),
-            Keywords = ["form", "Form", "Form", "form", "Form"],
+            Keywords = ["form", "Form", "form", "Form"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Form)
         },
         new IconInfo()
@@ -6196,9 +6196,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "GettingStarted",
             Name = "getting-started",
-            Title = "Getting Started",
+            Title = "GettingStarted",
             Creator = () => new Irihi.Iconica.Semi.Lab.GettingStarted(),
-            Keywords = ["getting-started", "GettingStarted", "Getting Started", "getting-started", "GettingStarted"],
+            Keywords = ["getting-started", "GettingStarted", "getting-started", "GettingStarted"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.GettingStarted)
         },
         new IconInfo()
@@ -6209,7 +6209,7 @@ public partial class IconInfo
             Name = "grid",
             Title = "Grid",
             Creator = () => new Irihi.Iconica.Semi.Lab.Grid(),
-            Keywords = ["grid", "Grid", "Grid", "grid", "Grid"],
+            Keywords = ["grid", "Grid", "grid", "Grid"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Grid)
         },
         new IconInfo()
@@ -6220,7 +6220,7 @@ public partial class IconInfo
             Name = "heart",
             Title = "Heart",
             Creator = () => new Irihi.Iconica.Semi.Lab.Heart(),
-            Keywords = ["heart", "Heart", "Heart", "heart", "Heart"],
+            Keywords = ["heart", "Heart", "heart", "Heart"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Heart)
         },
         new IconInfo()
@@ -6231,7 +6231,7 @@ public partial class IconInfo
             Name = "highlight",
             Title = "Highlight",
             Creator = () => new Irihi.Iconica.Semi.Lab.Highlight(),
-            Keywords = ["highlight", "Highlight", "Highlight", "highlight", "Highlight"],
+            Keywords = ["highlight", "Highlight", "highlight", "Highlight"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Highlight)
         },
         new IconInfo()
@@ -6242,7 +6242,7 @@ public partial class IconInfo
             Name = "image",
             Title = "Image",
             Creator = () => new Irihi.Iconica.Semi.Lab.Image(),
-            Keywords = ["image", "Image", "Image", "image", "Image"],
+            Keywords = ["image", "Image", "image", "Image"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Image)
         },
         new IconInfo()
@@ -6251,9 +6251,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "InputNumber",
             Name = "input-number",
-            Title = "Input Number",
+            Title = "InputNumber",
             Creator = () => new Irihi.Iconica.Semi.Lab.InputNumber(),
-            Keywords = ["input-number", "InputNumber", "Input Number", "input-number", "InputNumber"],
+            Keywords = ["input-number", "InputNumber", "input-number", "InputNumber"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.InputNumber)
         },
         new IconInfo()
@@ -6264,7 +6264,7 @@ public partial class IconInfo
             Name = "input",
             Title = "Input",
             Creator = () => new Irihi.Iconica.Semi.Lab.Input(),
-            Keywords = ["input", "Input", "Input", "input", "Input"],
+            Keywords = ["input", "Input", "input", "Input"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Input)
         },
         new IconInfo()
@@ -6275,7 +6275,7 @@ public partial class IconInfo
             Name = "intro",
             Title = "Intro",
             Creator = () => new Irihi.Iconica.Semi.Lab.Intro(),
-            Keywords = ["intro", "Intro", "Intro", "intro", "Intro"],
+            Keywords = ["intro", "Intro", "intro", "Intro"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Intro)
         },
         new IconInfo()
@@ -6284,9 +6284,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "JsonViewer",
             Name = "json-viewer",
-            Title = "Json Viewer",
+            Title = "JsonViewer",
             Creator = () => new Irihi.Iconica.Semi.Lab.JsonViewer(),
-            Keywords = ["json-viewer", "JsonViewer", "Json Viewer", "json-viewer", "JsonViewer"],
+            Keywords = ["json-viewer", "JsonViewer", "json-viewer", "JsonViewer"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.JsonViewer)
         },
         new IconInfo()
@@ -6297,7 +6297,7 @@ public partial class IconInfo
             Name = "layout",
             Title = "Layout",
             Creator = () => new Irihi.Iconica.Semi.Lab.Layout(),
-            Keywords = ["layout", "Layout", "Layout", "layout", "Layout"],
+            Keywords = ["layout", "Layout", "layout", "Layout"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Layout)
         },
         new IconInfo()
@@ -6308,7 +6308,7 @@ public partial class IconInfo
             Name = "list",
             Title = "List",
             Creator = () => new Irihi.Iconica.Semi.Lab.List(),
-            Keywords = ["list", "List", "List", "list", "List"],
+            Keywords = ["list", "List", "list", "List"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.List)
         },
         new IconInfo()
@@ -6317,9 +6317,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "LocaleProvider",
             Name = "locale-provider",
-            Title = "Locale Provider",
+            Title = "LocaleProvider",
             Creator = () => new Irihi.Iconica.Semi.Lab.LocaleProvider(),
-            Keywords = ["locale-provider", "LocaleProvider", "Locale Provider", "locale-provider", "LocaleProvider"],
+            Keywords = ["locale-provider", "LocaleProvider", "locale-provider", "LocaleProvider"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.LocaleProvider)
         },
         new IconInfo()
@@ -6330,7 +6330,7 @@ public partial class IconInfo
             Name = "lottie",
             Title = "Lottie",
             Creator = () => new Irihi.Iconica.Semi.Lab.Lottie(),
-            Keywords = ["lottie", "Lottie", "Lottie", "lottie", "Lottie"],
+            Keywords = ["lottie", "Lottie", "lottie", "Lottie"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Lottie)
         },
         new IconInfo()
@@ -6341,7 +6341,7 @@ public partial class IconInfo
             Name = "markdown",
             Title = "Markdown",
             Creator = () => new Irihi.Iconica.Semi.Lab.Markdown(),
-            Keywords = ["markdown", "Markdown", "Markdown", "markdown", "Markdown"],
+            Keywords = ["markdown", "Markdown", "markdown", "Markdown"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Markdown)
         },
         new IconInfo()
@@ -6352,7 +6352,7 @@ public partial class IconInfo
             Name = "modal",
             Title = "Modal",
             Creator = () => new Irihi.Iconica.Semi.Lab.Modal(),
-            Keywords = ["modal", "Modal", "Modal", "modal", "Modal"],
+            Keywords = ["modal", "Modal", "modal", "Modal"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Modal)
         },
         new IconInfo()
@@ -6363,7 +6363,7 @@ public partial class IconInfo
             Name = "navigation",
             Title = "Navigation",
             Creator = () => new Irihi.Iconica.Semi.Lab.Navigation(),
-            Keywords = ["navigation", "Navigation", "Navigation", "navigation", "Navigation"],
+            Keywords = ["navigation", "Navigation", "navigation", "Navigation"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Navigation)
         },
         new IconInfo()
@@ -6374,7 +6374,7 @@ public partial class IconInfo
             Name = "notification",
             Title = "Notification",
             Creator = () => new Irihi.Iconica.Semi.Lab.Notification(),
-            Keywords = ["notification", "Notification", "Notification", "notification", "Notification"],
+            Keywords = ["notification", "Notification", "notification", "Notification"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Notification)
         },
         new IconInfo()
@@ -6385,7 +6385,7 @@ public partial class IconInfo
             Name = "overflow",
             Title = "Overflow",
             Creator = () => new Irihi.Iconica.Semi.Lab.Overflow(),
-            Keywords = ["overflow", "Overflow", "Overflow", "overflow", "Overflow"],
+            Keywords = ["overflow", "Overflow", "overflow", "Overflow"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Overflow)
         },
         new IconInfo()
@@ -6396,7 +6396,7 @@ public partial class IconInfo
             Name = "pagination",
             Title = "Pagination",
             Creator = () => new Irihi.Iconica.Semi.Lab.Pagination(),
-            Keywords = ["pagination", "Pagination", "Pagination", "pagination", "Pagination"],
+            Keywords = ["pagination", "Pagination", "pagination", "Pagination"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Pagination)
         },
         new IconInfo()
@@ -6407,7 +6407,7 @@ public partial class IconInfo
             Name = "pincode",
             Title = "Pincode",
             Creator = () => new Irihi.Iconica.Semi.Lab.Pincode(),
-            Keywords = ["pincode", "Pincode", "Pincode", "pincode", "Pincode"],
+            Keywords = ["pincode", "Pincode", "pincode", "Pincode"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Pincode)
         },
         new IconInfo()
@@ -6418,7 +6418,7 @@ public partial class IconInfo
             Name = "popconfirm",
             Title = "Popconfirm",
             Creator = () => new Irihi.Iconica.Semi.Lab.Popconfirm(),
-            Keywords = ["popconfirm", "Popconfirm", "Popconfirm", "popconfirm", "Popconfirm"],
+            Keywords = ["popconfirm", "Popconfirm", "popconfirm", "Popconfirm"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Popconfirm)
         },
         new IconInfo()
@@ -6429,7 +6429,7 @@ public partial class IconInfo
             Name = "popover",
             Title = "Popover",
             Creator = () => new Irihi.Iconica.Semi.Lab.Popover(),
-            Keywords = ["popover", "Popover", "Popover", "popover", "Popover"],
+            Keywords = ["popover", "Popover", "popover", "Popover"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Popover)
         },
         new IconInfo()
@@ -6440,7 +6440,7 @@ public partial class IconInfo
             Name = "progress",
             Title = "Progress",
             Creator = () => new Irihi.Iconica.Semi.Lab.Progress(),
-            Keywords = ["progress", "Progress", "Progress", "progress", "Progress"],
+            Keywords = ["progress", "Progress", "progress", "Progress"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Progress)
         },
         new IconInfo()
@@ -6451,7 +6451,7 @@ public partial class IconInfo
             Name = "radio",
             Title = "Radio",
             Creator = () => new Irihi.Iconica.Semi.Lab.Radio(),
-            Keywords = ["radio", "Radio", "Radio", "radio", "Radio"],
+            Keywords = ["radio", "Radio", "radio", "Radio"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Radio)
         },
         new IconInfo()
@@ -6462,7 +6462,7 @@ public partial class IconInfo
             Name = "rating",
             Title = "Rating",
             Creator = () => new Irihi.Iconica.Semi.Lab.Rating(),
-            Keywords = ["rating", "Rating", "Rating", "rating", "Rating"],
+            Keywords = ["rating", "Rating", "rating", "Rating"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Rating)
         },
         new IconInfo()
@@ -6471,9 +6471,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "ScrollList",
             Name = "scroll-list",
-            Title = "Scroll List",
+            Title = "ScrollList",
             Creator = () => new Irihi.Iconica.Semi.Lab.ScrollList(),
-            Keywords = ["scroll-list", "ScrollList", "Scroll List", "scroll-list", "ScrollList"],
+            Keywords = ["scroll-list", "ScrollList", "scroll-list", "ScrollList"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.ScrollList)
         },
         new IconInfo()
@@ -6484,7 +6484,7 @@ public partial class IconInfo
             Name = "select",
             Title = "Select",
             Creator = () => new Irihi.Iconica.Semi.Lab.Select(),
-            Keywords = ["select", "Select", "Select", "select", "Select"],
+            Keywords = ["select", "Select", "select", "Select"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Select)
         },
         new IconInfo()
@@ -6493,9 +6493,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "SideSheet",
             Name = "side-sheet",
-            Title = "Side Sheet",
+            Title = "SideSheet",
             Creator = () => new Irihi.Iconica.Semi.Lab.SideSheet(),
-            Keywords = ["side-sheet", "SideSheet", "Side Sheet", "side-sheet", "SideSheet"],
+            Keywords = ["side-sheet", "SideSheet", "side-sheet", "SideSheet"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.SideSheet)
         },
         new IconInfo()
@@ -6506,7 +6506,7 @@ public partial class IconInfo
             Name = "skeleton",
             Title = "Skeleton",
             Creator = () => new Irihi.Iconica.Semi.Lab.Skeleton(),
-            Keywords = ["skeleton", "Skeleton", "Skeleton", "skeleton", "Skeleton"],
+            Keywords = ["skeleton", "Skeleton", "skeleton", "Skeleton"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Skeleton)
         },
         new IconInfo()
@@ -6517,7 +6517,7 @@ public partial class IconInfo
             Name = "slider",
             Title = "Slider",
             Creator = () => new Irihi.Iconica.Semi.Lab.Slider(),
-            Keywords = ["slider", "Slider", "Slider", "slider", "Slider"],
+            Keywords = ["slider", "Slider", "slider", "Slider"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Slider)
         },
         new IconInfo()
@@ -6528,7 +6528,7 @@ public partial class IconInfo
             Name = "space",
             Title = "Space",
             Creator = () => new Irihi.Iconica.Semi.Lab.Space(),
-            Keywords = ["space", "Space", "Space", "space", "Space"],
+            Keywords = ["space", "Space", "space", "Space"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Space)
         },
         new IconInfo()
@@ -6539,7 +6539,7 @@ public partial class IconInfo
             Name = "spin",
             Title = "Spin",
             Creator = () => new Irihi.Iconica.Semi.Lab.Spin(),
-            Keywords = ["spin", "Spin", "Spin", "spin", "Spin"],
+            Keywords = ["spin", "Spin", "spin", "Spin"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Spin)
         },
         new IconInfo()
@@ -6550,7 +6550,7 @@ public partial class IconInfo
             Name = "steps",
             Title = "Steps",
             Creator = () => new Irihi.Iconica.Semi.Lab.Steps(),
-            Keywords = ["steps", "Steps", "Steps", "steps", "Steps"],
+            Keywords = ["steps", "Steps", "steps", "Steps"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Steps)
         },
         new IconInfo()
@@ -6561,7 +6561,7 @@ public partial class IconInfo
             Name = "switch",
             Title = "Switch",
             Creator = () => new Irihi.Iconica.Semi.Lab.Switch(),
-            Keywords = ["switch", "Switch", "Switch", "switch", "Switch"],
+            Keywords = ["switch", "Switch", "switch", "Switch"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Switch)
         },
         new IconInfo()
@@ -6572,7 +6572,7 @@ public partial class IconInfo
             Name = "table",
             Title = "Table",
             Creator = () => new Irihi.Iconica.Semi.Lab.Table(),
-            Keywords = ["table", "Table", "Table", "table", "Table"],
+            Keywords = ["table", "Table", "table", "Table"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Table)
         },
         new IconInfo()
@@ -6583,7 +6583,7 @@ public partial class IconInfo
             Name = "tabs",
             Title = "Tabs",
             Creator = () => new Irihi.Iconica.Semi.Lab.Tabs(),
-            Keywords = ["tabs", "Tabs", "Tabs", "tabs", "Tabs"],
+            Keywords = ["tabs", "Tabs", "tabs", "Tabs"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Tabs)
         },
         new IconInfo()
@@ -6592,9 +6592,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "TagInput",
             Name = "tag-input",
-            Title = "Tag Input",
+            Title = "TagInput",
             Creator = () => new Irihi.Iconica.Semi.Lab.TagInput(),
-            Keywords = ["tag-input", "TagInput", "Tag Input", "tag-input", "TagInput"],
+            Keywords = ["tag-input", "TagInput", "tag-input", "TagInput"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.TagInput)
         },
         new IconInfo()
@@ -6605,7 +6605,7 @@ public partial class IconInfo
             Name = "tag",
             Title = "Tag",
             Creator = () => new Irihi.Iconica.Semi.Lab.Tag(),
-            Keywords = ["tag", "Tag", "Tag", "tag", "Tag"],
+            Keywords = ["tag", "Tag", "tag", "Tag"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Tag)
         },
         new IconInfo()
@@ -6614,9 +6614,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "TimePicker",
             Name = "time-picker",
-            Title = "Time Picker",
+            Title = "TimePicker",
             Creator = () => new Irihi.Iconica.Semi.Lab.TimePicker(),
-            Keywords = ["time-picker", "TimePicker", "Time Picker", "time-picker", "TimePicker"],
+            Keywords = ["time-picker", "TimePicker", "time-picker", "TimePicker"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.TimePicker)
         },
         new IconInfo()
@@ -6627,7 +6627,7 @@ public partial class IconInfo
             Name = "timeline",
             Title = "Timeline",
             Creator = () => new Irihi.Iconica.Semi.Lab.Timeline(),
-            Keywords = ["timeline", "Timeline", "Timeline", "timeline", "Timeline"],
+            Keywords = ["timeline", "Timeline", "timeline", "Timeline"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Timeline)
         },
         new IconInfo()
@@ -6638,7 +6638,7 @@ public partial class IconInfo
             Name = "toast",
             Title = "Toast",
             Creator = () => new Irihi.Iconica.Semi.Lab.Toast(),
-            Keywords = ["toast", "Toast", "Toast", "toast", "Toast"],
+            Keywords = ["toast", "Toast", "toast", "Toast"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Toast)
         },
     ];
@@ -6653,7 +6653,7 @@ public partial class IconInfo
             Name = "token",
             Title = "Token",
             Creator = () => new Irihi.Iconica.Semi.Lab.Token(),
-            Keywords = ["token", "Token", "Token", "token", "Token"],
+            Keywords = ["token", "Token", "token", "Token"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Token)
         },
         new IconInfo()
@@ -6664,7 +6664,7 @@ public partial class IconInfo
             Name = "tooltip",
             Title = "Tooltip",
             Creator = () => new Irihi.Iconica.Semi.Lab.Tooltip(),
-            Keywords = ["tooltip", "Tooltip", "Tooltip", "tooltip", "Tooltip"],
+            Keywords = ["tooltip", "Tooltip", "tooltip", "Tooltip"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Tooltip)
         },
         new IconInfo()
@@ -6675,7 +6675,7 @@ public partial class IconInfo
             Name = "transfer",
             Title = "Transfer",
             Creator = () => new Irihi.Iconica.Semi.Lab.Transfer(),
-            Keywords = ["transfer", "Transfer", "Transfer", "transfer", "Transfer"],
+            Keywords = ["transfer", "Transfer", "transfer", "Transfer"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Transfer)
         },
         new IconInfo()
@@ -6684,9 +6684,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "TreeSelect",
             Name = "tree-select",
-            Title = "Tree Select",
+            Title = "TreeSelect",
             Creator = () => new Irihi.Iconica.Semi.Lab.TreeSelect(),
-            Keywords = ["tree-select", "TreeSelect", "Tree Select", "tree-select", "TreeSelect"],
+            Keywords = ["tree-select", "TreeSelect", "tree-select", "TreeSelect"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.TreeSelect)
         },
         new IconInfo()
@@ -6697,7 +6697,7 @@ public partial class IconInfo
             Name = "tree",
             Title = "Tree",
             Creator = () => new Irihi.Iconica.Semi.Lab.Tree(),
-            Keywords = ["tree", "Tree", "Tree", "tree", "Tree"],
+            Keywords = ["tree", "Tree", "tree", "Tree"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Tree)
         },
         new IconInfo()
@@ -6708,7 +6708,7 @@ public partial class IconInfo
             Name = "typography",
             Title = "Typography",
             Creator = () => new Irihi.Iconica.Semi.Lab.Typography(),
-            Keywords = ["typography", "Typography", "Typography", "typography", "Typography"],
+            Keywords = ["typography", "Typography", "typography", "Typography"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Typography)
         },
         new IconInfo()
@@ -6719,7 +6719,7 @@ public partial class IconInfo
             Name = "upload",
             Title = "Upload",
             Creator = () => new Irihi.Iconica.Semi.Lab.Upload(),
-            Keywords = ["upload", "Upload", "Upload", "upload", "Upload"],
+            Keywords = ["upload", "Upload", "upload", "Upload"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Upload)
         },
         new IconInfo()
@@ -6728,9 +6728,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "VersionOne",
             Name = "version-one",
-            Title = "Version One",
+            Title = "VersionOne",
             Creator = () => new Irihi.Iconica.Semi.Lab.VersionOne(),
-            Keywords = ["version-one", "VersionOne", "Version One", "version-one", "VersionOne"],
+            Keywords = ["version-one", "VersionOne", "version-one", "VersionOne"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.VersionOne)
         },
         new IconInfo()
@@ -6739,9 +6739,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "VersionTwo",
             Name = "version-two",
-            Title = "Version Two",
+            Title = "VersionTwo",
             Creator = () => new Irihi.Iconica.Semi.Lab.VersionTwo(),
-            Keywords = ["version-two", "VersionTwo", "Version Two", "version-two", "VersionTwo"],
+            Keywords = ["version-two", "VersionTwo", "version-two", "VersionTwo"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.VersionTwo)
         },
         new IconInfo()
@@ -6752,7 +6752,7 @@ public partial class IconInfo
             Name = "webcomponents",
             Title = "Webcomponents",
             Creator = () => new Irihi.Iconica.Semi.Lab.Webcomponents(),
-            Keywords = ["webcomponents", "Webcomponents", "Webcomponents", "webcomponents", "Webcomponents"],
+            Keywords = ["webcomponents", "Webcomponents", "webcomponents", "Webcomponents"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.Webcomponents)
         },
         new IconInfo()
@@ -6761,9 +6761,9 @@ public partial class IconInfo
             CategoryChinese = "Lab",
             ClassName = "WheelChair",
             Name = "wheel-chair",
-            Title = "Wheel Chair",
+            Title = "WheelChair",
             Creator = () => new Irihi.Iconica.Semi.Lab.WheelChair(),
-            Keywords = ["wheel-chair", "WheelChair", "Wheel Chair", "wheel-chair", "WheelChair"],
+            Keywords = ["wheel-chair", "WheelChair", "wheel-chair", "WheelChair"],
             IconType = typeof(Irihi.Iconica.Semi.Lab.WheelChair)
         },
     ];
