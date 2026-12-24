@@ -19,8 +19,10 @@ public partial class IconInfo
     public List<string> Keywords { get; set; } = [];
     public Type? IconType { get; set; }
 
-    /// <summary>TDesign 图标是否 Filled 变体（类名以 Filled 结尾）。</summary>
-    public static bool IsFilled(IconInfo icon) => icon.ClassName.EndsWith("Filled", StringComparison.Ordinal);
+    // TDesign includes fill-only paths whose class names have no Filled suffix.
+    public bool IsFillOnly { get; init; }
+
+    public static bool IsFilled(IconInfo icon) => icon.IsFillOnly;
 
     /// <summary>TDesign 图标是否 Outline 变体。</summary>
     public static bool IsOutline(IconInfo icon) => !IsFilled(icon);

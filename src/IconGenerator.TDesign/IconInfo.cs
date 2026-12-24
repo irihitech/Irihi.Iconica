@@ -2,6 +2,7 @@ namespace IconGenerator.TDesign;
 
 public class IconInfo
 {
+    public bool IsFillOnly { get; set; }
     public string Name { get; set; } = string.Empty;
     public string ClassName { get; set; } = string.Empty;
     public string Category { get; set; } = string.Empty;

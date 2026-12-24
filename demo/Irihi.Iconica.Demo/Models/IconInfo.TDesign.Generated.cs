@@ -53,6 +53,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "AbstractFilled",
@@ -77,6 +78,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "AccessibilityFilled",
@@ -101,6 +103,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ActivityFilled",
@@ -137,6 +140,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "AddCircleFilled",
@@ -161,6 +165,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "AddRectangleFilled",
@@ -197,6 +202,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "AddressBookFilled",
@@ -221,6 +227,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "AdjustmentFilled",
@@ -245,6 +252,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "Ai1Filled",
@@ -269,6 +277,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiArticleFilled",
@@ -293,6 +302,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiBookOpenFilled",
@@ -317,6 +327,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiChartBarFilled",
@@ -341,6 +352,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiCoordinateSystemFilled",
@@ -377,6 +389,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiEdit1Filled",
@@ -401,6 +414,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiEditFilled",
@@ -425,6 +439,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiEducationFilled",
@@ -449,6 +464,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiGitBranchFilled",
@@ -473,6 +489,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiImage1Filled",
@@ -497,6 +514,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiImageFilled",
@@ -521,6 +539,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiLayoutFilled",
@@ -545,6 +564,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiMusicFilled",
@@ -581,6 +601,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiSearchFilled",
@@ -605,6 +626,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiTerminal1Filled",
@@ -629,6 +651,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiTerminalFilled",
@@ -665,6 +688,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiToolFilled",
@@ -689,6 +713,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "AiVideoFilled",
@@ -725,6 +750,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "AirplayWaveFilled",
@@ -749,6 +775,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "AlarmAddFilled",
@@ -773,6 +800,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "AlarmFilled",
@@ -785,6 +813,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "AlarmOffFilled",
@@ -869,6 +898,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "AnalyticsFilled",
@@ -905,6 +935,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "AngryFilled",
@@ -929,6 +960,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "Animation1Filled",
@@ -953,6 +985,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "AnimationFilled",
@@ -977,6 +1010,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "AnticlockwiseFilled",
@@ -1013,6 +1047,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "AppFilled",
@@ -1037,6 +1072,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "AppleFilled",
@@ -1061,6 +1097,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "ApplicationFilled",
@@ -1085,6 +1122,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "ArchitectureHuiStyleFilled",
@@ -1109,6 +1147,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Archway1Filled",
@@ -1133,6 +1172,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "ArchwayFilled",
@@ -1157,6 +1197,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ArrowDownCircleFilled",
@@ -1181,6 +1222,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ArrowDownRectangleFilled",
@@ -1217,6 +1259,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ArrowLeftCircleFilled",
@@ -1245,6 +1288,7 @@ public partial class IconInfo
     [
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ArrowLeftDownCircleFilled",
@@ -1317,6 +1361,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ArrowLeftRightCircleFilled",
@@ -1341,6 +1386,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ArrowLeftUpCircleFilled",
@@ -1389,6 +1435,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ArrowRightCircleFilled",
@@ -1413,6 +1460,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ArrowRightDownCircleFilled",
@@ -1449,6 +1497,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ArrowRightUpCircleFilled",
@@ -1497,6 +1546,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ArrowTriangleDownFilled",
@@ -1521,6 +1571,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ArrowTriangleUpFilled",
@@ -1545,6 +1596,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ArrowUpCircleFilled",
@@ -1605,6 +1657,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ArrowUpDownCircleFilled",
@@ -1653,6 +1706,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ArticleFilled",
@@ -1677,6 +1731,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "AssignmentCheckedFilled",
@@ -1701,6 +1756,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "AssignmentCodeFilled",
@@ -1725,6 +1781,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "AssignmentErrorFilled",
@@ -1749,6 +1806,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "AssignmentFilled",
@@ -1761,6 +1819,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "AssignmentUserFilled",
@@ -1821,6 +1880,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Attic1Filled",
@@ -1845,6 +1905,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "AtticFilled",
@@ -1869,6 +1930,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "AudioFilled",
@@ -1905,6 +1967,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "AutomationFilled",
@@ -1929,6 +1992,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "AwkwardFilled",
@@ -1953,6 +2017,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "BacktopRectangleFilled",
@@ -1989,6 +2054,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "BackupFilled",
@@ -2013,6 +2079,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "BackwardFilled",
@@ -2037,6 +2104,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "BadLaughFilled",
@@ -2059,6 +2127,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "BambooShootFilled",
@@ -2083,6 +2152,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "BananaFilled",
@@ -2107,6 +2177,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "BarbecueFilled",
@@ -2167,6 +2238,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "BatteryAddFilled",
@@ -2191,6 +2263,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "BatteryChargingFilled",
@@ -2215,6 +2288,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "BatteryFilled",
@@ -2227,6 +2301,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "BatteryLowFilled",
@@ -2263,6 +2338,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "BeanFilled",
@@ -2287,6 +2363,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "BeerFilled",
@@ -2323,6 +2400,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Math",
             CategoryChinese = "数学",
             ClassName = "BifurcateFilled",
@@ -2347,6 +2425,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "BillFilled",
@@ -2383,6 +2462,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "BoneFilled",
@@ -2407,6 +2487,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "BookFilled",
@@ -2419,6 +2500,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "BookOpenFilled",
@@ -2447,6 +2529,7 @@ public partial class IconInfo
     [
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "BookUnknownFilled",
@@ -2483,6 +2566,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "BookmarkAddFilled",
@@ -2507,6 +2591,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "BookmarkCheckedFilled",
@@ -2531,6 +2616,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "BookmarkDoubleFilled",
@@ -2555,6 +2641,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "BookmarkFilled",
@@ -2567,6 +2654,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "BookmarkMinusFilled",
@@ -2627,6 +2715,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "BreadFilled",
@@ -2651,6 +2740,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Bridge1Filled",
@@ -2675,6 +2765,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Bridge2Filled",
@@ -2723,6 +2814,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Bridge5Filled",
@@ -2747,6 +2839,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Bridge6Filled",
@@ -2783,6 +2876,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "Brightness1Filled",
@@ -2807,6 +2901,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "BrightnessFilled",
@@ -2831,6 +2926,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "BroccoliFilled",
@@ -2855,6 +2951,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "BrowseFilled",
@@ -2867,6 +2964,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "BrowseGalleryFilled",
@@ -2891,6 +2989,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "BrowseOffFilled",
@@ -2927,6 +3026,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "BrushFilled",
@@ -2951,6 +3051,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "BugFilled",
@@ -2963,6 +3064,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "BugReportFilled",
@@ -2999,6 +3101,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Building1Filled",
@@ -3023,6 +3126,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Building2Filled",
@@ -3047,6 +3151,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Building3Filled",
@@ -3071,6 +3176,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Building4Filled",
@@ -3095,6 +3201,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Building5Filled",
@@ -3119,6 +3226,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "BuildingFilled",
@@ -3155,6 +3263,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ButtonFilled",
@@ -3179,6 +3288,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "CabbageFilled",
@@ -3203,6 +3313,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "CakeFilled",
@@ -3227,6 +3338,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Math",
             CategoryChinese = "数学",
             ClassName = "Calculation1Filled",
@@ -3275,6 +3387,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "CalculatorFilled",
@@ -3299,6 +3412,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Calendar1Filled",
@@ -3323,6 +3437,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Calendar2Filled",
@@ -3347,6 +3462,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Calendar3Filled",
@@ -3371,6 +3487,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "CalendarEditFilled",
@@ -3395,6 +3512,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "CalendarEventFilled",
@@ -3419,6 +3537,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "CalendarFilled",
@@ -3443,6 +3562,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "Call1Filled",
@@ -3467,6 +3587,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "CallCancelFilled",
@@ -3491,6 +3612,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "CallFilled",
@@ -3503,6 +3625,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "CallForwardedFilled",
@@ -3527,6 +3650,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "CallIncomingFilled",
@@ -3551,6 +3675,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "CallOffFilled",
@@ -3587,6 +3712,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "Calm1Filled",
@@ -3611,6 +3737,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "CalmFilled",
@@ -3635,6 +3762,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "Camera1Filled",
@@ -3663,6 +3791,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "Camera2Filled",
@@ -3687,6 +3816,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "CameraFilled",
@@ -3699,6 +3829,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "CameraOffFilled",
@@ -3735,6 +3866,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "CandyFilled",
@@ -3759,6 +3891,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "CardFilled",
@@ -3783,6 +3916,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "CardmembershipFilled",
@@ -3807,6 +3941,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "CaretDownSmall",
@@ -3831,6 +3966,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "CaretLeftSmall",
@@ -3855,6 +3991,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "CaretRightSmall",
@@ -3879,6 +4016,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "CaretUpSmall",
@@ -3903,6 +4041,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "CartAddFilled",
@@ -3927,6 +4066,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "CartFilled",
@@ -3951,6 +4091,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "CastFilled",
@@ -3975,6 +4116,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Castle1Filled",
@@ -3999,6 +4141,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Castle2Filled",
@@ -4023,6 +4166,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Castle3Filled",
@@ -4047,6 +4191,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Castle4Filled",
@@ -4071,6 +4216,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Castle5Filled",
@@ -4095,6 +4241,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Castle6Filled",
@@ -4119,6 +4266,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Castle7Filled",
@@ -4143,6 +4291,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "CastleFilled",
@@ -4167,6 +4316,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "CatFilled",
@@ -4203,6 +4353,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "CatalogFilled",
@@ -4227,6 +4378,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "CdFilled",
@@ -4263,6 +4415,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "CenterFocusStrongFilled",
@@ -4299,6 +4452,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "Certificate1Filled",
@@ -4323,6 +4477,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "CertificateFilled",
@@ -4347,6 +4502,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "Chart3dFilled",
@@ -4371,6 +4527,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ChartAddFilled",
@@ -4407,6 +4564,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ChartAreaFilled",
@@ -4419,6 +4577,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ChartAreaMultiFilled",
@@ -4455,6 +4614,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ChartBarFilled",
@@ -4479,6 +4639,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ChartBubbleFilled",
@@ -4503,6 +4664,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ChartColumnFilled",
@@ -4527,6 +4689,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ChartComboFilled",
@@ -4551,6 +4714,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ChartDrawIoFilled",
@@ -4575,6 +4739,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ChartFilled",
@@ -4587,6 +4752,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ChartLineBoardFilled",
@@ -4695,6 +4861,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ChartPieFilled",
@@ -4719,6 +4886,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ChartRadarFilled",
@@ -4755,6 +4923,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ChartRing1Filled",
@@ -4779,6 +4948,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ChartRingFilled",
@@ -4815,6 +4985,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ChartStackedFilled",
@@ -4855,6 +5026,7 @@ public partial class IconInfo
     [
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatAddFilled",
@@ -4879,6 +5051,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "ChatBubble1Filled",
@@ -4903,6 +5076,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "ChatBubbleAddFilled",
@@ -4927,6 +5101,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ChatBubbleErrorFilled",
@@ -4951,6 +5126,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatBubbleFilled",
@@ -4963,6 +5139,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ChatBubbleHelpFilled",
@@ -4987,6 +5164,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatBubbleHistoryFilled",
@@ -5011,6 +5189,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatBubbleLockedFilled",
@@ -5035,6 +5214,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatBubbleSmileFilled",
@@ -5071,6 +5251,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatCheckedFilled",
@@ -5095,6 +5276,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatClearFilled",
@@ -5119,6 +5301,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatDoubleFilled",
@@ -5143,6 +5326,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatErrorFilled",
@@ -5167,6 +5351,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatFilled",
@@ -5179,6 +5364,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatHeartFilled",
@@ -5203,6 +5389,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatMessageFilled",
@@ -5227,6 +5414,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatOffFilled",
@@ -5251,6 +5439,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatPollFilled",
@@ -5275,6 +5464,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ChatSettingFilled",
@@ -5311,6 +5501,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Other",
             CategoryChinese = "其他",
             ClassName = "Check1",
@@ -5321,6 +5512,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "CheckCircleFilled",
@@ -5357,6 +5549,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "CheckRectangleFilled",
@@ -5393,6 +5586,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "CheeseFilled",
@@ -5417,6 +5611,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "CherryFilled",
@@ -5441,6 +5636,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ChevronDownCircleFilled",
@@ -5489,6 +5685,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ChevronDownRectangleFilled",
@@ -5537,6 +5734,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ChevronLeftCircleFilled",
@@ -5585,6 +5783,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ChevronLeftRectangleFilled",
@@ -5633,6 +5832,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ChevronRightCircleFilled",
@@ -5681,6 +5881,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ChevronRightRectangleFilled",
@@ -5729,6 +5930,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ChevronUpCircleFilled",
@@ -5777,6 +5979,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Arrows",
             CategoryChinese = "箭头",
             ClassName = "ChevronUpRectangleFilled",
@@ -5837,6 +6040,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "ChiliFilled",
@@ -5861,6 +6065,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Chimney1Filled",
@@ -5885,6 +6090,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Chimney2Filled",
@@ -5909,6 +6115,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "ChimneyFilled",
@@ -5933,6 +6140,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "ChineseCabbageFilled",
@@ -5957,6 +6165,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "ChineseRectangleFilled",
@@ -5981,6 +6190,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "ChurchFilled",
@@ -6005,6 +6215,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "CircleFilled",
@@ -6029,6 +6240,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City1Filled",
@@ -6057,6 +6269,7 @@ public partial class IconInfo
     [
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City10Filled",
@@ -6081,6 +6294,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City11Filled",
@@ -6105,6 +6319,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City12Filled",
@@ -6129,6 +6344,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City13Filled",
@@ -6153,6 +6369,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City14Filled",
@@ -6177,6 +6394,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City15Filled",
@@ -6201,6 +6419,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City2Filled",
@@ -6225,6 +6444,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City3Filled",
@@ -6249,6 +6469,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City4Filled",
@@ -6273,6 +6494,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City5Filled",
@@ -6297,6 +6519,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City6Filled",
@@ -6321,6 +6544,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City7Filled",
@@ -6345,6 +6569,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City8Filled",
@@ -6369,6 +6594,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "City9Filled",
@@ -6393,6 +6619,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "CityAncient1Filled",
@@ -6417,6 +6644,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "CityAncient2Filled",
@@ -6441,6 +6669,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "CityAncientFilled",
@@ -6465,6 +6694,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "CityFilled",
@@ -6489,6 +6719,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "ClearFilled",
@@ -6501,6 +6732,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "ClearFormatting1Filled",
@@ -6525,6 +6757,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "ClearFormattingFilled",
@@ -6561,6 +6794,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "CloseCircleFilled",
@@ -6585,6 +6819,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "CloseOctagonFilled",
@@ -6609,6 +6844,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "CloseRectangleFilled",
@@ -6657,6 +6893,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "CloudFilled",
@@ -6693,6 +6930,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "CloudyDayFilled",
@@ -6717,6 +6955,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "CloudyNightFilled",
@@ -6729,6 +6968,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "CloudyNightRainFilled",
@@ -6765,6 +7005,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "CloudyRainFilled",
@@ -6789,6 +7030,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "CloudySunnyFilled",
@@ -6845,6 +7087,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "ColaFilled",
@@ -6869,6 +7112,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "CollageFilled",
@@ -6905,6 +7149,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Collection1Filled",
@@ -6929,6 +7174,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "CollectionFilled",
@@ -6953,6 +7199,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ColorInvertFilled",
@@ -6977,6 +7224,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ColumnLayoutFilled",
@@ -7001,6 +7249,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Math",
             CategoryChinese = "数学",
             ClassName = "CombinationFilled",
@@ -7037,6 +7286,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "Compass1Filled",
@@ -7061,6 +7311,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "CompassFilled",
@@ -7085,6 +7336,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ComponentBreadcrumbFilled",
@@ -7109,6 +7361,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ComponentCheckboxFilled",
@@ -7133,6 +7386,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ComponentDividerHorizontalFilled",
@@ -7157,6 +7411,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ComponentDividerVerticalFilled",
@@ -7181,6 +7436,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ComponentDropdownFilled",
@@ -7205,6 +7461,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ComponentGridFilled",
@@ -7229,6 +7486,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ComponentInputFilled",
@@ -7257,6 +7515,7 @@ public partial class IconInfo
     [
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ComponentLayoutFilled",
@@ -7293,6 +7552,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ComponentSpaceFilled",
@@ -7317,6 +7577,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ComponentSteps1Filled",
@@ -7341,6 +7602,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ComponentStepsFilled",
@@ -7365,6 +7627,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ComponentStickytoolFilled",
@@ -7389,6 +7652,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ComponentSwitchFilled",
@@ -7425,6 +7689,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "Contrast1Filled",
@@ -7449,6 +7714,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "ContrastFilled",
@@ -7473,6 +7739,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ContributeFilled",
@@ -7497,6 +7764,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "ControlPlatformFilled",
@@ -7521,6 +7789,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "CooperateFilled",
@@ -7545,6 +7814,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Math",
             CategoryChinese = "数学",
             ClassName = "CoordinateSystemFilled",
@@ -7569,6 +7839,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "CopyFilled",
@@ -7593,6 +7864,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "CopyrightFilled",
@@ -7617,6 +7889,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "CornFilled",
@@ -7641,6 +7914,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "CorrectFilled",
@@ -7665,6 +7939,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "CouponFilled",
@@ -7689,6 +7964,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "CourseFilled",
@@ -7713,6 +7989,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "CpuFilled",
@@ -7737,6 +8014,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "CrackFilled",
@@ -7761,6 +8039,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "CreditcardAddFilled",
@@ -7785,6 +8064,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "CreditcardFilled",
@@ -7797,6 +8077,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "CreditcardOffFilled",
@@ -7833,6 +8114,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "CrookedSmileFilled",
@@ -7857,6 +8139,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "CryAndLaughFilled",
@@ -7881,6 +8164,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "CryLoudlyFilled",
@@ -7905,6 +8189,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "Css3Filled",
@@ -7947,6 +8232,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "CursorFilled",
@@ -7971,6 +8257,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "CurtainFilled",
@@ -8031,6 +8318,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Dam1Filled",
@@ -8055,6 +8343,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Dam2Filled",
@@ -8079,6 +8368,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Dam3Filled",
@@ -8103,6 +8393,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Dam4Filled",
@@ -8127,6 +8418,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Dam5Filled",
@@ -8151,6 +8443,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Dam6Filled",
@@ -8175,6 +8468,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Dam7Filled",
@@ -8199,6 +8493,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "DamFilled",
@@ -8223,6 +8518,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "DartBoardFilled",
@@ -8247,6 +8543,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Dashboard1Filled",
@@ -8271,6 +8568,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "DashboardFilled",
@@ -8295,6 +8593,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "DataBaseFilled",
@@ -8319,6 +8618,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "DataCheckedFilled",
@@ -8355,6 +8655,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "DataErrorFilled",
@@ -8379,6 +8680,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "DataFilled",
@@ -8391,6 +8693,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "DataSearchFilled",
@@ -8427,6 +8730,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Delete1Filled",
@@ -8455,6 +8759,7 @@ public partial class IconInfo
     [
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "DeleteFilled",
@@ -8467,6 +8772,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "DeleteTimeFilled",
@@ -8503,6 +8809,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Math",
             CategoryChinese = "数学",
             ClassName = "DeltaFilled",
@@ -8527,6 +8834,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "DepressedFilled",
@@ -8551,6 +8859,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "Desktop1Filled",
@@ -8575,6 +8884,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "DesktopFilled",
@@ -8599,6 +8909,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "DespiseFilled",
@@ -8623,6 +8934,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "DeviceFilled",
@@ -8647,6 +8959,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "DialogHistoryFilled",
@@ -8671,6 +8984,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "DiscountFilled",
@@ -8683,6 +8997,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "DiscountListFilled",
@@ -8719,6 +9034,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "DissatisfactionFilled",
@@ -8791,6 +9107,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "DocumentLocationFilled",
@@ -8815,6 +9132,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "DocumentPopularFilled",
@@ -8839,6 +9157,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "DocumentUpdateFilled",
@@ -8863,6 +9182,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "DogeFilled",
@@ -8887,6 +9207,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "DoubleStoreyFilled",
@@ -8923,6 +9244,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "Download2Filled",
@@ -8971,6 +9293,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "DraftFilled",
@@ -8995,6 +9318,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "DragDrop",
@@ -9019,6 +9343,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "DrinkFilled",
@@ -9043,6 +9368,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "DrumstickFilled",
@@ -9067,6 +9393,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "DvFilled",
@@ -9089,6 +9416,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "DvdFilled",
@@ -9113,6 +9441,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "EarphoneFilled",
@@ -9137,6 +9466,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "EarthFilled",
@@ -9161,6 +9491,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "Edit1Filled",
@@ -9185,6 +9516,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "Edit2Filled",
@@ -9209,6 +9541,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "EditFilled",
@@ -9221,6 +9554,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "EditOffFilled",
@@ -9257,6 +9591,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "EducationFilled",
@@ -9281,6 +9616,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "EggplantFilled",
@@ -9317,6 +9653,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "EmoEmotionalFilled",
@@ -9341,6 +9678,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "EnglishRectangleFilled",
@@ -9389,6 +9727,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "ErrorCircleFilled",
@@ -9413,6 +9752,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "ErrorTriangleFilled",
@@ -9449,6 +9789,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "Excited1Filled",
@@ -9473,6 +9814,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "ExcitedFilled",
@@ -9497,6 +9839,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ExpandDownFilled",
@@ -9533,6 +9876,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ExpandUpFilled",
@@ -9569,6 +9913,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ExploreFilled",
@@ -9581,6 +9926,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ExploreOffFilled",
@@ -9629,6 +9975,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "ExposureFilled",
@@ -9657,6 +10004,7 @@ public partial class IconInfo
     [
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ExtensionFilled",
@@ -9669,6 +10017,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ExtensionOffFilled",
@@ -9705,6 +10054,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "FaceRetouchingFilled",
@@ -9729,6 +10079,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "FactCheckFilled",
@@ -9765,6 +10116,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "FeelAtEaseFilled",
@@ -9789,6 +10141,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "FerociousFilled",
@@ -9813,6 +10166,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "FerrisWheelFilled",
@@ -9837,6 +10191,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "File1Filled",
@@ -9861,6 +10216,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileAdd1Filled",
@@ -9885,6 +10241,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileAddFilled",
@@ -9909,6 +10266,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "FileAttachmentFilled",
@@ -9933,6 +10291,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileBlockedFilled",
@@ -9957,6 +10316,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileCode1Filled",
@@ -9981,6 +10341,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileCodeFilled",
@@ -10005,6 +10366,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileCopyFilled",
@@ -10029,6 +10391,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileCsvFilled",
@@ -10053,6 +10416,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileDownloadFilled",
@@ -10077,6 +10441,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "FileEditFilled",
@@ -10101,6 +10466,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileExcelFilled",
@@ -10125,6 +10491,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileExportFilled",
@@ -10149,6 +10516,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileFilled",
@@ -10161,6 +10529,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileIconFilled",
@@ -10185,6 +10554,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileImageFilled",
@@ -10209,6 +10579,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileImportFilled",
@@ -10233,6 +10604,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileJsonFilled",
@@ -10257,6 +10629,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileLockedFilled",
@@ -10281,6 +10654,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileMarkdownFilled",
@@ -10305,6 +10679,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileMinusFilled",
@@ -10329,6 +10704,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileMusicFilled",
@@ -10353,6 +10729,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileOnenoteFilled",
@@ -10377,6 +10754,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileOutlookFilled",
@@ -10401,6 +10779,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FilePasteFilled",
@@ -10425,6 +10804,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FilePdfFilled",
@@ -10449,6 +10829,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FilePowerpointFilled",
@@ -10473,6 +10854,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "FileRestoreFilled",
@@ -10497,6 +10879,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileSafetyFilled",
@@ -10521,6 +10904,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileSearchFilled",
@@ -10545,6 +10929,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileSettingFilled",
@@ -10569,6 +10954,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileTeamsFilled",
@@ -10593,6 +10979,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileTransmitDoubleFilled",
@@ -10617,6 +11004,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileTransmitFilled",
@@ -10641,6 +11029,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileTxtFilled",
@@ -10665,6 +11054,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileUnknownFilled",
@@ -10689,6 +11079,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileUnlockedFilled",
@@ -10713,6 +11104,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileWordFilled",
@@ -10737,6 +11129,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileYamlFilled",
@@ -10761,6 +11154,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FileZipFilled",
@@ -10797,6 +11191,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "FillColor1Filled",
@@ -10821,6 +11216,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "FillColorFilled",
@@ -10845,6 +11241,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "Film1Filled",
@@ -10873,6 +11270,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "FilmFilled",
@@ -10897,6 +11295,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "Filter1Filled",
@@ -10921,6 +11320,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "Filter2Filled",
@@ -10945,6 +11345,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "Filter3Filled",
@@ -10969,6 +11370,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "FilterClearFilled",
@@ -10993,6 +11395,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "FilterFilled",
@@ -11005,6 +11408,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "FilterOffFilled",
@@ -11029,6 +11433,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "FilterSortFilled",
@@ -11113,6 +11518,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "FishFilled",
@@ -11137,6 +11543,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Flag1Filled",
@@ -11161,6 +11568,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Flag2Filled",
@@ -11185,6 +11593,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Flag3Filled",
@@ -11209,6 +11618,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "Flag4Filled",
@@ -11233,6 +11643,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "FlagFilled",
@@ -11257,6 +11668,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "FlashlightFilled",
@@ -11281,6 +11693,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "FlightLandingFilled",
@@ -11305,6 +11718,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "FlightTakeoffFilled",
@@ -11329,6 +11743,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "FlipSmilingFaceFilled",
@@ -11353,6 +11768,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "FlipToBackFilled",
@@ -11377,6 +11793,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "FlipToFrontFilled",
@@ -11401,6 +11818,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "FlowchartFilled",
@@ -11425,6 +11843,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "FocusFilled",
@@ -11449,6 +11868,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "FogFilled",
@@ -11461,6 +11881,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "FogNightFilled",
@@ -11485,6 +11906,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "FogSunnyFilled",
@@ -11521,6 +11943,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "Folder1Filled",
@@ -11545,6 +11968,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderAdd1Filled",
@@ -11569,6 +11993,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderAddFilled",
@@ -11593,6 +12018,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderBlockedFilled",
@@ -11617,6 +12043,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderDetailsFilled",
@@ -11641,6 +12068,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderExportFilled",
@@ -11665,6 +12093,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderFilled",
@@ -11677,6 +12106,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderImportFilled",
@@ -11701,6 +12131,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderLockedFilled",
@@ -11725,6 +12156,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderMinusFilled",
@@ -11749,6 +12181,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderMoveFilled",
@@ -11773,6 +12206,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderOffFilled",
@@ -11797,6 +12231,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderOpen1Filled",
@@ -11821,6 +12256,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderOpenFilled",
@@ -11845,6 +12281,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderSearchFilled",
@@ -11869,6 +12306,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderSettingFilled",
@@ -11893,6 +12331,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderSharedFilled",
@@ -11917,6 +12356,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderUnlockedFilled",
@@ -11941,6 +12381,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "FolderZipFilled",
@@ -11977,6 +12418,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "FontBackgroundFilled",
@@ -12001,6 +12443,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "ForestFilled",
@@ -12025,6 +12468,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ForkFilled",
@@ -12049,6 +12493,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "FormFilled",
@@ -12113,6 +12558,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "FormatPainterFilled",
@@ -12185,6 +12631,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "ForumFilled",
@@ -12209,6 +12656,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "ForwardFilled",
@@ -12233,6 +12681,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "Frame1Filled",
@@ -12257,6 +12706,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "FrameFilled",
@@ -12281,6 +12731,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "FriesFilled",
@@ -12401,6 +12852,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "Gamepad1Filled",
@@ -12425,6 +12877,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "GamepadFilled",
@@ -12461,6 +12914,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "GarlicFilled",
@@ -12509,6 +12963,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureApplauseFilled",
@@ -12533,6 +12988,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureClickFilled",
@@ -12557,6 +13013,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureDownFilled",
@@ -12581,6 +13038,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureExpansionFilled",
@@ -12605,6 +13063,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureLeftFilled",
@@ -12617,6 +13076,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureLeftSlipFilled",
@@ -12653,6 +13113,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureOpenFilled",
@@ -12677,6 +13138,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GesturePrayFilled",
@@ -12701,6 +13163,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GesturePressFilled",
@@ -12725,6 +13188,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureRanslationFilled",
@@ -12749,6 +13213,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureRightFilled",
@@ -12761,6 +13226,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureRightSlipFilled",
@@ -12797,6 +13263,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureSlideLeftAndRightFilled",
@@ -12821,6 +13288,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureSlideUpFilled",
@@ -12845,6 +13313,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureTypingFilled",
@@ -12869,6 +13338,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureUpAndDownFilled",
@@ -12893,6 +13363,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureUpFilled",
@@ -12917,6 +13388,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "GestureWipeDownFilled",
@@ -12941,6 +13413,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "GiftFilled",
@@ -12965,6 +13438,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "GiggleFilled",
@@ -12989,6 +13463,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "GitBranchFilled",
@@ -13013,6 +13488,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "GitCommit1Filled",
@@ -13037,6 +13513,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "GitCommitFilled",
@@ -13061,6 +13538,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "GitMergeFilled",
@@ -13085,6 +13563,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "GitPullRequestFilled",
@@ -13109,6 +13588,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "GitRepositoryCommitsFilled",
@@ -13133,6 +13613,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "GitRepositoryFilled",
@@ -13145,6 +13626,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "GitRepositoryPrivateFilled",
@@ -13181,6 +13663,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "GpsFilled",
@@ -13205,6 +13688,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "GrapeFilled",
@@ -13229,6 +13713,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "GraphvizFilled",
@@ -13293,6 +13778,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "GridAddFilled",
@@ -13317,6 +13803,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "GridViewFilled",
@@ -13341,6 +13828,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "GuitarFilled",
@@ -13365,6 +13853,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "HamburgerFilled",
@@ -13389,6 +13878,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "HappyFilled",
@@ -13413,6 +13903,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "HardDiskStorageFilled",
@@ -13437,6 +13928,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "HardDriveFilled",
@@ -13473,6 +13965,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "HdFilled",
@@ -13497,6 +13990,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "HeartFilled",
@@ -13521,6 +14015,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "HelpCircleFilled",
@@ -13545,6 +14040,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "HelpRectangleFilled",
@@ -13581,6 +14077,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "HighLevelFilled",
@@ -13605,6 +14102,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "Highlight1Filled",
@@ -13641,6 +14139,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "HighlightedBlockFilled",
@@ -13689,6 +14188,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "HomeFilled",
@@ -13713,6 +14213,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "HorizontalFilled",
@@ -13737,6 +14238,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Hospital1Filled",
@@ -13761,6 +14263,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "HospitalFilled",
@@ -13785,6 +14288,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "HotspotWaveFilled",
@@ -13809,6 +14313,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "HourglassFilled",
@@ -13833,6 +14338,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Houses1Filled",
@@ -13857,6 +14363,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Houses2Filled",
@@ -13881,6 +14388,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "HousesFilled",
@@ -13905,6 +14413,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "Html5Filled",
@@ -13929,6 +14438,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "HttpsFilled",
@@ -13953,6 +14463,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "IceCreamFilled",
@@ -13977,6 +14488,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "IconFilled",
@@ -14001,6 +14513,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "Image1Filled",
@@ -14025,6 +14538,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "ImageAddFilled",
@@ -14049,6 +14563,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ImageCarouselFilled",
@@ -14073,6 +14588,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "ImageEditFilled",
@@ -14097,6 +14613,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "ImageErrorFilled",
@@ -14121,6 +14638,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "ImageFilled",
@@ -14133,6 +14651,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "ImageOffFilled",
@@ -14157,6 +14676,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "ImageSearchFilled",
@@ -14229,6 +14749,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "IndicatorFilled",
@@ -14253,6 +14774,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "InfoCircleFilled",
@@ -14277,6 +14799,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "InkFilled",
@@ -14301,6 +14824,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "InstallDesktopFilled",
@@ -14325,6 +14849,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "InstallFilled",
@@ -14337,6 +14862,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "InstallMobileFilled",
@@ -14373,6 +14899,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "InstitutionCheckedFilled",
@@ -14397,6 +14924,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "InstitutionFilled",
@@ -14421,6 +14949,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "InternetFilled",
@@ -14445,6 +14974,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "IpodFilled",
@@ -14473,6 +15003,7 @@ public partial class IconInfo
     [
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "JapaneseRectangleFilled",
@@ -14497,6 +15028,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "JoyfulFilled",
@@ -14557,6 +15089,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "KeyFilled",
@@ -14593,6 +15126,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "KeyboardFilled",
@@ -14617,6 +15151,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "KoreanRectangleFilled",
@@ -14641,6 +15176,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "LaptopFilled",
@@ -14665,6 +15201,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "LayersFilled",
@@ -14689,6 +15226,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "LayoutFilled",
@@ -14713,6 +15251,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "LeaderboardFilled",
@@ -14737,6 +15276,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "LemonFilled",
@@ -14749,6 +15289,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "LemonSliceFilled",
@@ -15121,6 +15662,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "LightbulbCircleFilled",
@@ -15145,6 +15687,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "LightbulbFilled",
@@ -15169,6 +15712,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Lighthouse1Filled",
@@ -15193,6 +15737,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Lighthouse2Filled",
@@ -15217,6 +15762,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "LighthouseFilled",
@@ -15241,6 +15787,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "LightingCircleFilled",
@@ -15325,6 +15872,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "LiquorFilled",
@@ -15349,6 +15897,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "ListBugFilled",
@@ -15385,6 +15934,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Other",
             CategoryChinese = "其他",
             ClassName = "ListNumbered",
@@ -15407,6 +15957,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "Loading",
@@ -15419,6 +15970,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Location1Filled",
@@ -15443,6 +15995,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "LocationEnlargementFilled",
@@ -15467,6 +16020,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "LocationErrorFilled",
@@ -15491,6 +16045,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "LocationFilled",
@@ -15503,6 +16058,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "LocationParkingPlaceFilled",
@@ -15527,6 +16083,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "LocationReductionFilled",
@@ -15551,6 +16108,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "LocationSettingFilled",
@@ -15587,6 +16145,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "LockCheckedFilled",
@@ -15611,6 +16170,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "LockOffFilled",
@@ -15635,6 +16195,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "LockOnFilled",
@@ -15659,6 +16220,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "LockTimeFilled",
@@ -15699,6 +16261,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoAdobeIllustrateFilled",
@@ -15723,6 +16286,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoAdobeLightroomFilled",
@@ -15747,6 +16311,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoAdobePhotoshopFilled",
@@ -15771,6 +16336,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoAlipayFilled",
@@ -15783,6 +16349,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoAlipay",
@@ -15795,6 +16362,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoAndroidFilled",
@@ -15819,6 +16387,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoAppleFilled",
@@ -15843,6 +16412,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoBehanceFilled",
@@ -15855,6 +16425,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoBehance",
@@ -15867,6 +16438,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoChromeFilled",
@@ -15891,6 +16463,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoCinema4dFilled",
@@ -15915,6 +16488,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoCnbFilled",
@@ -15927,6 +16501,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoCnb",
@@ -15963,6 +16538,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoCodesign",
@@ -15975,6 +16551,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoDribbbleFilled",
@@ -15999,6 +16576,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoFacebookFilled",
@@ -16021,6 +16599,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoFigmaFilled",
@@ -16045,6 +16624,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoFramerFilled",
@@ -16069,6 +16649,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoGithubFilled",
@@ -16089,6 +16670,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoGitlabFilled",
@@ -16113,6 +16695,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoHiflowFilled",
@@ -16125,6 +16708,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoHiflow",
@@ -16137,6 +16721,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoIeFilled",
@@ -16147,6 +16732,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoIe",
@@ -16157,6 +16743,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoInstagramFilled",
@@ -16181,6 +16768,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoIwikiFilled",
@@ -16205,6 +16793,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoMarkdownFilled",
@@ -16229,6 +16818,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoMiniprogramFilled",
@@ -16253,6 +16843,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoQqFilled",
@@ -16277,6 +16868,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoStackblitzFilled",
@@ -16289,6 +16881,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoStackblitz",
@@ -16301,6 +16894,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoTapdFilled",
@@ -16313,6 +16907,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoTapd",
@@ -16325,6 +16920,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoTbeaconFilled",
@@ -16337,6 +16933,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoTbeacon",
@@ -16349,6 +16946,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoTdesignFilled",
@@ -16361,6 +16959,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoTdesign",
@@ -16373,6 +16972,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoTencentcode",
@@ -16385,6 +16985,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoTencentmeetingFilled",
@@ -16397,6 +16998,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoTencentmeeting",
@@ -16409,6 +17011,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoTwitterFilled",
@@ -16433,6 +17036,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoWechatStrokeFilled",
@@ -16445,6 +17049,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoWechatStroke",
@@ -16457,6 +17062,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoWechatWorkdocsFilled",
@@ -16469,6 +17075,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoWechatWorkdocs",
@@ -16481,6 +17088,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoWechatpayFilled",
@@ -16493,6 +17101,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoWechatpay",
@@ -16505,6 +17114,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoWecomFilled",
@@ -16517,6 +17127,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoWecom",
@@ -16529,6 +17140,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoWindowsFilled",
@@ -16553,6 +17165,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoXiaomareportFilled",
@@ -16565,6 +17178,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoXiaomareport",
@@ -16577,6 +17191,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Brand",
             CategoryChinese = "品牌",
             ClassName = "LogoYoutubeFilled",
@@ -16613,6 +17228,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "LookAroundFilled",
@@ -16637,6 +17253,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "LoudspeakerFilled",
@@ -16661,6 +17278,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "MailFilled",
@@ -16685,6 +17303,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "Map3dFilled",
@@ -16709,6 +17328,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapAddFilled",
@@ -16733,6 +17353,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapAimingFilled",
@@ -16757,6 +17378,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapBlockedFilled",
@@ -16781,6 +17403,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapBubbleFilled",
@@ -16805,6 +17428,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapCancelFilled",
@@ -16829,6 +17453,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapChatFilled",
@@ -16853,6 +17478,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapCheckedFilled",
@@ -16881,6 +17507,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapCollectionFilled",
@@ -16905,6 +17532,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapConnectionFilled",
@@ -16929,6 +17557,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapDistanceFilled",
@@ -16953,6 +17582,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapDoubleFilled",
@@ -16977,6 +17607,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapEditFilled",
@@ -17001,6 +17632,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapFilled",
@@ -17013,6 +17645,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapGridFilled",
@@ -17037,6 +17670,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapInformation1Filled",
@@ -17061,6 +17695,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapInformation2Filled",
@@ -17085,6 +17720,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapInformationFilled",
@@ -17109,6 +17745,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapLocationFilled",
@@ -17133,6 +17770,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapLockedFilled",
@@ -17157,6 +17795,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapMarkedFilled",
@@ -17181,6 +17820,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapNavigationFilled",
@@ -17205,6 +17845,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapOutlineFilled",
@@ -17229,6 +17870,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapRoutePlanningFilled",
@@ -17253,6 +17895,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapRulerFilled",
@@ -17277,6 +17920,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapSafetyFilled",
@@ -17301,6 +17945,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapSearch1Filled",
@@ -17325,6 +17970,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapSearchFilled",
@@ -17349,6 +17995,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapSettingFilled",
@@ -17373,6 +18020,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MapUnlockedFilled",
@@ -17409,6 +18057,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "MarkAsUnreadFilled",
@@ -17433,6 +18082,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "MarkupFilled",
@@ -17457,6 +18107,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Math",
             CategoryChinese = "数学",
             ClassName = "MathematicsFilled",
@@ -17481,6 +18132,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "Measurement1Filled",
@@ -17505,6 +18157,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "Measurement2Filled",
@@ -17529,6 +18182,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "MeasurementFilled",
@@ -17553,6 +18207,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "MeatPepperFilled",
@@ -17577,6 +18232,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "MediaLibraryFilled",
@@ -17601,6 +18257,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "MemberFilled",
@@ -17625,6 +18282,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "MentionedFilled",
@@ -17661,6 +18319,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "MenuFilled",
@@ -17709,6 +18368,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "MergeCellsFilled",
@@ -17733,6 +18393,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "MermaidFilled",
@@ -17757,6 +18418,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "Microphone1Filled",
@@ -17781,6 +18443,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "Microphone2Filled",
@@ -17805,6 +18468,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "MicrophoneFilled",
@@ -17829,6 +18493,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "MilkFilled",
@@ -17853,6 +18518,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "MindMapFilled",
@@ -17877,6 +18543,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "MinusCircleFilled",
@@ -17901,6 +18568,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "MinusRectangleFilled",
@@ -17937,6 +18605,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "MirrorFilled",
@@ -17961,6 +18630,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "MobileBlockedFilled",
@@ -17985,6 +18655,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "MobileFilled",
@@ -17997,6 +18668,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "MobileListFilled",
@@ -18021,6 +18693,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "MobileNavigationFilled",
@@ -18045,6 +18718,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "MobileShortcutFilled",
@@ -18073,6 +18747,7 @@ public partial class IconInfo
     [
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "MobileVibrateFilled",
@@ -18109,6 +18784,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "ModeDarkFilled",
@@ -18133,6 +18809,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ModeEmbeddingFilled",
@@ -18157,6 +18834,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "ModeLightFilled",
@@ -18181,6 +18859,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "ModePreviewFilled",
@@ -18205,6 +18884,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "ModeTextFilled",
@@ -18229,6 +18909,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ModuleFilled",
@@ -18253,6 +18934,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "MoneyFilled",
@@ -18277,6 +18959,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "MonumentFilled",
@@ -18301,6 +18984,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "MoonFallFilled",
@@ -18325,6 +19009,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "MoonFilled",
@@ -18337,6 +19022,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "MoonRisingFilled",
@@ -18385,6 +19071,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "MosaicFilled",
@@ -18409,6 +19096,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Mosque1Filled",
@@ -18433,6 +19121,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "MosqueFilled",
@@ -18457,6 +19146,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "MouseFilled",
@@ -18505,6 +19195,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "MovieClapperFilled",
@@ -18541,6 +19232,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Museum1Filled",
@@ -18565,6 +19257,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Museum2Filled",
@@ -18589,6 +19282,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "MuseumFilled",
@@ -18613,6 +19307,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "Mushroom1Filled",
@@ -18637,6 +19332,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "MushroomFilled",
@@ -18661,6 +19357,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "Music1Filled",
@@ -18685,6 +19382,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "Music2Filled",
@@ -18709,6 +19407,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "MusicFilled",
@@ -18721,6 +19420,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "MusicRectangleAddFilled",
@@ -18757,6 +19457,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "NavigationArrowFilled",
@@ -18781,6 +19482,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "NextFilled",
@@ -18805,6 +19507,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "NoExpressionFilled",
@@ -18829,6 +19532,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "NoResultFilled",
@@ -18853,6 +19557,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "NoodleFilled",
@@ -18877,6 +19582,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "NotificationAddFilled",
@@ -18901,6 +19607,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "NotificationCircleFilled",
@@ -18925,6 +19632,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "NotificationErrorFilled",
@@ -18949,6 +19657,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "NotificationFilled",
@@ -19213,6 +19922,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Numbers",
             CategoryChinese = "数字",
             ClassName = "NumbersCircle1Filled",
@@ -19237,6 +19947,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Numbers",
             CategoryChinese = "数字",
             ClassName = "NumbersCircle2Filled",
@@ -19261,6 +19972,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Numbers",
             CategoryChinese = "数字",
             ClassName = "NumbersCircle3Filled",
@@ -19289,6 +20001,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Numbers",
             CategoryChinese = "数字",
             ClassName = "NumbersCircle4Filled",
@@ -19313,6 +20026,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "NutFilled",
@@ -19349,6 +20063,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "OpenMouthFilled",
@@ -19373,6 +20088,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "OperaFilled",
@@ -19457,6 +20173,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "OutboxFilled",
@@ -19493,6 +20210,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "PageHeadFilled",
@@ -19517,6 +20235,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "PageIncludedFilled",
@@ -19553,6 +20272,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "PageTabFilled",
@@ -19577,6 +20297,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Palace1Filled",
@@ -19601,6 +20322,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Palace2Filled",
@@ -19625,6 +20347,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Palace3Filled",
@@ -19649,6 +20372,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Palace4Filled",
@@ -19673,6 +20397,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "PalaceFilled",
@@ -19697,6 +20422,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "Palette1Filled",
@@ -19721,6 +20447,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "PaletteFilled",
@@ -19745,6 +20472,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "PanoramaHorizontalFilled",
@@ -19769,6 +20497,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "PanoramaVerticalFilled",
@@ -19793,6 +20522,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "PantoneFilled",
@@ -19841,6 +20571,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "PasteFilled",
@@ -19865,6 +20596,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "PatioFilled",
@@ -19889,6 +20621,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "PauseCircleFilled",
@@ -19901,6 +20634,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "PauseCircleStrokeFilled",
@@ -19925,6 +20659,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "PauseCircle",
@@ -19937,6 +20672,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "Pause",
@@ -19949,6 +20685,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "PeaFilled",
@@ -19973,6 +20710,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "PeachFilled",
@@ -19997,6 +20735,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "PearFilled",
@@ -20021,6 +20760,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "PearlOfTheOrientFilled",
@@ -20045,6 +20785,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "PenBallFilled",
@@ -20069,6 +20810,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "PenBrushFilled",
@@ -20093,6 +20835,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "PenFilled",
@@ -20105,6 +20848,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "PenFluorescenceFilled",
@@ -20129,6 +20873,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "PenMarkFilled",
@@ -20153,6 +20898,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "PenQuillFilled",
@@ -20189,6 +20935,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "PendingFilled",
@@ -20225,6 +20972,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "PersonalInformationFilled",
@@ -20249,6 +20997,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "PhoneLockedFilled",
@@ -20273,6 +21022,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "PhoneSearchFilled",
@@ -20309,6 +21059,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "PianoFilled",
@@ -20333,6 +21084,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "PinFilled",
@@ -20357,6 +21109,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "PlaceholderFilled",
@@ -20381,6 +21134,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "PlantumlFilled",
@@ -20405,6 +21159,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "PlayChartFilled",
@@ -20429,6 +21184,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "PlayCircleFilled",
@@ -20441,6 +21197,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "PlayCircleStrokeAddFilled",
@@ -20465,6 +21222,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "PlayCircleStrokeFilled",
@@ -20493,6 +21251,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "PlayCircle",
@@ -20505,6 +21264,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "PlayDemoFilled",
@@ -20529,6 +21289,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "PlayRectangleFilled",
@@ -20553,6 +21314,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "Play",
@@ -20577,6 +21339,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "PopsicleFilled",
@@ -20601,6 +21364,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "PortraitFilled",
@@ -20625,6 +21389,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "PoutFilled",
@@ -20673,6 +21438,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "PreviousFilled",
@@ -20697,6 +21463,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "PrintFilled",
@@ -20721,6 +21488,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "PumpkinFilled",
@@ -20745,6 +21513,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "PyramidFilled",
@@ -20757,6 +21526,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "PyramidMayaFilled",
@@ -20817,6 +21587,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "QuestionnaireDoubleFilled",
@@ -20841,6 +21612,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "QuestionnaireFilled",
@@ -20865,6 +21637,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "QueueFilled",
@@ -20889,6 +21662,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "QuoteFilled",
@@ -20925,6 +21699,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "Radio1Filled",
@@ -20949,6 +21724,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "Radio2Filled",
@@ -20973,6 +21749,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "RadishFilled",
@@ -21009,6 +21786,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "RainLightFilled",
@@ -21057,6 +21835,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "RectangleFilled",
@@ -21105,6 +21884,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "RelativityFilled",
@@ -21129,6 +21909,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "RemoteWaveFilled",
@@ -21153,6 +21934,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Other",
             CategoryChinese = "其他",
             ClassName = "Remove1",
@@ -21175,6 +21957,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "RenameFilled",
@@ -21199,6 +21982,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "ReplayFilled",
@@ -21223,6 +22007,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "RiceBallFilled",
@@ -21247,6 +22032,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "RiceFilled",
@@ -21271,6 +22057,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "RoastFilled",
@@ -21295,6 +22082,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "Robot1Filled",
@@ -21319,6 +22107,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "Robot2Filled",
@@ -21343,6 +22132,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "AI",
             CategoryChinese = "智能",
             ClassName = "RobotFilled",
@@ -21367,6 +22157,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "RocketFilled",
@@ -21413,6 +22204,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "RootListFilled",
@@ -21437,6 +22229,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "RotateLockedFilled",
@@ -21485,6 +22278,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "RoundFilled",
@@ -21509,6 +22303,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "RouterWaveFilled",
@@ -21543,6 +22338,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Math",
             CategoryChinese = "数学",
             ClassName = "RulerFilled",
@@ -21567,6 +22363,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "SailingHotelFilled",
@@ -21591,6 +22388,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "SandwichFilled",
@@ -21615,6 +22413,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "SaturationFilled",
@@ -21639,6 +22438,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "SausageFilled",
@@ -21663,6 +22463,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "SaveFilled",
@@ -21691,6 +22492,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "SavingPotFilled",
@@ -21727,6 +22529,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "Screen4kFilled",
@@ -21751,6 +22554,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "ScreenMirroringFilled",
@@ -21775,6 +22579,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "ScreencastFilled",
@@ -21811,6 +22616,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "ScrollBarFilled",
@@ -21835,6 +22641,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "SdCard1Filled",
@@ -21859,6 +22666,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "SdCardFilled",
@@ -21883,6 +22691,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "SealFilled",
@@ -21907,6 +22716,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "SearchErrorFilled",
@@ -21931,6 +22741,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "SearchFilled",
@@ -21955,6 +22766,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "SecuredFilled",
@@ -21979,6 +22791,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Send1Filled",
@@ -22003,6 +22816,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "SendCancelFilled",
@@ -22027,6 +22841,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "SendFilled",
@@ -22099,6 +22914,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "SequenceFilled",
@@ -22123,6 +22939,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "SerenityFilled",
@@ -22147,6 +22964,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ServerFilled",
@@ -22171,6 +22989,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "ServiceFilled",
@@ -22195,6 +23014,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Setting1Filled",
@@ -22219,6 +23039,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "SettingFilled",
@@ -22243,6 +23064,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "Share1Filled",
@@ -22267,6 +23089,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "ShareFilled",
@@ -22291,6 +23114,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "SharpnessFilled",
@@ -22315,6 +23139,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "ShieldErrorFilled",
@@ -22339,6 +23164,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "ShimenFilled",
@@ -22363,6 +23189,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Shop1Filled",
@@ -22387,6 +23214,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Shop2Filled",
@@ -22411,6 +23239,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Shop3Filled",
@@ -22435,6 +23264,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Shop4Filled",
@@ -22459,6 +23289,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Shop5Filled",
@@ -22483,6 +23314,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ShopFilled",
@@ -22519,6 +23351,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "ShrimpFilled",
@@ -22567,6 +23400,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "ShutterFilled",
@@ -22591,6 +23425,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "ShutupFilled",
@@ -22615,6 +23450,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "SimCard1Filled",
@@ -22639,6 +23475,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "SimCard2Filled",
@@ -22663,6 +23500,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "SimCardFilled",
@@ -22687,6 +23525,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "SinisterSmileFilled",
@@ -22711,6 +23550,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "SipFilled",
@@ -22735,6 +23575,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "SitemapFilled",
@@ -22783,6 +23624,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "SleepFilled",
@@ -22807,6 +23649,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "SliceFilled",
@@ -22831,6 +23674,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "SlideshowFilled",
@@ -22855,6 +23699,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "SmileFilled",
@@ -22883,6 +23728,7 @@ public partial class IconInfo
     [
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "SneerFilled",
@@ -22931,6 +23777,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "SoundDownFilled",
@@ -22955,6 +23802,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "SoundFilled",
@@ -22967,6 +23815,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "SoundHighFilled",
@@ -22991,6 +23840,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "SoundLowFilled",
@@ -23015,6 +23865,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "SoundMute1Filled",
@@ -23039,6 +23890,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "SoundMuteFilled",
@@ -23063,6 +23915,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "SoundUpFilled",
@@ -23111,6 +23964,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "Speechless1Filled",
@@ -23135,6 +23989,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "SpeechlessFilled",
@@ -23159,6 +24014,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Star1Filled",
@@ -23183,6 +24039,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "StarFilled",
@@ -23207,6 +24064,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "StatueOfJesusFilled",
@@ -23231,6 +24089,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "StickyNoteFilled",
@@ -23255,6 +24114,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "StopCircleFilled",
@@ -23267,6 +24127,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "StopCircleStrokeFilled",
@@ -23291,6 +24152,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "StopCircle",
@@ -23303,6 +24165,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "Stop",
@@ -23315,6 +24178,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "StoreFilled",
@@ -23339,6 +24203,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "StreetRoad1Filled",
@@ -23363,6 +24228,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "StreetRoadFilled",
@@ -23399,6 +24265,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "SubtitleFilled",
@@ -23423,6 +24290,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "SubwayLineFilled",
@@ -23459,6 +24327,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "Summary",
@@ -23471,6 +24340,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "SunFallFilled",
@@ -23495,6 +24365,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "SunRisingFilled",
@@ -23519,6 +24390,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "SunnyFilled",
@@ -23555,6 +24427,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "SupportFilled",
@@ -23579,6 +24452,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "Surprised1Filled",
@@ -23603,6 +24477,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "SurprisedFilled",
@@ -23663,6 +24538,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "Swear1Filled",
@@ -23687,6 +24563,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "Swear2Filled",
@@ -23723,6 +24600,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "System3Filled",
@@ -23747,6 +24625,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemApplicationFilled",
@@ -23771,6 +24650,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemBlockedFilled",
@@ -23795,6 +24675,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemCodeFilled",
@@ -23819,6 +24700,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemComponentsFilled",
@@ -23843,6 +24725,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemCoordinateFilled",
@@ -23867,6 +24750,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemDeviceFilled",
@@ -23891,6 +24775,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemInterfaceFilled",
@@ -23915,6 +24800,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemLocationFilled",
@@ -23939,6 +24825,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemLockedFilled",
@@ -23963,6 +24850,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemLogFilled",
@@ -23987,6 +24875,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemMarkedFilled",
@@ -24011,6 +24900,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemMessagesFilled",
@@ -24035,6 +24925,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemRegulationFilled",
@@ -24059,6 +24950,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemSearchFilled",
@@ -24087,6 +24979,7 @@ public partial class IconInfo
     [
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemSettingFilled",
@@ -24111,6 +25004,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemStorageFilled",
@@ -24147,6 +25041,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "SystemUnlockedFilled",
@@ -24171,6 +25066,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "TabFilled",
@@ -24195,6 +25091,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "Table1Filled",
@@ -24219,6 +25116,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "Table2Filled",
@@ -24243,6 +25141,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "TableAddFilled",
@@ -24267,6 +25166,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "TableFilled",
@@ -24279,6 +25179,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "TableSplitFilled",
@@ -24315,6 +25216,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "TabletFilled",
@@ -24339,6 +25241,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "TagFilled",
@@ -24351,6 +25254,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "TagStateFilled",
@@ -24387,6 +25291,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "TangerinrFilled",
@@ -24411,6 +25316,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "TapeFilled",
@@ -24435,6 +25341,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "Task1Filled",
@@ -24471,6 +25378,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "TaskAddFilled",
@@ -24507,6 +25415,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "TaskCheckedFilled",
@@ -24531,6 +25440,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "TaskDoubleFilled",
@@ -24555,6 +25465,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "TaskErrorFilled",
@@ -24579,6 +25490,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "TaskFilled",
@@ -24591,6 +25503,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "TaskLocationFilled",
@@ -24615,6 +25528,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "TaskMarkedFilled",
@@ -24639,6 +25553,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "TaskSettingFilled",
@@ -24663,6 +25578,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "TaskTimeFilled",
@@ -24687,6 +25603,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "TaskVisibleFilled",
@@ -24723,6 +25640,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "TeaFilled",
@@ -24747,6 +25665,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "TeahouseFilled",
@@ -24771,6 +25690,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "TemplateFilled",
@@ -24795,6 +25715,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "TempleFilled",
@@ -24819,6 +25740,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "TerminalRectangle1Filled",
@@ -24843,6 +25765,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "TerminalRectangleFilled",
@@ -24867,6 +25790,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Development",
             CategoryChinese = "开发",
             ClassName = "TerminalWindowFilled",
@@ -24903,6 +25827,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Document",
             CategoryChinese = "文档",
             ClassName = "TextDrawingFilled",
@@ -24951,6 +25876,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "TextboxFilled",
@@ -25071,6 +25997,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "TheatersFilled",
@@ -25095,6 +26022,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "ThumbDown1Filled",
@@ -25119,6 +26047,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "ThumbDown2Filled",
@@ -25143,6 +26072,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ThumbDownFilled",
@@ -25167,6 +26097,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "ThumbUp1Filled",
@@ -25191,6 +26122,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "ThumbUp2Filled",
@@ -25215,6 +26147,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ThumbUpFilled",
@@ -25251,6 +26184,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "ThunderstormNightFilled",
@@ -25275,6 +26209,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Weather",
             CategoryChinese = "天气",
             ClassName = "ThunderstormSunnyFilled",
@@ -25315,6 +26250,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "File",
             CategoryChinese = "文件",
             ClassName = "TicketFilled",
@@ -25339,6 +26275,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Alert",
             CategoryChinese = "警报",
             ClassName = "TimeFilled",
@@ -25363,6 +26300,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "TipsDoubleFilled",
@@ -25387,6 +26325,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Communication",
             CategoryChinese = "沟通",
             ClassName = "TipsFilled",
@@ -25411,6 +26350,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "TomatoFilled",
@@ -25435,6 +26375,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ToolsCircleFilled",
@@ -25459,6 +26400,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ToolsFilled",
@@ -25495,6 +26437,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Tower1Filled",
@@ -25519,6 +26462,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Tower2Filled",
@@ -25543,6 +26487,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Tower3Filled",
@@ -25567,6 +26512,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "TowerClockFilled",
@@ -25591,6 +26537,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "TowerFilled",
@@ -25615,6 +26562,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "TownFilled",
@@ -25639,6 +26587,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "TrafficEventsFilled",
@@ -25663,6 +26612,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Maps",
             CategoryChinese = "地图",
             ClassName = "TrafficFilled",
@@ -25687,6 +26637,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Design",
             CategoryChinese = "设计",
             ClassName = "Transform1Filled",
@@ -25735,6 +26686,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "TransformFilled",
@@ -25783,6 +26735,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "TreeCatalogFilled",
@@ -25819,6 +26772,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "TreeRoundDotFilled",
@@ -25831,6 +26785,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "TreeRoundDotVerticalFilled",
@@ -25867,6 +26822,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "TreeSquareDotFilled",
@@ -25879,6 +26835,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "TreeSquareDotVerticalFilled",
@@ -25939,6 +26896,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "Tv1Filled",
@@ -25963,6 +26921,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "Tv2Filled",
@@ -25987,6 +26946,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "TvFilled",
@@ -26011,6 +26971,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "TypographyFilled",
@@ -26035,6 +26996,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "Uncomfortable1Filled",
@@ -26059,6 +27021,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "Uncomfortable2Filled",
@@ -26083,6 +27046,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "UncomfortableFilled",
@@ -26107,6 +27071,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "UndertakeDeliveryFilled",
@@ -26131,6 +27096,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "UndertakeEnvironmentProtectionFilled",
@@ -26155,6 +27121,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "UndertakeFilled",
@@ -26167,6 +27134,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "UndertakeHoldUpFilled",
@@ -26191,6 +27159,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "UndertakeTransactionFilled",
@@ -26251,6 +27220,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "Unhappy1Filled",
@@ -26275,6 +27245,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "UnhappyFilled",
@@ -26299,6 +27270,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "UninstallFilled",
@@ -26359,6 +27331,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "UsbFilled",
@@ -26383,6 +27356,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "User1Filled",
@@ -26407,6 +27381,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserAddFilled",
@@ -26431,6 +27406,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserArrowDownFilled",
@@ -26455,6 +27431,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserArrowLeftFilled",
@@ -26479,6 +27456,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserArrowRightFilled",
@@ -26507,6 +27485,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserArrowUpFilled",
@@ -26531,6 +27510,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserAvatarFilled",
@@ -26555,6 +27535,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserBlockedFilled",
@@ -26579,6 +27560,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserBusinessFilled",
@@ -26603,6 +27585,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserChecked1Filled",
@@ -26627,6 +27610,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserCheckedFilled",
@@ -26651,6 +27635,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserCircleFilled",
@@ -26675,6 +27660,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserClearFilled",
@@ -26699,6 +27685,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserError1Filled",
@@ -26723,6 +27710,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserFilled",
@@ -26735,6 +27723,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserInvisibleFilled",
@@ -26759,6 +27748,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserListFilled",
@@ -26783,6 +27773,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserLockedFilled",
@@ -26807,6 +27798,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserMarkedFilled",
@@ -26831,6 +27823,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserPasswordFilled",
@@ -26855,6 +27848,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserSafetyFilled",
@@ -26879,6 +27873,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserSearchFilled",
@@ -26903,6 +27898,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserSettingFilled",
@@ -26927,6 +27923,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserTalk1Filled",
@@ -26951,6 +27948,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserTalkFilled",
@@ -26963,6 +27961,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserTalkOff1Filled",
@@ -26999,6 +27998,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserTimeFilled",
@@ -27023,6 +28023,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserTransmitFilled",
@@ -27047,6 +28048,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserUnknownFilled",
@@ -27071,6 +28073,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserUnlockedFilled",
@@ -27095,6 +28098,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserVipFilled",
@@ -27119,6 +28123,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UserVisibleFilled",
@@ -27155,6 +28160,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "UsercaseFilled",
@@ -27167,6 +28173,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "UsercaseLinkFilled",
@@ -27203,6 +28210,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UsergroupAddFilled",
@@ -27227,6 +28235,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UsergroupCircleFilled",
@@ -27251,6 +28260,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UsergroupClearFilled",
@@ -27275,6 +28285,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "UsergroupFilled",
@@ -27299,6 +28310,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "VehicleFilled",
@@ -27323,6 +28335,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "VerifiedFilled",
@@ -27347,6 +28360,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "User",
             CategoryChinese = "用户",
             ClassName = "VerifyFilled",
@@ -27371,6 +28385,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Component",
             CategoryChinese = "组件",
             ClassName = "VerticalFilled",
@@ -27395,6 +28410,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "VideoCamera1Filled",
@@ -27419,6 +28435,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "VideoCamera2Filled",
@@ -27443,6 +28460,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "VideoCameraDollarFilled",
@@ -27467,6 +28485,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "VideoCameraFilled",
@@ -27479,6 +28498,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "VideoCameraMinusFilled",
@@ -27503,6 +28523,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "VideoCameraMusicFilled",
@@ -27527,6 +28548,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "VideoCameraOffFilled",
@@ -27563,6 +28585,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "VideoFilled",
@@ -27575,6 +28598,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Media",
             CategoryChinese = "媒体",
             ClassName = "VideoLibraryFilled",
@@ -27611,6 +28635,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ViewAgendaFilled",
@@ -27647,6 +28672,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ViewGanttFilled",
@@ -27671,6 +28697,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ViewImageFilled",
@@ -27699,6 +28726,7 @@ public partial class IconInfo
     [
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ViewInArFilled",
@@ -27735,6 +28763,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "ViewModuleFilled",
@@ -27759,6 +28788,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Charts",
             CategoryChinese = "图表",
             ClassName = "ViewOrganizationFilled",
@@ -27783,6 +28813,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Image",
             CategoryChinese = "图片",
             ClassName = "VisualRecognitionFilled",
@@ -27819,6 +28850,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "WalletFilled",
@@ -27843,6 +28875,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "WatchFilled",
@@ -27867,6 +28900,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Foods",
             CategoryChinese = "食品",
             ClassName = "WatermelonFilled",
@@ -27891,6 +28925,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "WaveByeFilled",
@@ -27915,6 +28950,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "WaveLeftFilled",
@@ -27939,6 +28975,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Gestures",
             CategoryChinese = "手势",
             ClassName = "WaveRightFilled",
@@ -27963,6 +29000,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "Wealth1Filled",
@@ -27987,6 +29025,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "WealthFilled",
@@ -28011,6 +29050,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "System",
             CategoryChinese = "系统",
             ClassName = "WebFilled",
@@ -28035,6 +29075,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "WidgetFilled",
@@ -28059,6 +29100,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "Wifi1Filled",
@@ -28083,6 +29125,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "WifiNoFilled",
@@ -28107,6 +29150,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Device",
             CategoryChinese = "设备",
             ClassName = "WifiOff1Filled",
@@ -28155,6 +29199,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "Window1Filled",
@@ -28179,6 +29224,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Buildings",
             CategoryChinese = "建筑",
             ClassName = "WindowFilled",
@@ -28227,6 +29273,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "WinkFilled",
@@ -28251,6 +29298,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "WorkFilled",
@@ -28263,6 +29311,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "WorkHistoryFilled",
@@ -28287,6 +29336,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "WorkOffFilled",
@@ -28323,6 +29373,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Emoji",
             CategoryChinese = "表情",
             ClassName = "WrySmileFilled",
@@ -28347,6 +29398,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ZoomInFilled",
@@ -28371,6 +29423,7 @@ public partial class IconInfo
         },
         new IconInfo()
         {
+            IsFillOnly = true,
             Category = "Action",
             CategoryChinese = "行动",
             ClassName = "ZoomOutFilled",

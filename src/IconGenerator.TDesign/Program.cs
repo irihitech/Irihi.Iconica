@@ -54,6 +54,7 @@ foreach (var svgFile in svgFiles)
         var meta = manifest.GetValueOrDefault(iconName);
         iconsInfo.Add(new IconInfo
         {
+            IsFillOnly = !hasStroke,
             ClassName = className,
             Name = iconName,
             Category = meta?.Category ?? "Other",
@@ -315,6 +316,7 @@ static string GenerateDemoDocument(List<IconInfo> icons)
             var icon = icons[i];
             sb.AppendLine("        new IconInfo()");
             sb.AppendLine("        {");
+            if (icon.IsFillOnly) sb.AppendLine("            IsFillOnly = true,");
             if (icon.Category.Length > 0) sb.AppendLine($"            Category = \"{icon.Category}\",");
             if (icon.CategoryCN.Length > 0) sb.AppendLine($"            CategoryChinese = \"{icon.CategoryCN}\",");
             sb.AppendLine($"            ClassName = \"{icon.ClassName}\",");
