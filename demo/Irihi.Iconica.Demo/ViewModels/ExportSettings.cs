@@ -9,8 +9,10 @@ namespace Irihi.Iconica.Demo.ViewModels;
 
 public record ExportColor(string Property, string LightColor, string DarkColor);
 
-public interface IExportSettings
+public interface IExportSettings : System.ComponentModel.INotifyPropertyChanged
 {
+    IExportSettings Snapshot();
+    bool IsDark { get; }
     double Size { get; }
     double StrokeWidth { get; }
     StrokeOptions? Stroke => null;

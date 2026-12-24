@@ -46,8 +46,13 @@ public partial class IconParkSettingPanelViewModel : ObservableObject, IExportSe
     [ObservableProperty] public partial double Size { get; set; }
     [ObservableProperty] public partial double StrokeWidth { get; set; }
 
-    public IconParkSettingPanelViewModel()
+    private readonly IMessenger? _gallery;
+
+    public IconParkSettingPanelViewModel() : this(WeakReferenceMessenger.Default) { }
+
+    private IconParkSettingPanelViewModel(IMessenger? gallery)
     {
+        _gallery = gallery;
         WeakReferenceMessenger.Default.Register<IconParkSettingPanelViewModel, ThemeVariant>(this, OnActualThemeChanged);
         Size = 24;
         StrokeWidth = 4;
@@ -55,7 +60,7 @@ public partial class IconParkSettingPanelViewModel : ObservableObject, IExportSe
 
     partial void OnOuterStrokeColorChanged(Color? value)
     {
-        WeakReferenceMessenger.Default.Send(new ColorResourceChangeMessage(value, nameof(OuterStrokeColor)),
+        _gallery?.Send(new ColorResourceChangeMessage(value, nameof(OuterStrokeColor)),
             MessengerChannels.IconPark);
         if (_currentThemeVariant == ThemeVariant.Light)
         {
@@ -69,7 +74,7 @@ public partial class IconParkSettingPanelViewModel : ObservableObject, IExportSe
 
     partial void OnOuterFillColorChanged(Color? value)
     {
-        WeakReferenceMessenger.Default.Send(new ColorResourceChangeMessage(value, nameof(OuterFillColor)),
+        _gallery?.Send(new ColorResourceChangeMessage(value, nameof(OuterFillColor)),
             MessengerChannels.IconPark);
         if (_currentThemeVariant == ThemeVariant.Light)
         {
@@ -83,7 +88,7 @@ public partial class IconParkSettingPanelViewModel : ObservableObject, IExportSe
 
     partial void OnInnerStrokeColorChanged(Color? value)
     {
-        WeakReferenceMessenger.Default.Send(new ColorResourceChangeMessage(value, nameof(InnerStrokeColor)),
+        _gallery?.Send(new ColorResourceChangeMessage(value, nameof(InnerStrokeColor)),
             MessengerChannels.IconPark);
         if (_currentThemeVariant == ThemeVariant.Light)
         {
@@ -97,7 +102,7 @@ public partial class IconParkSettingPanelViewModel : ObservableObject, IExportSe
 
     partial void OnInnerFillColorChanged(Color? value)
     {
-        WeakReferenceMessenger.Default.Send(new ColorResourceChangeMessage(value, nameof(InnerFillColor)),
+        _gallery?.Send(new ColorResourceChangeMessage(value, nameof(InnerFillColor)),
             MessengerChannels.IconPark);
         if (_currentThemeVariant == ThemeVariant.Light)
         {
@@ -111,7 +116,7 @@ public partial class IconParkSettingPanelViewModel : ObservableObject, IExportSe
 
     partial void OnFallbackColorChanged(Color? value)
     {
-        WeakReferenceMessenger.Default.Send(new ColorResourceChangeMessage(value, nameof(FallbackColor)),
+        _gallery?.Send(new ColorResourceChangeMessage(value, nameof(FallbackColor)),
             MessengerChannels.IconPark);
         if (_currentThemeVariant == ThemeVariant.Light)
         {
@@ -125,17 +130,17 @@ public partial class IconParkSettingPanelViewModel : ObservableObject, IExportSe
 
     partial void OnSizeChanged(double value)
     {
-        WeakReferenceMessenger.Default.Send(new SizeResourceChangeMessage(value), MessengerChannels.IconPark);
+        _gallery?.Send(new SizeResourceChangeMessage(value), MessengerChannels.IconPark);
     }
 
     partial void OnStrokeWidthChanged(double value)
     {
-        WeakReferenceMessenger.Default.Send(new StrokeWidthResourceChangeMessage(value), MessengerChannels.IconPark);
+        _gallery?.Send(new StrokeWidthResourceChangeMessage(value), MessengerChannels.IconPark);
     }
 
     partial void OnSelectedModeChanged(IconMode value)
     {
-        WeakReferenceMessenger.Default.Send(new ModeResourceChangeMessage(value), MessengerChannels.IconPark);
+        _gallery?.Send(new ModeResourceChangeMessage(value), MessengerChannels.IconPark);
     }
 
     [RelayCommand]
@@ -166,6 +171,7 @@ public partial class IconParkSettingPanelViewModel : ObservableObject, IExportSe
     private void OnActualThemeChanged(IconParkSettingPanelViewModel recipient, ThemeVariant message)
     {
         _currentThemeVariant = message;
+        OnPropertyChanged(nameof(IsDark));
         if (message == ThemeVariant.Light)
         {
             InnerFillColor = _lightInnerFillColor;
@@ -196,6 +202,32 @@ public partial class IconParkSettingPanelViewModel : ObservableObject, IExportSe
         [IconMode.Line, IconMode.Fill, IconMode.TwoTone, IconMode.MultiColor];
 
     #endregion
+
+    // Comparison edits follow theme switches but never broadcast to the library page.
+    public IExportSettings Snapshot()
+    {
+        var copy = new IconParkSettingPanelViewModel(null)
+        {
+            Size = Size,
+            _lightOuterStrokeColor = this._lightOuterStrokeColor,
+            _lightOuterFillColor = this._lightOuterFillColor,
+            _lightInnerStrokeColor = this._lightInnerStrokeColor,
+            _lightInnerFillColor = this._lightInnerFillColor,
+            _lightFallbackColor = this._lightFallbackColor,
+            _darkOuterStrokeColor = this._darkOuterStrokeColor,
+            _darkOuterFillColor = this._darkOuterFillColor,
+            _darkInnerStrokeColor = this._darkInnerStrokeColor,
+            _darkInnerFillColor = this._darkInnerFillColor,
+            _darkFallbackColor = this._darkFallbackColor,
+            SelectedMode = SelectedMode,
+            StrokeWidth = StrokeWidth,
+            Stroke = { Cap = Stroke.Cap, Join = Stroke.Join },
+        };
+        copy.OnActualThemeChanged(copy, _currentThemeVariant ?? ThemeVariant.Light);
+        return copy;
+    }
+
+    public bool IsDark => _currentThemeVariant == ThemeVariant.Dark;
 
     #region IExportSettings
 

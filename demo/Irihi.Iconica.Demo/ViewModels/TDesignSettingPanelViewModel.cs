@@ -41,8 +41,13 @@ public partial class TDesignSettingPanelViewModel : ObservableObject, IExportSet
     [ObservableProperty] public partial double Size { get; set; }
     [ObservableProperty] public partial double StrokeWidth { get; set; }
 
-    public TDesignSettingPanelViewModel()
+    private readonly IMessenger? _gallery;
+
+    public TDesignSettingPanelViewModel() : this(WeakReferenceMessenger.Default) { }
+
+    private TDesignSettingPanelViewModel(IMessenger? gallery)
     {
+        _gallery = gallery;
         WeakReferenceMessenger.Default.Register<TDesignSettingPanelViewModel, ThemeVariant>(this, OnActualThemeChanged);
         Size = 24;
         StrokeWidth = 2;
@@ -50,45 +55,45 @@ public partial class TDesignSettingPanelViewModel : ObservableObject, IExportSet
 
     partial void OnFill1ColorChanged(Color? value)
     {
-        WeakReferenceMessenger.Default.Send(new ColorResourceChangeMessage(value, nameof(Fill1Color)),
+        _gallery?.Send(new ColorResourceChangeMessage(value, nameof(Fill1Color)),
             MessengerChannels.TDesign);
         SaveToThemeCache(value, ref _lightFill1Color, ref _darkFill1Color);
     }
 
     partial void OnFill2ColorChanged(Color? value)
     {
-        WeakReferenceMessenger.Default.Send(new ColorResourceChangeMessage(value, nameof(Fill2Color)),
+        _gallery?.Send(new ColorResourceChangeMessage(value, nameof(Fill2Color)),
             MessengerChannels.TDesign);
         SaveToThemeCache(value, ref _lightFill2Color, ref _darkFill2Color);
     }
 
     partial void OnStroke1ColorChanged(Color? value)
     {
-        WeakReferenceMessenger.Default.Send(new ColorResourceChangeMessage(value, nameof(Stroke1Color)),
+        _gallery?.Send(new ColorResourceChangeMessage(value, nameof(Stroke1Color)),
             MessengerChannels.TDesign);
         SaveToThemeCache(value, ref _lightStroke1Color, ref _darkStroke1Color);
     }
 
     partial void OnStroke2ColorChanged(Color? value)
     {
-        WeakReferenceMessenger.Default.Send(new ColorResourceChangeMessage(value, nameof(Stroke2Color)),
+        _gallery?.Send(new ColorResourceChangeMessage(value, nameof(Stroke2Color)),
             MessengerChannels.TDesign);
         SaveToThemeCache(value, ref _lightStroke2Color, ref _darkStroke2Color);
     }
 
     partial void OnSizeChanged(double value)
     {
-        WeakReferenceMessenger.Default.Send(new SizeResourceChangeMessage(value), MessengerChannels.TDesign);
+        _gallery?.Send(new SizeResourceChangeMessage(value), MessengerChannels.TDesign);
     }
 
     partial void OnStrokeWidthChanged(double value)
     {
-        WeakReferenceMessenger.Default.Send(new StrokeWidthResourceChangeMessage(value), MessengerChannels.TDesign);
+        _gallery?.Send(new StrokeWidthResourceChangeMessage(value), MessengerChannels.TDesign);
     }
 
     partial void OnSelectedModeChanged(IconMode value)
     {
-        WeakReferenceMessenger.Default.Send(new TDesignModeResourceChangeMessage(value), MessengerChannels.TDesign);
+        _gallery?.Send(new TDesignModeResourceChangeMessage(value), MessengerChannels.TDesign);
     }
 
     private void SaveToThemeCache(Color? value, ref Color? light, ref Color? dark)
@@ -136,6 +141,7 @@ public partial class TDesignSettingPanelViewModel : ObservableObject, IExportSet
     private void OnActualThemeChanged(TDesignSettingPanelViewModel recipient, ThemeVariant message)
     {
         _currentThemeVariant = message;
+        OnPropertyChanged(nameof(IsDark));
         if (message == ThemeVariant.Light)
         {
             Fill1Color = _lightFill1Color;
@@ -168,6 +174,31 @@ public partial class TDesignSettingPanelViewModel : ObservableObject, IExportSet
         [IconMode.OutlineSingle, IconMode.OutlineDouble, IconMode.FilledDouble, IconMode.FilledMultiple];
 
     #endregion
+
+    // Comparison edits follow theme switches but never broadcast to the library page.
+    public IExportSettings Snapshot()
+    {
+        var copy = new TDesignSettingPanelViewModel(null)
+        {
+            Size = Size,
+            _lightFill1Color = this._lightFill1Color,
+            _lightFill2Color = this._lightFill2Color,
+            _lightStroke1Color = this._lightStroke1Color,
+            _lightStroke2Color = this._lightStroke2Color,
+            _darkFill1Color = this._darkFill1Color,
+            _darkFill2Color = this._darkFill2Color,
+            _darkStroke1Color = this._darkStroke1Color,
+            _darkStroke2Color = this._darkStroke2Color,
+            SelectedMode = SelectedMode,
+            StrokeWidth = StrokeWidth,
+            Stroke = { Cap = Stroke.Cap, Join = Stroke.Join },
+            IsFillOnly = IsFillOnly,
+        };
+        copy.OnActualThemeChanged(copy, _currentThemeVariant ?? ThemeVariant.Light);
+        return copy;
+    }
+
+    public bool IsDark => _currentThemeVariant == ThemeVariant.Dark;
 
     #region IExportSettings
 

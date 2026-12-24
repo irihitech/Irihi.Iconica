@@ -33,22 +33,27 @@ public partial class SemiSettingPanelViewModel : ObservableObject, IExportSettin
     /// </summary>
     double IExportSettings.StrokeWidth => 2;
 
-    public SemiSettingPanelViewModel()
+    private readonly IMessenger? _gallery;
+
+    public SemiSettingPanelViewModel() : this(WeakReferenceMessenger.Default) { }
+
+    private SemiSettingPanelViewModel(IMessenger? gallery)
     {
+        _gallery = gallery;
         WeakReferenceMessenger.Default.Register<SemiSettingPanelViewModel, ThemeVariant>(this, OnActualThemeChanged);
         Size = 24;
     }
 
     partial void OnPrimaryColorChanged(Color? value)
     {
-        WeakReferenceMessenger.Default.Send(new ColorResourceChangeMessage(value, nameof(PrimaryColor)),
+        _gallery?.Send(new ColorResourceChangeMessage(value, nameof(PrimaryColor)),
             MessengerChannels.Semi);
         SaveToThemeCache(value, ref _lightPrimaryColor, ref _darkPrimaryColor);
     }
 
     partial void OnSecondaryColorChanged(Color? value)
     {
-        WeakReferenceMessenger.Default.Send(new ColorResourceChangeMessage(value, nameof(SecondaryColor)),
+        _gallery?.Send(new ColorResourceChangeMessage(value, nameof(SecondaryColor)),
             MessengerChannels.Semi);
         SaveToThemeCache(value, ref _lightSecondaryColor, ref _darkSecondaryColor);
     }
@@ -64,7 +69,7 @@ public partial class SemiSettingPanelViewModel : ObservableObject, IExportSettin
 
     partial void OnSizeChanged(double value)
     {
-        WeakReferenceMessenger.Default.Send(new SizeResourceChangeMessage(value), MessengerChannels.Semi);
+        _gallery?.Send(new SizeResourceChangeMessage(value), MessengerChannels.Semi);
     }
 
     private void SaveToThemeCache(Color? value, ref Color? light, ref Color? dark)
@@ -98,6 +103,7 @@ public partial class SemiSettingPanelViewModel : ObservableObject, IExportSettin
     private void OnActualThemeChanged(SemiSettingPanelViewModel recipient, ThemeVariant message)
     {
         _currentThemeVariant = message;
+        OnPropertyChanged(nameof(IsDark));
         if (message == ThemeVariant.Light)
         {
             PrimaryColor = _lightPrimaryColor;
@@ -109,6 +115,25 @@ public partial class SemiSettingPanelViewModel : ObservableObject, IExportSettin
             SecondaryColor = _darkSecondaryColor;
         }
     }
+
+    // Comparison edits follow theme switches but never broadcast to the library page.
+    public IExportSettings Snapshot()
+    {
+        var copy = new SemiSettingPanelViewModel(null)
+        {
+            Size = Size,
+            _lightPrimaryColor = this._lightPrimaryColor,
+            _lightSecondaryColor = this._lightSecondaryColor,
+            _darkPrimaryColor = this._darkPrimaryColor,
+            _darkSecondaryColor = this._darkSecondaryColor,
+            ShowColors = ShowColors,
+            ShowSecondaryColor = ShowSecondaryColor,
+        };
+        copy.OnActualThemeChanged(copy, _currentThemeVariant ?? ThemeVariant.Light);
+        return copy;
+    }
+
+    public bool IsDark => _currentThemeVariant == ThemeVariant.Dark;
 
     #region IExportSettings
 
