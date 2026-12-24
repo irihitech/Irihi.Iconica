@@ -5,133 +5,39 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:u="https://irihi.tech/ursa"
+    xmlns:views="using:Irihi.Iconica.Demo.Views"
     xmlns:viewModels="clr-namespace:Irihi.Iconica.Demo.ViewModels"
-    xmlns:converters="clr-namespace:Avalonia.Controls.Converters;assembly=Avalonia.Controls.ColorPicker"
-    Width="400"
     x:DataType="viewModels:SemiSettingPanelViewModel"
     mc:Ignorable="d">
-    <UserControl.Resources>
-        <converters:ColorToHexConverter x:Key="SettingColorToHexConverter" AlphaPosition="Trailing" />
-    </UserControl.Resources>
-    <Design.DataContext>
-        <viewModels:SemiSettingPanelViewModel />
-    </Design.DataContext>
-    <Border Theme="{DynamicResource CardBorder}">
-        <ScrollViewer Theme="{DynamicResource StaticScrollViewer}">
-            <u:Form HorizontalAlignment="Stretch">
-                <u:FormItem Label="图标大小">
-                    <DockPanel LastChildFill="True">
-                        <u:NumericDoubleUpDown
-                            Width="100"
-                            AllowDrag="True"
-                            DockPanel.Dock="Right"
-                            Maximum="{Binding #size.Maximum}"
-                            Minimum="{Binding #size.Minimum}"
-                            Value="{Binding #size.Value}" />
-                        <Slider
-                            Name="size"
-                            Margin="0,0,8,0"
-                            HorizontalAlignment="Stretch"
-                            VerticalAlignment="Center"
-                            IsSnapToTickEnabled="True"
-                            Maximum="128"
-                            Minimum="12"
-                            TickFrequency="1"
-                            Value="{Binding Size}" />
-                    </DockPanel>
-                </u:FormItem>
-                <u:SelectionList
-                    Name="group"
-                    u:FormItem.Label="图标族"
-                    ItemsSource="{Binding Groups}"
-                    SelectedItem="{Binding SelectedGroup}">
-                    <u:SelectionList.Styles>
-                        <Style Selector="ListBoxItem">
-                            <Setter Property="Padding" Value="4" />
-                            <Setter Property="Margin" Value="4" />
-                        </Style>
-                    </u:SelectionList.Styles>
-                    <u:SelectionList.ItemsPanel>
-                        <ItemsPanelTemplate>
-                            <UniformGrid Rows="1" Columns="4" />
-                        </ItemsPanelTemplate>
-                    </u:SelectionList.ItemsPanel>
-                </u:SelectionList>
-                <u:FormItem NoLabel="True">
-                    <UniformGrid Columns="2">
-                        <UniformGrid.Styles>
-                            <Style Selector="ColorPicker">
-                                <Setter Property="Padding" Value="0" />
-                            </Style>
-                            <Style Selector="ColorPicker DropDownButton">
-                                <Setter Property="Padding" Value="0" />
-                                <Setter Property="HorizontalAlignment" Value="Stretch" />
-                                <Style Selector="^ /template/ PathIcon">
-                                    <Setter Property="IsVisible" Value="False" />
-                                </Style>
-                            </Style>
-                            <Style Selector="Grid.Root">
-                                <Setter Property="Margin" Value="8 4" />
-                            </Style>
-                        </UniformGrid.Styles>
-                        <Grid
-                            Classes="Root"
-                            ColumnDefinitions="Auto, *"
-                            RowDefinitions="*, *">
-                            <TextBlock
-                                Grid.Row="0"
-                                Grid.Column="0"
-                                VerticalAlignment="Center"
-                                Text="主色" />
-                            <SelectableTextBlock
-                                Grid.Row="0"
-                                Grid.Column="1"
-                                Margin="8,0,0,0"
-                                HorizontalAlignment="Right"
-                                VerticalAlignment="Center"
-                                Text="{Binding PrimaryColor,Converter={StaticResource SettingColorToHexConverter},ConverterParameter={x:False},StringFormat='#{0}'}" />
-                            <ColorPicker
-                                Grid.Row="1"
-                                Grid.Column="0"
-                                Grid.ColumnSpan="2"
-                                Width="{x:Static x:Double.NaN}"
-                                HorizontalAlignment="Stretch"
-                                Color="{Binding PrimaryColor}" />
-                        </Grid>
-                        <Grid
-                            Classes="Root"
-                            ColumnDefinitions="Auto, *"
-                            RowDefinitions="*, *"
-                            IsVisible="{Binding ShowSecondaryColor}">
-                            <TextBlock
-                                Grid.Row="0"
-                                Grid.Column="0"
-                                VerticalAlignment="Center"
-                                Text="强调色" />
-                            <SelectableTextBlock
-                                Grid.Row="0"
-                                Grid.Column="1"
-                                Margin="8,0,0,0"
-                                HorizontalAlignment="Right"
-                                VerticalAlignment="Center"
-                                Text="{Binding SecondaryColor,Converter={StaticResource SettingColorToHexConverter},ConverterParameter={x:False},StringFormat='#{0}'}" />
-                            <ColorPicker
-                                Grid.Row="1"
-                                Grid.Column="0"
-                                Grid.ColumnSpan="2"
-                                Width="{x:Static x:Double.NaN}"
-                                HorizontalAlignment="Stretch"
-                                Color="{Binding SecondaryColor}" />
-                        </Grid>
-                    </UniformGrid>
-                </u:FormItem>
-                <Button
-                    HorizontalAlignment="Stretch"
-                    u:FormItem.NoLabel="True"
-                    Classes="Tertiary"
-                    Command="{Binding ResetCommand}"
-                    Content="还原色彩" />
-            </u:Form>
-        </ScrollViewer>
-    </Border>
+    <StackPanel Spacing="14">
+        <StackPanel Spacing="6">
+            <TextBlock Text="图标大小" />
+            <Grid ColumnDefinitions="*,76" ColumnSpacing="14">
+                <Slider Minimum="{Binding #SizeInput.Minimum}" Maximum="{Binding #SizeInput.Maximum}"
+                        TickFrequency="{Binding #SizeInput.Step}" SmallChange="{Binding #SizeInput.Step}"
+                        LargeChange="{Binding #SizeInput.Step}" IsSnapToTickEnabled="True"
+                        VerticalAlignment="Center" Value="{Binding Size, Mode=TwoWay}" />
+                <u:NumericDoubleUpDown Grid.Column="1" Name="SizeInput" AllowDrag="True"
+                                       Minimum="12" Maximum="128" Step="1" Value="{Binding Size, Mode=TwoWay}" />
+            </Grid>
+        </StackPanel>
+        <Separator />
+        <UniformGrid Columns="2" Margin="-6,0" IsVisible="{Binding ShowColors}">
+            <StackPanel Margin="6,4" Spacing="5">
+                <TextBlock FontSize="12" Opacity="0.8" Text="主色" />
+                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8">
+                    <ColorPicker Classes="swatch" Color="{Binding PrimaryColor, Mode=TwoWay}" />
+                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding PrimaryColor, Mode=TwoWay, Converter={StaticResource HexColor}, UpdateSourceTrigger=LostFocus}" />
+                </Grid>
+            </StackPanel>
+            <StackPanel Margin="6,4" Spacing="5" IsVisible="{Binding ShowSecondaryColor}">
+                <TextBlock FontSize="12" Opacity="0.8" Text="强调色" />
+                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8">
+                    <ColorPicker Classes="swatch" Color="{Binding SecondaryColor, Mode=TwoWay}" />
+                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding SecondaryColor, Mode=TwoWay, Converter={StaticResource HexColor}, UpdateSourceTrigger=LostFocus}" />
+                </Grid>
+            </StackPanel>
+        </UniformGrid>
+        <Button HorizontalAlignment="Stretch" Classes="Tertiary" Content="重置配置" Command="{Binding ResetCommand}" />
+    </StackPanel>
 </UserControl>

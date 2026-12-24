@@ -4,7 +4,6 @@ using Avalonia.Interactivity;
 using Avalonia.Media.Immutable;
 using CommunityToolkit.Mvvm.Messaging;
 using Irihi.Iconica.Demo.Messages;
-using Irihi.Iconica.Demo.Models;
 using Irihi.Iconica.Demo.ViewModels;
 
 namespace Irihi.Iconica.Demo.Views;
@@ -22,16 +21,6 @@ public partial class TDesignPage : UserControl
             MessengerChannels.TDesign, OnStrokeWidthChanged);
         WeakReferenceMessenger.Default.Register<TDesignPage, TDesignModeResourceChangeMessage, string>(this,
             MessengerChannels.TDesign, OnModeChanged);
-        WeakReferenceMessenger.Default.Register<TDesignPage, TDesignVariantResourceChangeMessage, string>(this,
-            MessengerChannels.TDesign, OnVariantChanged);
-    }
-
-    private void OnVariantChanged(TDesignPage recipient, TDesignVariantResourceChangeMessage message)
-    {
-        if (DataContext is TDesignPageViewModel vm)
-        {
-            vm.Viewer.Filter = message.Value == IconVariant.Filled ? IconInfo.IsFilled : IconInfo.IsOutline;
-        }
     }
 
     private void OnModeChanged(TDesignPage recipient, TDesignModeResourceChangeMessage message)
@@ -64,6 +53,12 @@ public partial class TDesignPage : UserControl
     protected override void OnLoaded(RoutedEventArgs e)
     {
         base.OnLoaded(e);
+        if (DataContext is TDesignPageViewModel vm)
+        {
+            Resources["TDesignMode"] = vm.SettingPanel.SelectedMode;
+            Resources["IconSize"] = vm.SettingPanel.Size;
+            Resources["IconStrokeWidth"] = vm.SettingPanel.StrokeWidth;
+        }
         // 触发设置面板按当前主题重发颜色，校正本页资源。
         WeakReferenceMessenger.Default.Send(ActualThemeVariant);
     }

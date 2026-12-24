@@ -6,15 +6,21 @@ public class TDesignPageViewModel
 {
     public IconViewerViewModel Viewer { get; }
     public IconDetailViewModel Detail { get; }
-    public IExportSettings SettingPanel { get; }
+    public TDesignSettingPanelViewModel SettingPanel { get; }
 
     public TDesignPageViewModel()
     {
-        Viewer = new IconViewerViewModel(IconInfo.TDesignIconInfos, "IRIHI ICONICA 系列图标 - TDesign")
-        {
-            Filter = IconInfo.IsOutline
-        };
-        Detail = new IconDetailViewModel(IconInfo.TDesignIconInfos);
+        Detail = new IconDetailViewModel();
+        Viewer = new IconViewerViewModel(IconInfo.TDesignIconInfos, Detail,
+            new("Outline", IconInfo.IsOutline),
+            new("Filled", IconInfo.IsFilled));
         SettingPanel = new TDesignSettingPanelViewModel();
+        Detail.PropertyChanged += (_, _) => UpdateSettings();
+        UpdateSettings();
+    }
+
+    private void UpdateSettings()
+    {
+        SettingPanel.IsFillOnly = Detail.IconInfo?.IsFillOnly ?? true;
     }
 }

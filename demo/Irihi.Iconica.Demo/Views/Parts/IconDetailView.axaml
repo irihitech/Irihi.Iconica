@@ -10,8 +10,8 @@
     xmlns:semilabicon="https://irihi.tech/iconica/semi/lab"
     xmlns:tdicon="https://irihi.tech/iconica/tdesign"
     xmlns:u="https://irihi.tech/ursa"
+    xmlns:views="using:Irihi.Iconica.Demo.Views"
     xmlns:viewModels="clr-namespace:Irihi.Iconica.Demo.ViewModels"
-    Width="400"
     x:DataType="viewModels:IconDetailViewModel"
     mc:Ignorable="d">
     <UserControl.Styles>
@@ -36,7 +36,7 @@
             <Setter Property="Stroke2" Value="{DynamicResource Stroke2Color}" />
             <Setter Property="Fill2" Value="{DynamicResource Fill2Color}" />
         </Style>
-        <Style Selector=":is(semiicon|SemiIconBase)">
+        <Style Selector="ContentControl.preview :is(semiicon|SemiIconBase)">
             <Setter Property="Width" Value="{DynamicResource IconSize}" />
             <Setter Property="Height" Value="{DynamicResource IconSize}" />
             <Setter Property="Primary" Value="{DynamicResource PrimaryColor}" />
@@ -47,52 +47,50 @@
             <Setter Property="Height" Value="{DynamicResource IconSize}" />
         </Style>
     </UserControl.Styles>
-    <Border Theme="{DynamicResource CardBorder}">
-        <u:Form
-            Margin="0 48 0 0"
-            HorizontalAlignment="Stretch"
-            DataContext="{Binding IconInfo}"
-            IsVisible="{Binding $self.DataContext, Converter={x:Static ObjectConverters.IsNotNull}}"
-            LabelPosition="Left"
-            LabelWidth="*">
-            <ContentControl
-                MinWidth="128"
-                MinHeight="128"
-                HorizontalAlignment="Center"
-                u:FormItem.NoLabel="True"
-                Content="{Binding}"
-                ContentTemplate="{x:Static dataTemplates:IconDataTemplate.Instance}" />
-            <TextBlock Text="{Binding Title}" u:FormItem.Label="名称"/>
-            <SelectableTextBlock Text="{Binding ClassName}" u:FormItem.Label="类名" />
-            <u:FormItem Label="类别">
-                <StackPanel Orientation="Horizontal">
-                    <Label
-                        Classes="Solid Blue"
-                        Content="{Binding CategoryChinese}"
-                        Theme="{DynamicResource TagLabel}" />
-                    <Label
-                        Classes="Solid Blue"
-                        Content="{Binding Category}"
-                        Theme="{DynamicResource TagLabel}" />
+    <StackPanel Spacing="12">
+        <!-- Fixed height keeps the inspector from resizing when the icon size changes. -->
+        <ContentControl Classes="preview" Height="148" HorizontalAlignment="Center" VerticalAlignment="Center"
+                        Content="{Binding IconInfo}" ContentTemplate="{x:Static dataTemplates:IconDataTemplate.Instance}" />
+        <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+            <StackPanel Spacing="4">
+                <TextBlock FontSize="18" FontWeight="SemiBold" Text="{Binding IconInfo.Title}" TextWrapping="Wrap" />
+                <SelectableTextBlock IsVisible="{Binding IconInfo.HasDistinctClassName}" Opacity="0.75" Text="{Binding IconInfo.ClassName}" TextWrapping="Wrap" />
+            </StackPanel>
+            <Button Grid.Column="1" Click="OnCopyName" Theme="{DynamicResource GlyphButton}"
+                    Width="30" Height="32" ToolTip.Tip="复制类名" AutomationProperties.Name="复制类名">
+                <semiicon:Copy Width="17" Height="17" />
+            </Button>
+            <Button Grid.Column="2" Click="OnTogglePicked" Theme="{DynamicResource GlyphButton}"
+                    Width="32" Height="32" ToolTip.Tip="加入 / 移出已选" AutomationProperties.Name="加入 / 移出已选">
+                <Panel HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <semiicon:TickCircle Width="20" Height="20" IsVisible="{Binding !IconInfo.IsPicked}"
+                                         Primary="{DynamicResource SemiColorText2}" />
+                    <semiicon:TickCircle Width="20" Height="20" IsVisible="{Binding IconInfo.IsPicked}"
+                                         Primary="{DynamicResource ButtonDefaultPrimaryForeground}" />
+                </Panel>
+            </Button>
+        </Grid>
+        <ItemsControl ItemsSource="{Binding IconInfo.Tags}" Margin="0,0,-4,-4">
+            <ItemsControl.ItemsPanel>
+                <ItemsPanelTemplate>
+                    <WrapPanel />
+                </ItemsPanelTemplate>
+            </ItemsControl.ItemsPanel>
+            <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="x:String">
+                    <Label Theme="{StaticResource TagLabel}" Content="{Binding}" Margin="0,0,4,4" />
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="6">
+            <Button HorizontalAlignment="Stretch" Theme="{DynamicResource SolidButton}" Click="OnCopy">
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <semiicon:Copy Width="16" Height="16" />
+                    <TextBlock Text="复制 XAML" VerticalAlignment="Center" />
                 </StackPanel>
-            </u:FormItem>
-            <u:FormItem Label="标签">
-                <ItemsControl ItemsSource="{Binding Tag}">
-                    <ItemsControl.ItemsPanel>
-                        <ItemsPanelTemplate>
-                            <WrapPanel Orientation="Horizontal" />
-                        </ItemsPanelTemplate>
-                    </ItemsControl.ItemsPanel>
-                    <ItemsControl.ItemTemplate>
-                        <DataTemplate>
-                            <Label
-                                Classes="Light Blue"
-                                Content="{Binding}"
-                                Theme="{DynamicResource TagLabel}" />
-                        </DataTemplate>
-                    </ItemsControl.ItemTemplate>
-                </ItemsControl>
-            </u:FormItem>
-        </u:Form>
-    </Border>
+            </Button>
+            <Button Grid.Column="1" Name="ShowCode" Content="代码与样式"
+                    Command="{Binding $parent[views:MainView].((viewModels:MainWindowViewModel)DataContext).SaveDialogCommand}" />
+        </Grid>
+    </StackPanel>
 </UserControl>

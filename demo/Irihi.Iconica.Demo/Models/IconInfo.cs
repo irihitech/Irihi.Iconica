@@ -1,11 +1,20 @@
+using System.Linq;
 using System;
 using System.Collections.Generic;
 using Avalonia.Controls;
+using CommunityToolkit.Mvvm.ComponentModel;
 
 namespace Irihi.Iconica.Demo.Models;
 
-public partial class IconInfo
+public partial class IconInfo : ObservableObject
 {
+    [ObservableProperty] public partial bool IsSelected { get; set; }
+    // Collected by the multi-select "picked" scope; independent of the previewed icon.
+    [ObservableProperty] public partial bool IsPicked { get; set; }
+
+    public bool HasDistinctClassName => Title != ClassName;
+    public IReadOnlyList<string> Tags => new[] { CategoryChinese }.Concat(Tag).Distinct().ToList();
+
     public int Id { get; set; }
     public string Title { get; set; } = string.Empty;
     public string Name { get; set; } = string.Empty;

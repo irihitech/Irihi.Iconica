@@ -1,28 +1,24 @@
 <u:UrsaView xmlns="https://github.com/avaloniaui"
-            xmlns:semi="https://irihi.tech/semi"
             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
             xmlns:u="https://irihi.tech/ursa"
             xmlns:views="clr-namespace:Irihi.Iconica.Demo.Views"
             xmlns:vm="clr-namespace:Irihi.Iconica.Demo.ViewModels"
-            xmlns:iconpark="https://irihi.tech/iconica/iconpark"
             mc:Ignorable="d" d:DesignWidth="800"
             d:DesignHeight="450"
             x:DataType="vm:MainWindowViewModel"
             x:Class="Irihi.Iconica.Demo.Views.SingleView">
-    <u:UrsaView.RightContent>
-        <StackPanel Orientation="Horizontal">
-            <ComboBox
-                Background="Transparent"
-                MinWidth="100"
-                ItemsSource="{Binding PageNames}"
-                SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" />
-            <Button Theme="{DynamicResource BorderlessButton}" Classes="Tertiary" Padding="8" Command="{Binding SaveDialogCommand}">
-                <iconpark:Export Width="16" Height="16" Mode="Fill" StrokeWidth="6" OuterStroke="{DynamicResource {x:Static semi:PaletteKeys.Grey8}}" />
-            </Button>
-            <u:ThemeToggleButton IsThreeState="True" />
+    <u:UrsaView.LeftContent>
+        <StackPanel Orientation="Horizontal" Margin="12,0,0,0" Spacing="8"
+                    VerticalAlignment="Center" IsHitTestVisible="False">
+            <Image Width="20" Height="20" Source="{DynamicResource TitleLogo}" />
+            <TextBlock Text="ICONICA" FontSize="15" FontWeight="SemiBold" VerticalAlignment="Center" />
+            <TextBlock Text="灵活多变的 Avalonia 自绘图标库" FontSize="12" Opacity="0.7" VerticalAlignment="Center" />
         </StackPanel>
+    </u:UrsaView.LeftContent>
+    <u:UrsaView.RightContent>
+        <u:ThemeToggleButton IsThreeState="True" />
     </u:UrsaView.RightContent>
     <views:MainView />
 </u:UrsaView>

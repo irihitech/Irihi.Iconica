@@ -6,71 +6,72 @@ using Irihi.Iconica.Demo.Models;
 
 namespace Irihi.Iconica.Demo.ViewModels;
 
+public record IconFamily(string Name, Func<IconInfo, bool>? Matches = null);
+
 public partial class IconViewerViewModel : ObservableObject
 {
     private readonly IReadOnlyList<IconInfo> _source;
 
-    [ObservableProperty] public partial List<IconCategoryGroup> Groups { get; set; } = [];
-    [ObservableProperty] public partial List<IconInfo>? ActiveIconNames { get; set; }
-    [ObservableProperty] public partial List<IconInfo>? IconNames { get; set; }
-    [ObservableProperty] public partial string? SearchInput { get; set; }
-    [ObservableProperty] public partial string Title { get; set; }
-    [ObservableProperty] public partial Func<IconInfo, bool>? Filter { get; set; }
+    public IconDetailViewModel Detail { get; }
 
-    public IconViewerViewModel(IReadOnlyList<IconInfo> source, string title)
+    // The picked scope shows a snapshot taken on entry, so unpinning keeps the
+    // tile in place (frameless) until the scope is entered again.
+    private List<IconInfo> _pickedSnapshot = [];
+
+    [ObservableProperty] public partial int Scope { get; set; }
+    [ObservableProperty] public partial List<IconCategoryGroup> Groups { get; set; } = [];
+    [ObservableProperty] public partial string? SearchInput { get; set; }
+    public IReadOnlyList<IconFamily> Families { get; }
+    public bool HasFamilies => Families.Count > 0;
+    [ObservableProperty] public partial int FamilyIndex { get; set; }
+    [ObservableProperty] public partial string EmptyMessage { get; set; } = "";
+
+    public IconViewerViewModel(IReadOnlyList<IconInfo> source, IconDetailViewModel detail, params IconFamily[] families)
     {
         _source = source;
-        Title = title;
-    }
-
-    internal void OnLoad()
-    {
+        Families = families;
+        Detail = detail;
         Reload();
     }
 
-    partial void OnFilterChanged(Func<IconInfo, bool>? value)
+    partial void OnScopeChanged(int value)
     {
+        if (value == 1) _pickedSnapshot = _source.Where(i => i.IsPicked).ToList();
         Reload();
+    }
+    partial void OnFamilyIndexChanged(int value) => Reload();
+    partial void OnSearchInputChanged(string? value) => Reload();
+
+    public void Select(IconInfo icon)
+    {
+        Detail.IconInfo = icon;
+    }
+
+    public void TogglePicked(IconInfo icon)
+    {
+        icon.IsPicked = !icon.IsPicked;
     }
 
     private void Reload()
     {
-        var filtered = _source.Where(Filter ?? (_ => true)).ToList();
-        IconNames = filtered;
-        ActiveIconNames = ApplySearch(filtered);
-    }
-
-    partial void OnSearchInputChanged(string? value)
-    {
-        ActiveIconNames = ApplySearch(IconNames ?? []);
-    }
-
-    private List<IconInfo> ApplySearch(IEnumerable<IconInfo> source)
-    {
-        if (string.IsNullOrWhiteSpace(SearchInput))
+        var query = SearchInput?.Trim();
+        IEnumerable<IconInfo> source = Scope == 1 ? _pickedSnapshot : _source;
+        if (Families.ElementAtOrDefault(FamilyIndex)?.Matches is { } matches) source = source.Where(matches);
+        if (!string.IsNullOrEmpty(query))
         {
-            return [.. source];
+            bool Matches(string text) => text.Contains(query, StringComparison.OrdinalIgnoreCase);
+            source = source.Where(i => Matches(i.CategoryChinese) || Matches(i.Category) ||
+                Matches(i.Title) || Matches(i.ClassName) || i.Keywords.Any(Matches));
         }
 
-        return source.Where(n =>
-                n.CategoryChinese.Contains(SearchInput, StringComparison.OrdinalIgnoreCase) ||
-                n.Category.Contains(SearchInput, StringComparison.OrdinalIgnoreCase) ||
-                n.Keywords.Any(b => b.Contains(SearchInput, StringComparison.OrdinalIgnoreCase)))
-            .ToList();
-    }
+        var items = source.ToList();
+        if (Detail.IconInfo is not { } selected || !items.Contains(selected))
+            Detail.IconInfo = items.FirstOrDefault();
 
-
-    partial void OnActiveIconNamesChanged(List<IconInfo>? value)
-    {
-        if (value is null) return;
-        RebuildGroups();
-    }
-
-    private void RebuildGroups()
-    {
-        Groups = ActiveIconNames!
-            .GroupBy(i => i.Category)
-            .Select(g => new IconCategoryGroup(g.Key, g.First().CategoryChinese, g.ToList()))
-            .ToList();
+        EmptyMessage = items.Count > 0 ? "" : Scope == 1 && string.IsNullOrEmpty(query) ?
+            "暂无已选图标" : "没有匹配的图标";
+        Groups = items.GroupBy(i => i.Category)
+                .Select(g => new IconCategoryGroup(g.Key, g.First().CategoryChinese, g.ToList()))
+                .ToList();
     }
 }

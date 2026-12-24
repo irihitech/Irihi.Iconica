@@ -10,12 +10,14 @@ public class SemiPageViewModel
 
     public SemiPageViewModel()
     {
-        // Default to the Fill family; the toolbar selector keeps in sync via messages.
-        Viewer = new IconViewerViewModel(IconInfo.SemiIconInfos, "IRIHI ICONICA 系列图标 - Semi")
-        {
-            Filter = IconInfo.IsSemiFill,
-        };
-        Detail = new IconDetailViewModel(IconInfo.SemiIconInfos);
+        Detail = new IconDetailViewModel();
+        Viewer = new IconViewerViewModel(IconInfo.SemiIconInfos, Detail,
+            new("Fill", IconInfo.IsSemiFill),
+            new("Stroked", IconInfo.IsSemiStroked),
+            new("AI", IconInfo.IsSemiAi),
+            new("Lab", IconInfo.IsSemiLab));
         SettingPanel = new SemiSettingPanelViewModel();
+        Detail.PropertyChanged += (_, _) => SettingPanel.SetPreview(Detail.IconInfo);
+        SettingPanel.SetPreview(Detail.IconInfo);
     }
 }

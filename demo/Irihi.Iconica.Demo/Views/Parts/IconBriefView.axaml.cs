@@ -1,6 +1,8 @@
 using Avalonia.Controls;
 using Avalonia.Input;
-using CommunityToolkit.Mvvm.Messaging;
+using Avalonia.Interactivity;
+using Avalonia.VisualTree;
+using Irihi.Iconica.Demo.ViewModels;
 using Irihi.Iconica.Demo.Models;
 
 namespace Irihi.Iconica.Demo.Views;
@@ -12,11 +14,12 @@ public partial class IconBriefView : UserControl
         InitializeComponent();
     }
 
-    private void InputElement_OnPointerPressed(object? sender, PointerPressedEventArgs e)
+    private void OnTilePressed(object? sender, PointerPressedEventArgs e)
     {
-        if (DataContext is IconInfo info)
+        if (DataContext is IconInfo icon && this.FindAncestorOfType<IconViewer>()?.DataContext is IconViewerViewModel viewer)
         {
-            WeakReferenceMessenger.Default.Send(info);
+            viewer.Select(icon);
+            viewer.TogglePicked(icon);
         }
     }
 }

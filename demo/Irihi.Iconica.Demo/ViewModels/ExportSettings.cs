@@ -18,6 +18,7 @@ public interface IExportSettings
 {
     double Size { get; }
     double StrokeWidth { get; }
+    StrokeOptions? Stroke => null;
 
     /// <summary>XAML 命名空间，如 https://irihi.tech/iconica/iconpark。</summary>
     string XmlNamespace { get; }

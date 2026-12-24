@@ -1,4 +1,4 @@
-﻿using System.Threading.Tasks;
+using System.Threading.Tasks;
 using System.Windows.Input;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
@@ -20,8 +20,15 @@ public partial class MainWindowViewModel : ObservableObject
     public TDesignPageViewModel TDesignPage { get; }
     public SemiPageViewModel SemiPage { get; }
 
-    public string[] PageNames { get; } = ["IconPark", "TDesign", "Semi"];
+    public IconViewerViewModel Viewer => SelectedTabIndex switch
+    {
+        0 => IconParkPage.Viewer,
+        1 => TDesignPage.Viewer,
+        _ => SemiPage.Viewer
+    };
 
+    [ObservableProperty] public partial bool ListMode { get; set; }
+    [NotifyPropertyChangedFor(nameof(Viewer))]
     [ObservableProperty] public partial int SelectedTabIndex { get; set; }
     [ObservableProperty] public partial bool IconParkPageVisible { get; set; } = true;
     [ObservableProperty] public partial bool TDesignPageVisible { get; set; }
@@ -34,26 +41,25 @@ public partial class MainWindowViewModel : ObservableObject
         SemiPageVisible = value == 2;
     }
 
-    [RelayCommand]
-    private async Task OnSaveDialogAsync()
+    public ExportViewModel CreateExport()
     {
-        var settings = SelectedTabIndex switch
+        IExportSettings settings = SelectedTabIndex switch
         {
             0 => IconParkPage.SettingPanel,
             1 => TDesignPage.SettingPanel,
             _ => SemiPage.SettingPanel,
         };
-        var iconInfo = SelectedTabIndex switch
-        {
-            0 => IconParkPage.Detail.IconInfo,
-            1 => TDesignPage.Detail.IconInfo,
-            _ => SemiPage.Detail.IconInfo,
-        };
-        var vm = new ExportViewModel(settings, iconInfo);
+        return new ExportViewModel(settings, Viewer.Detail.IconInfo);
+    }
+
+    [RelayCommand]
+    private async Task OnSaveDialogAsync()
+    {
+        var vm = CreateExport();
         await OverlayDialog.ShowStandardAsync<ExportView, ExportViewModel>(vm,
             options: new OverlayDialogOptions
             {
-                Title = "获取样式",
+                Title = "代码与样式",
                 Buttons = DialogButton.None
             });
     }

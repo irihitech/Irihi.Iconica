@@ -2,6 +2,7 @@
     x:Class="Irihi.Iconica.Demo.Views.IconViewer"
     xmlns="https://github.com/avaloniaui"
     xmlns:semiicon="https://irihi.tech/iconica/semi"
+    xmlns:lab="https://irihi.tech/iconica/semi/lab"
     xmlns:semi="https://irihi.tech/semi"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
@@ -12,117 +13,225 @@
     xmlns:viewModels="clr-namespace:Irihi.Iconica.Demo.ViewModels"
     xmlns:views="clr-namespace:Irihi.Iconica.Demo.Views"
     Name="root"
+    ListMode="{Binding $parent[views:MainView].((viewModels:MainWindowViewModel)DataContext).ListMode}"
     d:DesignHeight="450"
     d:DesignWidth="800"
     x:DataType="viewModels:IconViewerViewModel"
     mc:Ignorable="d">
-    <Grid RowDefinitions="Auto, *" ColumnDefinitions="Auto, *">
-        <StackPanel Grid.Row="0" Grid.ColumnSpan="2">
-            <StackPanel Orientation="Horizontal">
-                <TextBlock
-                    Margin="8"
-                    HorizontalAlignment="Left"
-                    Classes="H3"
-                    Text="{Binding Title}"
-                    Theme="{DynamicResource TitleTextBlock}" />
-                <u:Badge Classes="Success" Header="AOT Compatible" />
-            </StackPanel>
-            <TextBlock
-                Margin="8"
-                HorizontalAlignment="Left"
-                Text="灵活多变的Avalonia自绘图标库" />
-            <TextBox
-                MaxWidth="600"
-                Margin="8"
-                Classes="ClearButton"
-                Text="{Binding SearchInput}"
-                PlaceholderText="输入图标名称或关键词">
-                <TextBox.InnerLeftContent>
-                    <semiicon:Search
-                        Width="{StaticResource {x:Static semi:VariableKeys.WidthIconMedium}}"
-                        Height="{StaticResource {x:Static semi:VariableKeys.WidthIconMedium}}" />
-                </TextBox.InnerLeftContent>
-            </TextBox>
-        </StackPanel>
-        <ScrollViewer
-            Grid.Row="1"
-            Grid.Column="0"
-            Margin="8,0,0,0"
-            VerticalScrollBarVisibility="Hidden">
-            <u:Anchor
-                Name="NavAnchor"
-                IsAnimated="False"
-                TargetContainer="{Binding #IconsContainer}"
-                ItemsSource="{Binding Groups}"
-                AnchorIdMemberBinding="{Binding Category}">
-                <u:Anchor.ItemTemplate>
-                    <DataTemplate>
-                        <TextBlock Padding="8 4" Text="{Binding CategoryChinese}" />
-                    </DataTemplate>
-                </u:Anchor.ItemTemplate>
-            </u:Anchor>
-        </ScrollViewer>
-        <ScrollViewer
-            Name="IconsContainer"
-            Grid.Row="1"
-            Grid.Column="1">
-            <ScrollViewer.Styles>
-                <Style Selector=":is(iconpark|IconParkBase)">
-                    <Setter Property="Width" Value="24" />
-                    <Setter Property="Height" Value="24" />
-                    <Setter Property="Mode" Value="{DynamicResource IconMode}" />
-                    <Setter Property="StrokeWidth" Value="{DynamicResource IconStrokeWidth}" />
-                    <Setter Property="OuterFill" Value="{DynamicResource OuterFillColor}" />
-                    <Setter Property="OuterStroke" Value="{DynamicResource OuterStrokeColor}" />
-                    <Setter Property="InnerFill" Value="{DynamicResource InnerFillColor}" />
-                    <Setter Property="InnerStroke" Value="{DynamicResource InnerStrokeColor}" />
-                    <Setter Property="FallbackBrush" Value="{DynamicResource FallbackColor}" />
-                </Style>
-                <Style Selector=":is(tdicon|TDesignIconBase)">
-                    <Setter Property="Width" Value="24" />
-                    <Setter Property="Height" Value="24" />
-                    <Setter Property="Mode" Value="{DynamicResource TDesignMode}" />
-                    <Setter Property="StrokeWidth" Value="{DynamicResource IconStrokeWidth}" />
-                    <Setter Property="Fill1" Value="{DynamicResource Fill1Color}" />
-                    <Setter Property="Fill2" Value="{DynamicResource Fill2Color}" />
-                    <Setter Property="Stroke1" Value="{DynamicResource Stroke1Color}" />
-                    <Setter Property="Stroke2" Value="{DynamicResource Stroke2Color}" />
-                </Style>
-            </ScrollViewer.Styles>
-            <ItemsControl Margin="24" ItemsSource="{Binding Groups}">
-                <ItemsControl.ItemsPanel>
-                    <ItemsPanelTemplate>
-                        <StackPanel />
-                    </ItemsPanelTemplate>
-                </ItemsControl.ItemsPanel>
-                <ItemsControl.ItemTemplate>
-                    <DataTemplate>
-                        <StackPanel Margin="0,16">
-                            <Expander Theme="{DynamicResource CategoryExpander}">
-                                <Expander.Header>
-                                    <TextBlock
-                                        u:Anchor.Id="{Binding Category}"
-                                        Text="{Binding CategoryDisplay}" />
-                                </Expander.Header>
-                                <ItemsControl ItemsSource="{Binding Items}">
-                                    <ItemsControl.ItemsPanel>
-                                        <ItemsPanelTemplate>
-                                            <u:VirtualizingUniformGrid
-                                                ItemHeight="80"
-                                                Columns="{Binding #root.ColumnCount}" />
-                                        </ItemsPanelTemplate>
-                                    </ItemsControl.ItemsPanel>
-                                    <ItemsControl.ItemTemplate>
-                                        <DataTemplate>
-                                            <views:IconBriefView />
-                                        </DataTemplate>
-                                    </ItemsControl.ItemTemplate>
-                                </ItemsControl>
-                            </Expander>
+    <UserControl.Resources>
+        <ContextMenu x:Key="IconMenu">
+            <MenuItem Header="复制 XAML" Click="OnCopy" />
+            <MenuItem Header="复制类名" Click="OnCopyName" />
+        </ContextMenu>
+    </UserControl.Resources>
+    <UserControl.Styles>
+        <Style Selector="views|IconBriefView TextBlock">
+            <Setter Property="TextAlignment" Value="Center" />
+        </Style>
+        <Style Selector="DockPanel.layout">
+            <Setter Property="Margin" Value="6,0" />
+        </Style>
+        <Style Selector="ContentControl.glyph">
+            <Setter Property="DockPanel.Dock" Value="Top" />
+            <Setter Property="Margin" Value="0,0,0,8" />
+        </Style>
+        <Style Selector="views|IconBriefView:not(.list) Border.tile">
+            <Setter Property="Margin" Value="5" />
+        </Style>
+        <Style Selector="views|IconBriefView.list Border.tile">
+            <Setter Property="Margin" Value="8" />
+        </Style>
+        <Style Selector="Border.tile">
+            <Setter Property="ContextMenu" Value="{StaticResource IconMenu}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource BorderCardBorderBrush}" />
+            <Setter Property="Background" Value="{DynamicResource BorderCardBackground}" />
+        </Style>
+        <Style Selector="Border.tile:pointerover">
+            <Setter Property="BoxShadow" Value="{DynamicResource BorderCardBoxShadow}" />
+            <Setter Property="Background" Value="{DynamicResource SemiColorFill0}" />
+        </Style>
+        <Style Selector="Border.tile.picked">
+            <Setter Property="BorderBrush" Value="{DynamicResource ButtonDefaultPrimaryForeground}" />
+        </Style>
+        <!-- The primary frame marks "picked"; the previewed tile only gets a tint. -->
+        <Style Selector="Border.tile.selected">
+            <Setter Property="Background" Value="{DynamicResource SemiColorPrimaryLight}" />
+        </Style>
+        <Style Selector="views|IconBriefView.list DockPanel.layout">
+            <Setter Property="Margin" Value="18,0" />
+        </Style>
+        <Style Selector="views|IconBriefView.list ContentControl.glyph">
+            <Setter Property="DockPanel.Dock" Value="Left" />
+            <Setter Property="Margin" Value="0,0,16,0" />
+        </Style>
+        <Style Selector="views|IconBriefView.list TextBlock">
+            <Setter Property="TextAlignment" Value="Left" />
+        </Style>
+        <Style Selector="TextBlock.className">
+            <Setter Property="Opacity" Value="0.65" />
+        </Style>
+        <Style Selector="views|IconBriefView:not(.list) TextBlock.className, TextBlock.duplicate">
+            <Setter Property="IsVisible" Value="False" />
+        </Style>
+        <Style Selector="views|SemiPage views|IconBriefView.list TextBlock.title">
+            <Setter Property="IsVisible" Value="False" />
+        </Style>
+        <Style Selector="views|SemiPage views|IconBriefView.list TextBlock.className">
+            <Setter Property="IsVisible" Value="True" />
+            <Setter Property="Opacity" Value="1" />
+        </Style>
+        <Style Selector="Border.navigation">
+            <Setter Property="Margin" Value="0,0,8,0" />
+            <Setter Property="Width" Value="164" />
+        </Style>
+        <Style Selector="Border.navigation ListBoxItem">
+            <Setter Property="Margin" Value="0" />
+            <Setter Property="Padding" Value="4,6" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+        </Style>
+        <ContainerQuery Name="Gallery" Query="max-width:480">
+            <Style Selector="Border.navigation">
+                <Setter Property="DockPanel.Dock" Value="Top" />
+                <Setter Property="Margin" Value="0,0,0,8" />
+                <Setter Property="Width" Value="{x:Static x:Double.NaN}" />
+            </Style>
+            <Style Selector="ScrollViewer.categories">
+                <Setter Property="IsVisible" Value="False" />
+            </Style>
+        </ContainerQuery>
+    </UserControl.Styles>
+    <DockPanel Container.Name="Gallery" Container.Sizing="Width">
+        <Border Classes="navigation" Theme="{DynamicResource CardBorder}" Padding="10">
+            <DockPanel>
+                <ListBox DockPanel.Dock="Top" Theme="{DynamicResource ButtonRadioGroupListBox}"
+                         SelectedIndex="{Binding Scope, Mode=TwoWay}"
+                         SelectionMode="AlwaysSelected">
+                    <ListBox.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <UniformGrid Rows="1" Columns="2" />
+                        </ItemsPanelTemplate>
+                    </ListBox.ItemsPanel>
+                    <ListBoxItem>
+                        <StackPanel Orientation="Horizontal" Spacing="5">
+                            <semiicon:Apps Width="15" Height="15" />
+                            <TextBlock VerticalAlignment="Center" Text="全部" />
                         </StackPanel>
-                    </DataTemplate>
-                </ItemsControl.ItemTemplate>
-            </ItemsControl>
-        </ScrollViewer>
-    </Grid>
+                    </ListBoxItem>
+                    <ListBoxItem>
+                        <StackPanel Orientation="Horizontal" Spacing="5">
+                            <semiicon:TickCircle Width="15" Height="15" />
+                            <TextBlock VerticalAlignment="Center" Text="已选" />
+                        </StackPanel>
+                    </ListBoxItem>
+                </ListBox>
+                <ScrollViewer Name="CategoryScroller" Classes="categories" Margin="0,12,0,0" VerticalScrollBarVisibility="Hidden">
+                    <u:Anchor
+                        Name="NavAnchor" TopOffset="24"
+                        IsAnimated="False"
+                        TargetContainer="{Binding #IconsContainer}"
+                        ItemsSource="{Binding Groups}"
+                        AnchorIdMemberBinding="{Binding Category}">
+                        <u:Anchor.ItemTemplate>
+                            <DataTemplate>
+                                <Grid ColumnDefinitions="*,Auto" Width="112" Margin="4">
+                                    <TextBlock Text="{Binding CategoryChinese}" TextTrimming="CharacterEllipsis" />
+                                    <TextBlock Grid.Column="1" Opacity="0.6" FontSize="12" Text="{Binding Items.Count}" />
+                                </Grid>
+                            </DataTemplate>
+                        </u:Anchor.ItemTemplate>
+                    </u:Anchor>
+                </ScrollViewer>
+            </DockPanel>
+        </Border>
+        <Border Theme="{DynamicResource CardBorder}" Margin="0" Padding="0">
+            <Grid RowDefinitions="Auto,*">
+                <ListBox Margin="16,14,16,0" Theme="{DynamicResource ButtonRadioGroupListBox}"
+                         ItemsSource="{Binding Families}" IsVisible="{Binding HasFamilies}"
+                         SelectedIndex="{Binding FamilyIndex, Mode=TwoWay}" SelectionMode="AlwaysSelected">
+                    <ListBox.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <WrapPanel />
+                        </ItemsPanelTemplate>
+                    </ListBox.ItemsPanel>
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding Name}" />
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+                <TextBlock Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center"
+                           Opacity="0.65" Text="{Binding EmptyMessage}" />
+                <ScrollViewer Grid.Row="1"
+                    Name="IconsContainer">
+                    <ScrollViewer.Styles>
+                        <Style Selector="views|IconBriefView :is(semiicon|SemiIconBase)">
+                            <Setter Property="Primary" Value="{DynamicResource PrimaryColor}" />
+                            <Setter Property="Secondary" Value="{DynamicResource SecondaryColor}" />
+                        </Style>
+                        <Style Selector=":is(iconpark|IconParkBase)">
+                            <Setter Property="Mode" Value="{DynamicResource IconMode}" />
+                            <Setter Property="StrokeWidth" Value="{DynamicResource IconStrokeWidth}" />
+                            <Setter Property="OuterFill" Value="{DynamicResource OuterFillColor}" />
+                            <Setter Property="OuterStroke" Value="{DynamicResource OuterStrokeColor}" />
+                            <Setter Property="InnerFill" Value="{DynamicResource InnerFillColor}" />
+                            <Setter Property="InnerStroke" Value="{DynamicResource InnerStrokeColor}" />
+                            <Setter Property="FallbackBrush" Value="{DynamicResource FallbackColor}" />
+                        </Style>
+                        <Style Selector=":is(tdicon|TDesignIconBase)">
+                            <Setter Property="Mode" Value="{DynamicResource TDesignMode}" />
+                            <Setter Property="StrokeWidth" Value="{DynamicResource IconStrokeWidth}" />
+                            <Setter Property="Fill1" Value="{DynamicResource Fill1Color}" />
+                            <Setter Property="Fill2" Value="{DynamicResource Fill2Color}" />
+                            <Setter Property="Stroke1" Value="{DynamicResource Stroke1Color}" />
+                            <Setter Property="Stroke2" Value="{DynamicResource Stroke2Color}" />
+                        </Style>
+                        <Style Selector=":is(iconpark|IconParkBase), :is(tdicon|TDesignIconBase), :is(semiicon|SemiIconBase), :is(lab|SemiLabIconBase)">
+                            <Setter Property="Width" Value="32" />
+                            <Setter Property="Height" Value="32" />
+                        </Style>
+                        <Style Selector="views|IconBriefView.list :is(iconpark|IconParkBase), views|IconBriefView.list :is(tdicon|TDesignIconBase), views|IconBriefView.list :is(semiicon|SemiIconBase), views|IconBriefView.list :is(lab|SemiLabIconBase)">
+                            <Setter Property="Width" Value="24" />
+                            <Setter Property="Height" Value="24" />
+                        </Style>
+                    </ScrollViewer.Styles>
+                    <ItemsControl Margin="12,0,12,16" HorizontalAlignment="Center" Width="{Binding #root.GalleryWidth}"
+                                  ItemsSource="{Binding Groups}">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <StackPanel />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Margin="0,16,0,4">
+                                    <Expander Theme="{DynamicResource CategoryExpander}">
+                                        <Expander.Header>
+                                            <TextBlock
+                                                u:Anchor.Id="{Binding Category}"
+                                                Text="{Binding CategoryDisplay}" />
+                                        </Expander.Header>
+                                        <views:CategoryItems Icons="{Binding Items}" Columns="{Binding #root.ColumnCount}"
+                                                             CellHeight="{Binding #root.CellHeight}">
+                                            <ItemsControl.ItemsPanel>
+                                                <ItemsPanelTemplate>
+                                                    <u:VirtualizingUniformGrid CacheLength="0.25"
+                                                        ItemHeight="{Binding #root.CellHeight}"
+                                                        Columns="{Binding #root.ColumnCount}" />
+                                                </ItemsPanelTemplate>
+                                            </ItemsControl.ItemsPanel>
+                                            <ItemsControl.ItemTemplate>
+                                                <DataTemplate>
+                                                    <views:IconBriefView Classes.list="{Binding #root.ListMode}" />
+                                                </DataTemplate>
+                                            </ItemsControl.ItemTemplate>
+                                        </views:CategoryItems>
+                                    </Expander>
+                                </StackPanel>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </ScrollViewer>
+            </Grid>
+        </Border>
+    </DockPanel>
 </UserControl>

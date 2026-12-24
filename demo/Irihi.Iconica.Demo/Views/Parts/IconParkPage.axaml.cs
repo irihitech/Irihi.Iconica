@@ -4,6 +4,7 @@ using Avalonia.Interactivity;
 using Avalonia.Media.Immutable;
 using CommunityToolkit.Mvvm.Messaging;
 using Irihi.Iconica.Demo.Messages;
+using Irihi.Iconica.Demo.ViewModels;
 
 namespace Irihi.Iconica.Demo.Views;
 
@@ -52,6 +53,12 @@ public partial class IconParkPage : UserControl
     protected override void OnLoaded(RoutedEventArgs e)
     {
         base.OnLoaded(e);
+        if (DataContext is IconParkPageViewModel vm)
+        {
+            Resources["IconMode"] = vm.SettingPanel.SelectedMode;
+            Resources["IconSize"] = vm.SettingPanel.Size;
+            Resources["IconStrokeWidth"] = vm.SettingPanel.StrokeWidth;
+        }
         // 触发设置面板按当前主题重发颜色，校正本页资源。
         WeakReferenceMessenger.Default.Send(ActualThemeVariant);
     }

@@ -4,21 +4,132 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:u="https://irihi.tech/ursa"
+    xmlns:icons="https://irihi.tech/iconica/semi"
     xmlns:views="clr-namespace:Irihi.Iconica.Demo.Views"
     xmlns:vm="using:Irihi.Iconica.Demo.ViewModels"
     d:DesignHeight="450"
     d:DesignWidth="800"
     x:DataType="vm:MainWindowViewModel"
     mc:Ignorable="d">
-    <Panel>
-        <views:IconParkPage
-            DataContext="{Binding IconParkPage}"
-            IsVisible="{Binding $parent[UserControl].((vm:MainWindowViewModel)DataContext).IconParkPageVisible}" />
-        <views:TDesignPage
-            DataContext="{Binding TDesignPage}"
-            IsVisible="{Binding $parent[UserControl].((vm:MainWindowViewModel)DataContext).TDesignPageVisible}" />
-        <views:SemiPage
-            DataContext="{Binding SemiPage}"
-            IsVisible="{Binding $parent[UserControl].((vm:MainWindowViewModel)DataContext).SemiPageVisible}" />
-    </Panel>
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <DataTemplate x:Key="LibraryTemplate" x:DataType="views:LibraryOption">
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <Image Source="{Binding Logo}" IsVisible="{Binding !IsSemi}" Width="18" Height="18" />
+                    <icons:SemiLogo IsVisible="{Binding IsSemi}" Width="18" Height="18"
+                                    Primary="{DynamicResource ButtonDefaultPrimaryForeground}" />
+                    <TextBlock Text="{Binding Name}" VerticalAlignment="Center" />
+                </StackPanel>
+            </DataTemplate>
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Light">
+                    <StaticResource x:Key="GalleryBackdrop" ResourceKey="SemiColorFill0" />
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="Dark">
+                    <SolidColorBrush x:Key="GalleryBackdrop" Color="Transparent" />
+                </ResourceDictionary>
+            </ResourceDictionary.ThemeDictionaries>
+        </ResourceDictionary>
+    </UserControl.Resources>
+    <UserControl.Styles>
+        <Style Selector="ColorPicker.swatch">
+            <Setter Property="Theme" Value="{DynamicResource SimpleColorPicker}" />
+            <Setter Property="Width" Value="26" />
+            <Setter Property="Height" Value="26" />
+            <Setter Property="MinHeight" Value="0" />
+            <Setter Property="MinWidth" Value="0" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+            <Setter Property="VerticalContentAlignment" Value="Stretch" />
+        </Style>
+        <Style Selector="ColorPicker.swatch /template/ DropDownButton /template/ PathIcon#DropDownGlyph">
+            <Setter Property="IsVisible" Value="False" />
+        </Style>
+        <Style Selector="ListBox.options">
+            <Setter Property="AutoScrollToSelectedItem" Value="False" />
+        </Style>
+        <Style Selector="ListBox.options ListBoxItem">
+            <Setter Property="Height" Value="34" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="Margin" Value="3" />
+            <Setter Property="Padding" Value="4,0" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="BorderBrush" Value="{DynamicResource SemiColorBorder}" />
+        </Style>
+        <Style Selector="ListBox.options ListBoxItem:selected">
+            <Setter Property="BorderBrush" Value="{DynamicResource ButtonDefaultPrimaryForeground}" />
+            <Setter Property="Background" Value="{DynamicResource SemiColorPrimaryLight}" />
+        </Style>
+        <Style Selector="ComboBox.libraries">
+            <Setter Property="IsVisible" Value="False" />
+        </Style>
+        <ContainerQuery Name="Toolbar" Query="max-width:740">
+            <Style Selector="Border.libraryGroup">
+                <Setter Property="IsVisible" Value="False" />
+            </Style>
+            <Style Selector="ComboBox.libraries">
+                <Setter Property="IsVisible" Value="True" />
+            </Style>
+        </ContainerQuery>
+    </UserControl.Styles>
+    <Grid RowDefinitions="Auto,*" Margin="6,34,6,6" RowSpacing="8"
+          Container.Name="Toolbar" Container.Sizing="Width">
+        <Border Grid.RowSpan="2" Margin="-6,-34,-6,-6" IsHitTestVisible="False" Background="{DynamicResource GalleryBackdrop}" />
+        <Border Theme="{DynamicResource CardBorder}" Margin="0" Padding="12,9">
+            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="14">
+                <Border Classes="libraryGroup" Background="{DynamicResource SemiColorFill0}" CornerRadius="7" Padding="3">
+                    <ListBox Theme="{DynamicResource ButtonRadioGroupListBox}" ItemsSource="{x:Static views:LibraryOption.All}" ItemTemplate="{StaticResource LibraryTemplate}"
+                             SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" SelectionMode="AlwaysSelected">
+                        <ListBox.Styles>
+                            <Style Selector="ListBoxItem">
+                                <Setter Property="Margin" Value="0" />
+                                <Setter Property="Padding" Value="14,5" />
+                                <Setter Property="CornerRadius" Value="5" />
+                            </Style>
+                        </ListBox.Styles>
+                    </ListBox>
+                </Border>
+                <ComboBox Classes="libraries" MinWidth="136" ItemsSource="{x:Static views:LibraryOption.All}" ItemTemplate="{StaticResource LibraryTemplate}"
+                          SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" />
+                <TextBox Grid.Column="1" Name="SearchBox" MaxWidth="640" Classes="ClearButton"
+                         Text="{Binding Viewer.SearchInput, Mode=TwoWay, Delay=150}" PlaceholderText="搜索图标、类名或关键词">
+                    <TextBox.InnerLeftContent>
+                        <icons:Search Width="16" Height="16" />
+                    </TextBox.InnerLeftContent>
+                </TextBox>
+                <Border Grid.Column="2" Background="{DynamicResource SemiColorFill0}" CornerRadius="7" Padding="3">
+                    <StackPanel Orientation="Horizontal" Spacing="2">
+                        <StackPanel.Styles>
+                            <Style Selector="RadioButton">
+                                <Setter Property="Theme" Value="{DynamicResource ButtonRadioButton}" />
+                                <Setter Property="Margin" Value="0" />
+                                <Setter Property="Padding" Value="10,5" />
+                                <Setter Property="CornerRadius" Value="5" />
+                            </Style>
+                        </StackPanel.Styles>
+                        <RadioButton IsChecked="{Binding ListMode, Mode=TwoWay}" ToolTip.Tip="列表" AutomationProperties.Name="列表">
+                            <icons:List Width="18" Height="18" />
+                        </RadioButton>
+                        <RadioButton IsChecked="{Binding !ListMode, Mode=TwoWay}" ToolTip.Tip="网格" AutomationProperties.Name="网格">
+                            <icons:Apps Width="18" Height="18" />
+                        </RadioButton>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+        <Panel Grid.Row="1">
+            <views:IconParkPage
+                DataContext="{Binding IconParkPage}"
+                IsVisible="{Binding $parent[UserControl].((vm:MainWindowViewModel)DataContext).IconParkPageVisible}" />
+            <views:TDesignPage
+                DataContext="{Binding TDesignPage}"
+                IsVisible="{Binding $parent[UserControl].((vm:MainWindowViewModel)DataContext).TDesignPageVisible}" />
+            <views:SemiPage
+                DataContext="{Binding SemiPage}"
+                IsVisible="{Binding $parent[UserControl].((vm:MainWindowViewModel)DataContext).SemiPageVisible}" />
+        </Panel>
+        <u:WindowToastManager Name="Toasts" Grid.RowSpan="2" MaxItems="2" />
+    </Grid>
 </UserControl>

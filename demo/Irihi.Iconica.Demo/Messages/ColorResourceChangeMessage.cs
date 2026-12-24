@@ -27,30 +27,6 @@ public class TDesignModeResourceChangeMessage(TDesignIconMode value) : ValueChan
     
 }
 
-public enum IconVariant
-{
-    Outline,
-    Filled
-}
-
-public enum SemiIconGroup
-{
-    Fill,
-    Stroked,
-    AI,
-    Lab,
-}
-
-public class SemiIconGroupResourceChangeMessage(SemiIconGroup value) : ValueChangedMessage<SemiIconGroup>(value)
-{
-
-}
-
-public class TDesignVariantResourceChangeMessage(IconVariant value) : ValueChangedMessage<IconVariant>(value)
-{
-    
-}
-
 public class SizeResourceChangeMessage(double value) : ValueChangedMessage<double>(value)
 {
     

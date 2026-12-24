@@ -141,6 +141,10 @@ public partial class IconParkSettingPanelViewModel : ObservableObject, IExportSe
     [RelayCommand]
     private void Reset()
     {
+        Size = 24;
+        Stroke.Reset();
+        StrokeWidth = 4;
+        SelectedMode = IconMode.MultiColor;
         if (_currentThemeVariant == ThemeVariant.Light)
         {
             InnerFillColor = _lightDefaultInnerFillColor;
@@ -182,7 +186,11 @@ public partial class IconParkSettingPanelViewModel : ObservableObject, IExportSe
 
     #region Modes
 
-    [ObservableProperty] public partial IconMode SelectedMode { get; set; }
+    public bool ShowOuterFill => SelectedMode is IconMode.TwoTone or IconMode.MultiColor;
+    public bool ShowInner => SelectedMode == IconMode.MultiColor;
+
+    [NotifyPropertyChangedFor(nameof(ShowOuterFill), nameof(ShowInner))]
+    [ObservableProperty] public partial IconMode SelectedMode { get; set; } = IconMode.MultiColor;
 
     public ObservableCollection<IconMode> Modes { get; set; } =
         [IconMode.Line, IconMode.Fill, IconMode.TwoTone, IconMode.MultiColor];
@@ -194,6 +202,7 @@ public partial class IconParkSettingPanelViewModel : ObservableObject, IExportSe
     public string XmlNamespace => "https://irihi.tech/iconica/iconpark";
     public string ElementPrefix => "iconpark";
     public string StyleSelector => "iconpark|IconParkBase";
+    public StrokeOptions Stroke { get; } = new();
     public string Mode => SelectedMode.ToString();
 
     public IReadOnlyList<ExportColor> ExportColors =>

@@ -8,34 +8,16 @@
     xmlns:models="clr-namespace:Irihi.Iconica.Demo.Models"
     x:DataType="models:IconInfo"
     mc:Ignorable="d">
-    <Border
-        Margin="8"
-        Padding="0"
-        Classes="Hover"
-        PointerPressed="InputElement_OnPointerPressed"
-        Theme="{StaticResource CardBorder}">
-        <Grid ColumnDefinitions="Auto, *">
-            <ContentControl
-                Grid.Column="0"
-                MinWidth="48"
-                MinHeight="48"
-                Margin="8,2"
-                Content="{Binding}"
-                ContentTemplate="{x:Static dataTemplates:IconDataTemplate.Instance}" />
-            <StackPanel
-                Grid.Column="1"
-                Margin="8"
-                VerticalAlignment="Center">
-                <TextBlock
-                    Classes="Secondary"
-                    FontSize="12"
-                    FontWeight="600"
-                    Text="{Binding Title}" />
-                <TextBlock
-                    Classes="Secondary"
-                    FontSize="10"
-                    Text="{Binding ClassName}" />
+    <Border Classes="tile" Classes.selected="{Binding IsSelected}" Classes.picked="{Binding IsPicked}" CornerRadius="6"
+            BorderThickness="1" Cursor="Hand"
+            PointerPressed="OnTilePressed">
+        <DockPanel Classes="layout" VerticalAlignment="Center">
+            <ContentControl Classes="glyph" HorizontalAlignment="Center" VerticalAlignment="Center"
+                            Content="{Binding}" ContentTemplate="{x:Static dataTemplates:IconDataTemplate.Instance}" />
+            <StackPanel VerticalAlignment="Center" Spacing="2">
+                <TextBlock Classes="title" FontSize="12" Text="{Binding Title}" TextTrimming="CharacterEllipsis" />
+                <TextBlock Classes="className" Classes.duplicate="{Binding !HasDistinctClassName}" FontSize="12" Text="{Binding ClassName}" TextTrimming="CharacterEllipsis" />
             </StackPanel>
-        </Grid>
+        </DockPanel>
     </Border>
 </UserControl>

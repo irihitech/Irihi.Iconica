@@ -1,3 +1,4 @@
+using Avalonia.Media;
 using System.Linq;
 using CommunityToolkit.Mvvm.ComponentModel;
 using Irihi.Iconica.Demo.Models;
@@ -15,7 +16,13 @@ public partial class ExportViewModel : ObservableObject
     [ObservableProperty] public partial bool UseLocalColor { get; set; }
     [ObservableProperty] public partial bool HasIconInfo { get; set; }
 
-    public string XmlNamespace => _settings.XmlNamespace;
+    public string? ClassName => _iconInfo?.ClassName;
+    public string NamespaceDeclaration => $"xmlns:{Prefix}=\"{XmlNamespace}\"";
+    public bool IsLab => _iconInfo != null && IconInfo.IsSemiLab(_iconInfo) && _settings is SemiSettingPanelViewModel;
+    private string Prefix => IsLab ? "semilabicon" : _settings.ElementPrefix;
+    public string XmlNamespace => IsLab ? "https://irihi.tech/iconica/semi/lab" : _settings.XmlNamespace;
+
+    public string? ClipboardMarkup(bool dark) => BuildIcon(dark);
 
     public ExportViewModel(IExportSettings settings, IconInfo? iconType)
     {
@@ -71,20 +78,26 @@ public partial class ExportViewModel : ObservableObject
              """;
     }
 
-    private void GenerateIcon()
+    private void GenerateIcon() => Icon = BuildIcon(null);
+
+    private string? BuildIcon(bool? dark)
     {
-        if (_iconInfo is null) return;
+        if (_iconInfo is null) return null;
+        var xmlns = dark.HasValue ? $" {NamespaceDeclaration}" : "";
         var element =
             $"""
-             <{_settings.ElementPrefix}:{_iconInfo.ClassName}
-                 Width="{_settings.Size}"
-                 Height="{_settings.Size}"
+             <{Prefix}:{_iconInfo.ClassName}{xmlns}
+                 Width="{_settings.Size.ToString(System.Globalization.CultureInfo.InvariantCulture)}"
+                 Height="{_settings.Size.ToString(System.Globalization.CultureInfo.InvariantCulture)}"
              """;
-        if (UseLocalColor)
+        var fillOnly = _iconInfo.IsFillOnly;
+        if (!IsLab && (UseLocalColor || dark.HasValue))
         {
             var colorProps = string.Join("\n",
-                _settings.ExportColors.Select(c =>
-                    $$"""
+                _settings.ExportColors.Where(c => !fillOnly || c.Property == "Stroke1")
+                    .Select(c => dark.HasValue
+                    ? $"    {c.Property}=\"{(dark.Value ? c.DarkColor : c.LightColor)}\""
+                    : $$"""
                           {{c.Property}}="{DynamicResource Icon{{c.Property}}Brush}"
                       """));
             element =
@@ -94,21 +107,18 @@ public partial class ExportViewModel : ObservableObject
                  """;
         }
 
-        // Only emit attributes the icon type actually has (e.g. Semi lab icons have no
-        // stroke properties, and sets without color modes produce no Mode attribute).
-        var hasStroke = _iconInfo.IconType?.GetProperty("StrokeWidth") is not null;
-        if (hasStroke)
+        if (!IsLab && !fillOnly)
         {
             element =
                 $"""
                  {element}
-                     StrokeWidth="{_settings.StrokeWidth}"
-                     LineCap="Round"
-                     LineJoin="Round"
+                     StrokeWidth="{_settings.StrokeWidth.ToString(System.Globalization.CultureInfo.InvariantCulture)}"
+                     LineCap="{_settings.Stroke?.Cap ?? PenLineCap.Round}"
+                     LineJoin="{_settings.Stroke?.Join ?? PenLineJoin.Round}"
                  """;
         }
 
-        if (!string.IsNullOrEmpty(_settings.Mode))
+        if (!fillOnly && !string.IsNullOrEmpty(_settings.Mode))
         {
             element =
                 $"""
@@ -117,7 +127,7 @@ public partial class ExportViewModel : ObservableObject
                  """;
         }
 
-        Icon = $"{element} />";
+        return $"{element} />";
     }
 
     partial void OnUseLocalColorChanged(bool value)
