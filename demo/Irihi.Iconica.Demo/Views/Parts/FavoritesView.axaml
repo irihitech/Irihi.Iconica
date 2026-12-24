@@ -1,0 +1,106 @@
+<UserControl x:Class="Irihi.Iconica.Demo.Views.FavoritesView"
+             xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:Irihi.Iconica.Demo.ViewModels"
+             xmlns:views="using:Irihi.Iconica.Demo.Views"
+             xmlns:icons="https://irihi.tech/iconica/semi"
+             x:DataType="vm:MainWindowViewModel">
+    <UserControl.Styles>
+        <Style Selector="ListBox.favorites ListBoxItem">
+            <Setter Property="Margin" Value="5" />
+            <Setter Property="Template">
+                <ControlTemplate>
+                    <ContentPresenter Name="PART_ContentPresenter" Content="{TemplateBinding Content}"
+                                      ContentTemplate="{TemplateBinding ContentTemplate}"
+                                      HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" />
+                </ControlTemplate>
+            </Setter>
+            <Setter Property="Width" Value="98" />
+            <Setter Property="Height" Value="86" />
+        </Style>
+        <Style Selector="ListBox.favorites Viewbox.sample">
+            <Setter Property="DockPanel.Dock" Value="Top" />
+            <Setter Property="Width" Value="36" />
+            <Setter Property="Height" Value="36" />
+            <Setter Property="Margin" Value="0,0,0,8" />
+        </Style>
+        <Style Selector="ListBox.favorites TextBlock">
+            <Setter Property="TextAlignment" Value="Center" />
+        </Style>
+        <Style Selector="ListBox.favorites.list:not(.compact) ListBoxItem">
+            <Setter Property="Width" Value="214" />
+            <Setter Property="Height" Value="64" />
+        </Style>
+        <Style Selector="ListBox.favorites.list:not(.compact) Viewbox.sample">
+            <Setter Property="DockPanel.Dock" Value="Left" />
+            <Setter Property="Width" Value="28" />
+            <Setter Property="Height" Value="28" />
+            <Setter Property="Margin" Value="8,0,14,0" />
+        </Style>
+        <Style Selector="ListBox.favorites.list:not(.compact) TextBlock">
+            <Setter Property="TextAlignment" Value="Left" />
+        </Style>
+    </UserControl.Styles>
+    <Panel>
+        <Border Theme="{DynamicResource CardBorder}" Margin="0" IsVisible="{Binding !HasFavorites}">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="12">
+                <icons:StarStroked Width="32" Height="32" Opacity="0.6" />
+                <TextBlock Text="点击预览区的星标收藏图标" Opacity="0.75" />
+            </StackPanel>
+        </Border>
+        <Border Theme="{DynamicResource CardBorder}" Margin="0" IsVisible="{Binding NoMatches}">
+            <TextBlock Text="没有匹配的收藏图标" HorizontalAlignment="Center" VerticalAlignment="Center" Opacity="0.65" />
+        </Border>
+        <Grid ColumnDefinitions="*,356" ColumnSpacing="8" IsVisible="{Binding HasResults}">
+            <Border Theme="{DynamicResource CardBorder}" Margin="0" Padding="12">
+                <Grid RowDefinitions="Auto,*" RowSpacing="6" Name="FavoritesArea">
+                    <StackPanel Orientation="Horizontal" Spacing="12" Margin="6,0">
+                        <TextBlock Text="我的收藏" VerticalAlignment="Center" FontWeight="SemiBold" FontSize="16" />
+                        <Button Classes="Tertiary" Command="{Binding ClearFavoritesCommand}">
+                        <StackPanel Orientation="Horizontal" Spacing="6">
+                            <icons:Delete Width="15" Height="15" />
+                            <TextBlock VerticalAlignment="Center" Text="清空" />
+                        </StackPanel>
+</Button>
+                    </StackPanel>
+                    <ListBox Grid.Row="1" Classes="favorites" Classes.list="{Binding ListMode}" Background="Transparent"
+                             Classes.compact="{Binding #FavoritesArea.Bounds.Width, Converter={x:Static views:FavoritesView.IsCompact}}"
+                             ItemsSource="{Binding FilteredFavorites}" SelectedItem="{Binding ActiveFavorite, Mode=TwoWay}"
+                             ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                        <ListBox.ItemsPanel>
+                            <ItemsPanelTemplate><WrapPanel /></ItemsPanelTemplate>
+                        </ListBox.ItemsPanel>
+                        <ListBox.ItemTemplate>
+                            <DataTemplate x:DataType="vm:FavoriteItem">
+                                <Border Classes="tile" PointerPressed="OnCardPressed">
+                                    <DockPanel Margin="6" VerticalAlignment="Center">
+                                        <Viewbox Classes="sample" Stretch="Uniform">
+                                            <views:FavoriteGlyph Preview="{Binding Preview}" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                        </Viewbox>
+                                        <TextBlock FontSize="12" Text="{Binding Icon.Title}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+                                    </DockPanel>
+                                </Border>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </Grid>
+            </Border>
+            <Grid Grid.Column="1" RowDefinitions="Auto,*" RowSpacing="8">
+                <Border Theme="{DynamicResource CardBorder}" Padding="18" Margin="0">
+                    <views:IconDetailView DataContext="{Binding ActiveFavorite}" />
+                </Border>
+                <Border Grid.Row="1" Theme="{DynamicResource CardBorder}" Margin="0" Padding="4,0">
+                    <ScrollViewer>
+                        <ContentControl Margin="14,18" HorizontalContentAlignment="Stretch" Content="{Binding ActiveFavorite.Settings}">
+                            <ContentControl.DataTemplates>
+                                <DataTemplate DataType="vm:IconParkSettingPanelViewModel"><views:IconParkSettingPanelView /></DataTemplate>
+                                <DataTemplate DataType="vm:TDesignSettingPanelViewModel"><views:TDesignSettingPanelView /></DataTemplate>
+                                <DataTemplate DataType="vm:SemiSettingPanelViewModel"><views:SemiSettingPanelView /></DataTemplate>
+                            </ContentControl.DataTemplates>
+                        </ContentControl>
+                    </ScrollViewer>
+                </Border>
+            </Grid>
+        </Grid>
+    </Panel>
+</UserControl>

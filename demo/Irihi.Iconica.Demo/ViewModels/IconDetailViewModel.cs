@@ -3,8 +3,19 @@ using Irihi.Iconica.Demo.Models;
 
 namespace Irihi.Iconica.Demo.ViewModels;
 
-public partial class IconDetailViewModel : ObservableObject
+public interface IIconDetail
 {
+    IconInfo? IconInfo { get; }
+    string Library { get; }
+    object? Glyph { get; }
+}
+
+public partial class IconDetailViewModel(string library) : ObservableObject, IIconDetail
+{
+    public string Library { get; } = library;
+    public object? Glyph => IconInfo;
+
+    [NotifyPropertyChangedFor(nameof(Glyph))]
     [ObservableProperty] public partial IconInfo? IconInfo { get; set; }
 
     partial void OnIconInfoChanged(IconInfo? oldValue, IconInfo? newValue)

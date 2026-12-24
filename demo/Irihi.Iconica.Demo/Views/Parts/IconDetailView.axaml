@@ -3,6 +3,8 @@
     xmlns="https://github.com/avaloniaui"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:views="using:Irihi.Iconica.Demo.Views"
+    xmlns:models="using:Irihi.Iconica.Demo.Models"
     xmlns:dataTemplates="clr-namespace:Irihi.Iconica.Demo.DataTemplates"
     xmlns:iconpark="https://irihi.tech/iconica/iconpark"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
@@ -10,11 +12,19 @@
     xmlns:semilabicon="https://irihi.tech/iconica/semi/lab"
     xmlns:tdicon="https://irihi.tech/iconica/tdesign"
     xmlns:u="https://irihi.tech/ursa"
-    xmlns:views="using:Irihi.Iconica.Demo.Views"
     xmlns:viewModels="clr-namespace:Irihi.Iconica.Demo.ViewModels"
-    x:DataType="viewModels:IconDetailViewModel"
+    x:DataType="viewModels:IIconDetail"
     mc:Ignorable="d">
     <UserControl.Styles>
+        <Style Selector="Button#FavoriteButton semiicon|Star, Button#FavoriteButton semiicon|StarStroked">
+            <Setter Property="Primary" Value="{DynamicResource SemiYellow5}" />
+        </Style>
+        <Style Selector="Button#FavoriteButton:pointerover semiicon|Star, Button#FavoriteButton:pointerover semiicon|StarStroked">
+            <Setter Property="Primary" Value="{DynamicResource SemiYellow6}" />
+        </Style>
+        <Style Selector="Button#FavoriteButton:pressed semiicon|Star, Button#FavoriteButton:pressed semiicon|StarStroked">
+            <Setter Property="Primary" Value="{DynamicResource SemiYellow7}" />
+        </Style>
         <Style Selector=":is(iconpark|IconParkBase)">
             <Setter Property="Width" Value="{DynamicResource IconSize}" />
             <Setter Property="Height" Value="{DynamicResource IconSize}" />
@@ -48,39 +58,63 @@
         </Style>
     </UserControl.Styles>
     <StackPanel Spacing="12">
-        <!-- Fixed height keeps the inspector from resizing when the icon size changes. -->
-        <ContentControl Classes="preview" Height="148" HorizontalAlignment="Center" VerticalAlignment="Center"
-                        Content="{Binding IconInfo}" ContentTemplate="{x:Static dataTemplates:IconDataTemplate.Instance}" />
-        <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
-            <StackPanel Spacing="4">
-                <TextBlock FontSize="18" FontWeight="SemiBold" Text="{Binding IconInfo.Title}" TextWrapping="Wrap" />
-                <SelectableTextBlock IsVisible="{Binding IconInfo.HasDistinctClassName}" Opacity="0.75" Text="{Binding IconInfo.ClassName}" TextWrapping="Wrap" />
+        <Grid ColumnDefinitions="*,Auto,Auto" Margin="0,-6,-6,0">
+            <StackPanel Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
+                <ContentControl ContentTemplate="{DynamicResource LibraryLogo}"
+                                Content="{Binding Library, Converter={x:Static views:LibraryOption.ForLibrary}}" />
+                <TextBlock Text="{Binding Library}" FontSize="13" VerticalAlignment="Center" />
             </StackPanel>
-            <Button Name="MoreActions" Grid.Column="1" Theme="{DynamicResource GlyphButton}" Width="32" Height="32"
+            <Button Name="FavoriteButton" Grid.Column="1" Theme="{DynamicResource GlyphButton}" Cursor="Hand"
+                    Width="32" Height="32" ToolTip.Tip="收藏 / 取消收藏" AutomationProperties.Name="收藏 / 取消收藏"
+                    Command="{Binding $parent[views:MainView].((viewModels:MainWindowViewModel)DataContext).ToggleFavoriteCommand}">
+                <Panel>
+                    <semiicon:StarStroked Width="19" Height="19" IsVisible="{Binding !IconInfo.IsFavorite}" />
+                    <semiicon:Star Width="19" Height="19" IsVisible="{Binding IconInfo.IsFavorite}" />
+                </Panel>
+            </Button>
+            <Button Name="MoreActions" Grid.Column="2" Theme="{DynamicResource GlyphButton}" Width="32" Height="32"
                     ToolTip.Tip="复制" AutomationProperties.Name="复制" Flyout="{DynamicResource IconActions}">
                 <semiicon:More Width="20" Height="20" />
             </Button>
-            <Button Grid.Column="2" Click="OnTogglePicked" Theme="{DynamicResource GlyphButton}"
-                    Width="32" Height="32" ToolTip.Tip="加入 / 移出已选" AutomationProperties.Name="加入 / 移出已选">
-                <Panel HorizontalAlignment="Center" VerticalAlignment="Center">
-                    <semiicon:TickCircle Width="20" Height="20" IsVisible="{Binding !IconInfo.IsPicked}"
-                                         Primary="{DynamicResource SemiColorText2}" />
-                    <semiicon:TickCircle Width="20" Height="20" IsVisible="{Binding IconInfo.IsPicked}"
-                                         Primary="{DynamicResource ButtonDefaultPrimaryForeground}" />
-                </Panel>
-            </Button>
+        </Grid>
+        <ContentControl Classes="preview" Height="128" HorizontalAlignment="Center" VerticalContentAlignment="Center"
+                        HorizontalContentAlignment="Center" Content="{Binding Glyph}">
+            <ContentControl.DataTemplates>
+                <DataTemplate DataType="models:IconInfo">
+                    <ContentControl Content="{Binding}" ContentTemplate="{x:Static dataTemplates:IconDataTemplate.Instance}" />
+                </DataTemplate>
+                <DataTemplate DataType="viewModels:FavoritePreview">
+                    <views:FavoriteGlyph Preview="{Binding}" />
+                </DataTemplate>
+            </ContentControl.DataTemplates>
+        </ContentControl>
+        <Grid RowDefinitions="Auto,Auto" RowSpacing="2" HorizontalAlignment="Left">
+            <TextBlock FontSize="18" FontWeight="SemiBold" Text="{Binding IconInfo.Title}"
+                       IsVisible="{Binding IconInfo.HasDistinctClassName}" TextWrapping="Wrap" />
+            <SelectableTextBlock Grid.Row="1" VerticalAlignment="Center" TextWrapping="Wrap"
+                                 Text="{Binding IconInfo.ClassName}" Classes.title="{Binding !IconInfo.HasDistinctClassName}">
+                <SelectableTextBlock.Styles>
+                    <Style Selector="SelectableTextBlock.title">
+                        <Setter Property="FontSize" Value="18" />
+                        <Setter Property="FontWeight" Value="SemiBold" />
+                    </Style>
+                    <Style Selector="SelectableTextBlock:not(.title)">
+                        <Setter Property="Opacity" Value="0.75" />
+                    </Style>
+                </SelectableTextBlock.Styles>
+            </SelectableTextBlock>
         </Grid>
         <ItemsControl ItemsSource="{Binding IconInfo.Tags}" Margin="0,0,-4,-4">
-            <ItemsControl.ItemsPanel>
-                <ItemsPanelTemplate>
-                    <WrapPanel />
-                </ItemsPanelTemplate>
-            </ItemsControl.ItemsPanel>
-            <ItemsControl.ItemTemplate>
-                <DataTemplate x:DataType="x:String">
-                    <Label Theme="{StaticResource TagLabel}" Content="{Binding}" Margin="0,0,4,4" />
-                </DataTemplate>
-            </ItemsControl.ItemTemplate>
-        </ItemsControl>
+        <ItemsControl.ItemsPanel>
+            <ItemsPanelTemplate>
+                <WrapPanel />
+            </ItemsPanelTemplate>
+        </ItemsControl.ItemsPanel>
+        <ItemsControl.ItemTemplate>
+            <DataTemplate x:DataType="x:String">
+                <Label Theme="{StaticResource TagLabel}" Content="{Binding}" Margin="0,0,4,4" />
+            </DataTemplate>
+        </ItemsControl.ItemTemplate>
+    </ItemsControl>
     </StackPanel>
 </UserControl>

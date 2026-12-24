@@ -20,12 +20,27 @@
                 <Separator />
                 <MenuItem Header="复制 SVG" Click="OnCopySvg" />
             </MenuFlyout>
-            <DataTemplate x:Key="LibraryTemplate" x:DataType="views:LibraryOption">
-                <StackPanel Orientation="Horizontal" Spacing="6">
-                    <Image Source="{Binding Logo}" IsVisible="{Binding !IsSemi}" Width="18" Height="18" />
+            <DataTemplate x:Key="LibraryLogo" x:DataType="views:LibraryOption">
+                <Panel Width="18" Height="18">
+                    <Image Source="{Binding Logo}" IsVisible="{Binding HasLogo}" Width="18" Height="18" />
+                    <icons:Star Primary="{DynamicResource SemiYellow5}" IsVisible="{Binding IsFavorites}" Width="17" Height="17" />
                     <icons:SemiLogo IsVisible="{Binding IsSemi}" Width="18" Height="18"
                                     Primary="{DynamicResource SemiColorText0}" />
+                </Panel>
+            </DataTemplate>
+            <DataTemplate x:Key="LibraryTemplate" x:DataType="views:LibraryOption">
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <ContentControl Content="{Binding}" ContentTemplate="{StaticResource LibraryLogo}" />
                     <TextBlock Text="{Binding Name}" VerticalAlignment="Center" />
+                    <TextBlock VerticalAlignment="Center" FontSize="12" Opacity="0.8"
+                               Text="{Binding $parent[views:MainView].((vm:MainWindowViewModel)DataContext).Favorites.Count}">
+                        <TextBlock.IsVisible>
+                            <MultiBinding Converter="{x:Static BoolConverters.And}">
+                                <Binding Path="IsFavorites" />
+                                <Binding Path="$parent[views:MainView].((vm:MainWindowViewModel)DataContext).HasFavorites" />
+                            </MultiBinding>
+                        </TextBlock.IsVisible>
+                    </TextBlock>
                 </StackPanel>
             </DataTemplate>
             <ResourceDictionary.ThemeDictionaries>
@@ -39,6 +54,21 @@
         </ResourceDictionary>
     </UserControl.Resources>
     <UserControl.Styles>
+        <Style Selector="Border.tile">
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="CornerRadius" Value="6" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="ContextFlyout" Value="{DynamicResource IconActions}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource BorderCardBorderBrush}" />
+            <Setter Property="Background" Value="{DynamicResource BorderCardBackground}" />
+        </Style>
+        <Style Selector="Border.tile:pointerover">
+            <Setter Property="BoxShadow" Value="{DynamicResource BorderCardBoxShadow}" />
+            <Setter Property="Background" Value="{DynamicResource SemiColorFill0}" />
+        </Style>
+        <Style Selector="Border.tile.selected, ListBox.favorites ListBoxItem:selected Border.tile">
+            <Setter Property="Background" Value="{DynamicResource SemiColorPrimaryLight}" />
+        </Style>
         <Style Selector="ColorPicker.swatch">
             <Setter Property="Theme" Value="{DynamicResource SimpleColorPicker}" />
             <Setter Property="Width" Value="26" />
@@ -79,7 +109,7 @@
         <Style Selector="ComboBox.libraries">
             <Setter Property="IsVisible" Value="False" />
         </Style>
-        <ContainerQuery Name="Toolbar" Query="max-width:740">
+        <ContainerQuery Name="Toolbar" Query="max-width:820">
             <Style Selector="Border.libraryGroup">
                 <Setter Property="IsVisible" Value="False" />
             </Style>
@@ -92,15 +122,21 @@
           Container.Name="Toolbar" Container.Sizing="Width">
         <Border Grid.RowSpan="2" Margin="-6,-34,-6,-6" IsHitTestVisible="False" Background="{DynamicResource GalleryBackdrop}" />
         <Border Theme="{DynamicResource CardBorder}" Margin="0" Padding="12,9">
-            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="14">
+            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="10">
                 <Border Classes="buttonGroup libraryGroup">
                     <ListBox ItemsSource="{x:Static views:LibraryOption.All}" ItemTemplate="{StaticResource LibraryTemplate}"
                              SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" SelectionMode="AlwaysSelected" />
                 </Border>
                 <ComboBox Classes="libraries" MinWidth="136" ItemsSource="{x:Static views:LibraryOption.All}" ItemTemplate="{StaticResource LibraryTemplate}"
-                          SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" />
-                <TextBox Grid.Column="1" Name="SearchBox" MaxWidth="640" Classes="ClearButton"
+                          PlaceholderText="图标库" SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" />
+                <TextBox Grid.Column="1" Name="SearchBox" IsVisible="{Binding !ShowingFavorites}" MaxWidth="640" Classes="ClearButton"
                          Text="{Binding Viewer.SearchInput, Mode=TwoWay, Delay=150}" PlaceholderText="搜索图标、类名或关键词">
+                    <TextBox.InnerLeftContent>
+                        <icons:Search Width="16" Height="16" />
+                    </TextBox.InnerLeftContent>
+                </TextBox>
+                <TextBox Grid.Column="1" Name="FavoriteSearchBox" IsVisible="{Binding ShowingFavorites}" MaxWidth="640" Classes="ClearButton"
+                         Text="{Binding FavoriteSearch, Mode=TwoWay}" PlaceholderText="搜索收藏的图标、类名或图标库">
                     <TextBox.InnerLeftContent>
                         <icons:Search Width="16" Height="16" />
                     </TextBox.InnerLeftContent>
@@ -117,7 +153,7 @@
                 </Border>
             </Grid>
         </Border>
-        <Panel Grid.Row="1">
+        <Panel Grid.Row="1" IsVisible="{Binding !ShowingFavorites}">
             <views:IconParkPage
                 DataContext="{Binding IconParkPage}"
                 IsVisible="{Binding $parent[UserControl].((vm:MainWindowViewModel)DataContext).IconParkPageVisible}" />
@@ -128,6 +164,7 @@
                 DataContext="{Binding SemiPage}"
                 IsVisible="{Binding $parent[UserControl].((vm:MainWindowViewModel)DataContext).SemiPageVisible}" />
         </Panel>
+        <views:FavoritesView Grid.Row="1" IsVisible="{Binding ShowingFavorites}" />
         <u:WindowToastManager Name="Toasts" Grid.RowSpan="2" MaxItems="2" />
     </Grid>
 </UserControl>

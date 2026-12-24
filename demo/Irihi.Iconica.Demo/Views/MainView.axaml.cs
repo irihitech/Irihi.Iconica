@@ -2,6 +2,7 @@ using System;
 using Avalonia.Media.Imaging;
 using Avalonia.Platform;
 using Avalonia;
+using Avalonia.Data.Converters;
 using Avalonia.Input;
 using Avalonia.Input.Platform;
 using Avalonia.Controls.Notifications;
@@ -17,14 +18,25 @@ namespace Irihi.Iconica.Demo.Views;
 
 public record LibraryOption(string Name, Bitmap? Logo)
 {
+    public bool IsFavorites => Name == "收藏";
+    public bool HasLogo => Logo != null;
     public bool IsSemi => Name == "Semi";
 
     public static LibraryOption[] All { get; } =
-        [Load("IconPark", "ico"), Load("TDesign", "ico"), new("Semi", null)];
+        [Load("IconPark"), Load("TDesign"), new("Semi", null), new("收藏", null)];
 
-    private static LibraryOption Load(string name, string extension)
+    public static readonly FuncValueConverter<string, LibraryOption> ForLibrary =
+        new(name => name switch
+        {
+            "IconPark" => All[0],
+            "TDesign" => All[1],
+            "Semi" or "Semi.Lab" => All[2],
+            _ => throw new ArgumentOutOfRangeException(nameof(name))
+        });
+
+    private static LibraryOption Load(string name)
     {
-        using var stream = AssetLoader.Open(new Uri($"avares://Irihi.Iconica.Demo/Assets/Brands/{name}.{extension}"));
+        using var stream = AssetLoader.Open(new Uri($"avares://Irihi.Iconica.Demo/Assets/Brands/{name}.ico"));
         return new LibraryOption(name, new Bitmap(stream));
     }
 }
@@ -59,8 +71,9 @@ public partial class MainView : UserControl
     {
         if (e.Key == Key.F && e.KeyModifiers == KeyModifiers.Control)
         {
-            SearchBox.Focus();
-            SearchBox.SelectAll();
+            var search = FavoriteSearchBox.IsVisible ? FavoriteSearchBox : SearchBox;
+            search.Focus();
+            search.SelectAll();
             e.Handled = true;
         }
     }

@@ -9,8 +9,14 @@ namespace Irihi.Iconica.Demo.Models;
 public partial class IconInfo : ObservableObject
 {
     [ObservableProperty] public partial bool IsSelected { get; set; }
-    // Collected by the multi-select "picked" scope; independent of the previewed icon.
-    [ObservableProperty] public partial bool IsPicked { get; set; }
+    [ObservableProperty] public partial bool IsFavorite { get; set; }
+
+    public bool MatchesSearch(string query)
+    {
+        bool Matches(string text) => text.Contains(query, StringComparison.OrdinalIgnoreCase);
+        return Matches(CategoryChinese) || Matches(Category) || Matches(Title) || Matches(ClassName)
+            || Keywords.Any(Matches) || Tag.Any(Matches);
+    }
 
     public bool HasDistinctClassName => Title != ClassName;
     public IReadOnlyList<string> Tags => new[] { CategoryChinese }.Concat(Tag).Distinct().ToList();

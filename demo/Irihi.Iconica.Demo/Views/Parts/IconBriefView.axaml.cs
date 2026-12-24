@@ -1,6 +1,5 @@
 using Avalonia.Controls;
 using Avalonia.Input;
-using Avalonia.Interactivity;
 using Avalonia.VisualTree;
 using Irihi.Iconica.Demo.ViewModels;
 using Irihi.Iconica.Demo.Models;
@@ -17,9 +16,6 @@ public partial class IconBriefView : UserControl
     private void OnTilePressed(object? sender, PointerPressedEventArgs e)
     {
         if (DataContext is IconInfo icon && this.FindAncestorOfType<IconViewer>()?.DataContext is IconViewerViewModel viewer)
-        {
             viewer.Select(icon);
-            viewer.TogglePicked(icon);
-        }
     }
 }

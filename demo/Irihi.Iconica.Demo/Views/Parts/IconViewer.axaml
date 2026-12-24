@@ -35,22 +35,6 @@
         <Style Selector="views|IconBriefView.list Border.tile">
             <Setter Property="Margin" Value="8" />
         </Style>
-        <Style Selector="Border.tile">
-            <Setter Property="ContextFlyout" Value="{DynamicResource IconActions}" />
-            <Setter Property="BorderBrush" Value="{DynamicResource BorderCardBorderBrush}" />
-            <Setter Property="Background" Value="{DynamicResource BorderCardBackground}" />
-        </Style>
-        <Style Selector="Border.tile:pointerover">
-            <Setter Property="BoxShadow" Value="{DynamicResource BorderCardBoxShadow}" />
-            <Setter Property="Background" Value="{DynamicResource SemiColorFill0}" />
-        </Style>
-        <Style Selector="Border.tile.picked">
-            <Setter Property="BorderBrush" Value="{DynamicResource ButtonDefaultPrimaryForeground}" />
-        </Style>
-        <!-- The primary frame marks "picked"; the previewed tile only gets a tint. -->
-        <Style Selector="Border.tile.selected">
-            <Setter Property="Background" Value="{DynamicResource SemiColorPrimaryLight}" />
-        </Style>
         <Style Selector="views|IconBriefView.list DockPanel.layout">
             <Setter Property="Margin" Value="18,0" />
         </Style>
@@ -76,12 +60,7 @@
         </Style>
         <Style Selector="Border.navigation">
             <Setter Property="Margin" Value="0,0,8,0" />
-            <Setter Property="Width" Value="164" />
-        </Style>
-        <Style Selector="Border.navigation ListBoxItem">
-            <Setter Property="Margin" Value="0" />
-            <Setter Property="Padding" Value="4,6" />
-            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="Width" Value="180" />
         </Style>
         <ContainerQuery Name="Gallery" Query="max-width:480">
             <Style Selector="Border.navigation">
@@ -89,36 +68,33 @@
                 <Setter Property="Margin" Value="0,0,0,8" />
                 <Setter Property="Width" Value="{x:Static x:Double.NaN}" />
             </Style>
+            <Style Selector="Border.navigation.noFamilies">
+                <Setter Property="IsVisible" Value="False" />
+            </Style>
             <Style Selector="ScrollViewer.categories">
                 <Setter Property="IsVisible" Value="False" />
             </Style>
         </ContainerQuery>
     </UserControl.Styles>
     <DockPanel Container.Name="Gallery" Container.Sizing="Width">
-        <Border Classes="navigation" Theme="{DynamicResource CardBorder}" Padding="10">
+        <Border Classes="navigation" Classes.noFamilies="{Binding !HasFamilies}" Theme="{DynamicResource CardBorder}" Padding="10">
             <DockPanel>
-                <ListBox DockPanel.Dock="Top" Theme="{DynamicResource ButtonRadioGroupListBox}"
-                         SelectedIndex="{Binding Scope, Mode=TwoWay}"
-                         SelectionMode="AlwaysSelected">
-                    <ListBox.ItemsPanel>
-                        <ItemsPanelTemplate>
-                            <UniformGrid Rows="1" Columns="2" />
-                        </ItemsPanelTemplate>
-                    </ListBox.ItemsPanel>
-                    <ListBoxItem>
-                        <StackPanel Orientation="Horizontal" Spacing="5">
-                            <semiicon:Apps Width="15" Height="15" />
-                            <TextBlock VerticalAlignment="Center" Text="全部" />
-                        </StackPanel>
-                    </ListBoxItem>
-                    <ListBoxItem>
-                        <StackPanel Orientation="Horizontal" Spacing="5">
-                            <semiicon:TickCircle Width="15" Height="15" />
-                            <TextBlock VerticalAlignment="Center" Text="已选" />
-                        </StackPanel>
-                    </ListBoxItem>
-                </ListBox>
-                <ScrollViewer Name="CategoryScroller" Classes="categories" Margin="0,12,0,0" VerticalScrollBarVisibility="Hidden">
+                <Border DockPanel.Dock="Top" Classes="buttonGroup iconModes" Margin="0,0,0,12" IsVisible="{Binding HasFamilies}">
+                    <ListBox ItemsSource="{Binding Families}" SelectedIndex="{Binding FamilyIndex, Mode=TwoWay}"
+                             SelectionMode="AlwaysSelected">
+                        <ListBox.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <UniformGrid Columns="2" />
+                            </ItemsPanelTemplate>
+                        </ListBox.ItemsPanel>
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <TextBlock VerticalAlignment="Center" Text="{Binding Name}" />
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </Border>
+                <ScrollViewer Name="CategoryScroller" Classes="categories" VerticalScrollBarVisibility="Hidden">
                     <u:Anchor
                         Name="NavAnchor" TopOffset="24"
                         IsAnimated="False"
@@ -138,27 +114,13 @@
             </DockPanel>
         </Border>
         <Border Theme="{DynamicResource CardBorder}" Margin="0" Padding="0">
-            <Grid RowDefinitions="Auto,*">
-                <ListBox Margin="16,14,16,0" Theme="{DynamicResource ButtonRadioGroupListBox}"
-                         ItemsSource="{Binding Families}" IsVisible="{Binding HasFamilies}"
-                         SelectedIndex="{Binding FamilyIndex, Mode=TwoWay}" SelectionMode="AlwaysSelected">
-                    <ListBox.ItemsPanel>
-                        <ItemsPanelTemplate>
-                            <WrapPanel />
-                        </ItemsPanelTemplate>
-                    </ListBox.ItemsPanel>
-                    <ListBox.ItemTemplate>
-                        <DataTemplate>
-                            <TextBlock Text="{Binding Name}" />
-                        </DataTemplate>
-                    </ListBox.ItemTemplate>
-                </ListBox>
-                <TextBlock Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center"
+            <Grid>
+                <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center"
                            Opacity="0.65" Text="{Binding EmptyMessage}" />
-                <ScrollViewer Grid.Row="1"
+                <ScrollViewer
                     Name="IconsContainer">
                     <ScrollViewer.Styles>
-                        <Style Selector="views|IconBriefView :is(semiicon|SemiIconBase)">
+                        <Style Selector="ContentControl.glyph :is(semiicon|SemiIconBase)">
                             <Setter Property="Primary" Value="{DynamicResource PrimaryColor}" />
                             <Setter Property="Secondary" Value="{DynamicResource SecondaryColor}" />
                         </Style>

@@ -5,19 +5,24 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:dataTemplates="clr-namespace:Irihi.Iconica.Demo.DataTemplates"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:icons="https://irihi.tech/iconica/semi"
     xmlns:models="clr-namespace:Irihi.Iconica.Demo.Models"
     x:DataType="models:IconInfo"
     mc:Ignorable="d">
-    <Border Classes="tile" Classes.selected="{Binding IsSelected}" Classes.picked="{Binding IsPicked}" CornerRadius="6"
-            BorderThickness="1" Cursor="Hand"
+    <Border Classes="tile" Classes.selected="{Binding IsSelected}"
             PointerPressed="OnTilePressed">
-        <DockPanel Classes="layout" VerticalAlignment="Center">
-            <ContentControl Classes="glyph" HorizontalAlignment="Center" VerticalAlignment="Center"
-                            Content="{Binding}" ContentTemplate="{x:Static dataTemplates:IconDataTemplate.Instance}" />
-            <StackPanel VerticalAlignment="Center" Spacing="2">
-                <TextBlock Classes="title" FontSize="12" Text="{Binding Title}" TextTrimming="CharacterEllipsis" />
-                <TextBlock Classes="className" Classes.duplicate="{Binding !HasDistinctClassName}" FontSize="12" Text="{Binding ClassName}" TextTrimming="CharacterEllipsis" />
-            </StackPanel>
-        </DockPanel>
+        <Panel>
+            <DockPanel Classes="layout" VerticalAlignment="Center">
+                <ContentControl Classes="glyph" HorizontalAlignment="Center" VerticalAlignment="Center"
+                                Content="{Binding}" ContentTemplate="{x:Static dataTemplates:IconDataTemplate.Instance}" />
+                <StackPanel VerticalAlignment="Center" Spacing="2">
+                    <TextBlock Classes="title" FontSize="12" Text="{Binding Title}" TextTrimming="CharacterEllipsis" />
+                    <TextBlock Classes="className" Classes.duplicate="{Binding !HasDistinctClassName}" FontSize="12" Text="{Binding ClassName}" TextTrimming="CharacterEllipsis" />
+                </StackPanel>
+            </DockPanel>
+            <icons:Star Width="13" Height="13" Margin="5" Primary="{DynamicResource SemiYellow5}"
+                        IsVisible="{Binding IsFavorite}" HorizontalAlignment="Right" VerticalAlignment="Top"
+                        IsHitTestVisible="False" />
+        </Panel>
     </Border>
 </UserControl>

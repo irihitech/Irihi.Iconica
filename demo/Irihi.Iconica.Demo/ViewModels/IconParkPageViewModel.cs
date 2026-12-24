@@ -10,7 +10,7 @@ public class IconParkPageViewModel
 
     public IconParkPageViewModel()
     {
-        Detail = new IconDetailViewModel();
+        Detail = new IconDetailViewModel("IconPark");
         Viewer = new IconViewerViewModel(IconInfo.IconInfos, Detail);
         SettingPanel = new IconParkSettingPanelViewModel();
     }

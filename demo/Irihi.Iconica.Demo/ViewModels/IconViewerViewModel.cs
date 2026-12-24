@@ -14,11 +14,6 @@ public partial class IconViewerViewModel : ObservableObject
 
     public IconDetailViewModel Detail { get; }
 
-    // The picked scope shows a snapshot taken on entry, so unpinning keeps the
-    // tile in place (frameless) until the scope is entered again.
-    private List<IconInfo> _pickedSnapshot = [];
-
-    [ObservableProperty] public partial int Scope { get; set; }
     [ObservableProperty] public partial List<IconCategoryGroup> Groups { get; set; } = [];
     [ObservableProperty] public partial string? SearchInput { get; set; }
     public IReadOnlyList<IconFamily> Families { get; }
@@ -34,11 +29,6 @@ public partial class IconViewerViewModel : ObservableObject
         Reload();
     }
 
-    partial void OnScopeChanged(int value)
-    {
-        if (value == 1) _pickedSnapshot = _source.Where(i => i.IsPicked).ToList();
-        Reload();
-    }
     partial void OnFamilyIndexChanged(int value) => Reload();
     partial void OnSearchInputChanged(string? value) => Reload();
 
@@ -47,29 +37,18 @@ public partial class IconViewerViewModel : ObservableObject
         Detail.IconInfo = icon;
     }
 
-    public void TogglePicked(IconInfo icon)
-    {
-        icon.IsPicked = !icon.IsPicked;
-    }
-
     private void Reload()
     {
         var query = SearchInput?.Trim();
-        IEnumerable<IconInfo> source = Scope == 1 ? _pickedSnapshot : _source;
+        IEnumerable<IconInfo> source = _source;
         if (Families.ElementAtOrDefault(FamilyIndex)?.Matches is { } matches) source = source.Where(matches);
-        if (!string.IsNullOrEmpty(query))
-        {
-            bool Matches(string text) => text.Contains(query, StringComparison.OrdinalIgnoreCase);
-            source = source.Where(i => Matches(i.CategoryChinese) || Matches(i.Category) ||
-                Matches(i.Title) || Matches(i.ClassName) || i.Keywords.Any(Matches));
-        }
+        if (!string.IsNullOrEmpty(query)) source = source.Where(i => i.MatchesSearch(query));
 
         var items = source.ToList();
         if (Detail.IconInfo is not { } selected || !items.Contains(selected))
             Detail.IconInfo = items.FirstOrDefault();
 
-        EmptyMessage = items.Count > 0 ? "" : Scope == 1 && string.IsNullOrEmpty(query) ?
-            "暂无已选图标" : "没有匹配的图标";
+        EmptyMessage = items.Count > 0 ? "" : "没有匹配的图标";
         Groups = items.GroupBy(i => i.Category)
                 .Select(g => new IconCategoryGroup(g.Key, g.First().CategoryChinese, g.ToList()))
                 .ToList();

@@ -10,7 +10,7 @@ public class TDesignPageViewModel
 
     public TDesignPageViewModel()
     {
-        Detail = new IconDetailViewModel();
+        Detail = new IconDetailViewModel("TDesign");
         Viewer = new IconViewerViewModel(IconInfo.TDesignIconInfos, Detail,
             new("Outline", IconInfo.IsOutline),
             new("Filled", IconInfo.IsFilled));
