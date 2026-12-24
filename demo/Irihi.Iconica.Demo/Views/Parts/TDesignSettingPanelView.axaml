@@ -5,6 +5,7 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:u="https://irihi.tech/ursa"
+    xmlns:converters="using:Irihi.Iconica.Demo.Converters"
     xmlns:views="using:Irihi.Iconica.Demo.Views"
     xmlns:viewModels="clr-namespace:Irihi.Iconica.Demo.ViewModels"
     x:DataType="viewModels:TDesignSettingPanelViewModel"
@@ -46,7 +47,7 @@
                     </ListBox.ItemsPanel>
                     <ListBox.ItemTemplate>
                         <DataTemplate>
-                            <TextBlock VerticalAlignment="Center" Text="{Binding Converter={StaticResource ModeLabel}}" />
+                            <TextBlock VerticalAlignment="Center" Text="{Binding Converter={converters:ModeLabelConverter}}" />
                         </DataTemplate>
                     </ListBox.ItemTemplate>
                 </ListBox>
@@ -57,28 +58,28 @@
                 <TextBlock FontSize="12" Opacity="0.8" Text="描边 1" />
                 <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8">
                     <ColorPicker Classes="swatch" Color="{Binding Stroke1Color, Mode=TwoWay}" />
-                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding Stroke1Color, Mode=TwoWay, Converter={StaticResource HexColor}, UpdateSourceTrigger=LostFocus}" />
+                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding Stroke1Color, Mode=TwoWay, Converter={converters:HexColorConverter}, UpdateSourceTrigger=LostFocus}" />
                 </Grid>
             </StackPanel>
             <StackPanel Margin="6,4" Spacing="5" IsVisible="{Binding ShowStroke2}">
                 <TextBlock FontSize="12" Opacity="0.8" Text="描边 2" />
                 <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8">
                     <ColorPicker Classes="swatch" Color="{Binding Stroke2Color, Mode=TwoWay}" />
-                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding Stroke2Color, Mode=TwoWay, Converter={StaticResource HexColor}, UpdateSourceTrigger=LostFocus}" />
+                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding Stroke2Color, Mode=TwoWay, Converter={converters:HexColorConverter}, UpdateSourceTrigger=LostFocus}" />
                 </Grid>
             </StackPanel>
             <StackPanel Margin="6,4" Spacing="5" IsVisible="{Binding ShowFill1}">
                 <TextBlock FontSize="12" Opacity="0.8" Text="填充 1" />
                 <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8">
                     <ColorPicker Classes="swatch" Color="{Binding Fill1Color, Mode=TwoWay}" />
-                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding Fill1Color, Mode=TwoWay, Converter={StaticResource HexColor}, UpdateSourceTrigger=LostFocus}" />
+                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding Fill1Color, Mode=TwoWay, Converter={converters:HexColorConverter}, UpdateSourceTrigger=LostFocus}" />
                 </Grid>
             </StackPanel>
             <StackPanel Margin="6,4" Spacing="5" IsVisible="{Binding ShowFill2}">
                 <TextBlock FontSize="12" Opacity="0.8" Text="填充 2" />
                 <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8">
                     <ColorPicker Classes="swatch" Color="{Binding Fill2Color, Mode=TwoWay}" />
-                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding Fill2Color, Mode=TwoWay, Converter={StaticResource HexColor}, UpdateSourceTrigger=LostFocus}" />
+                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding Fill2Color, Mode=TwoWay, Converter={converters:HexColorConverter}, UpdateSourceTrigger=LostFocus}" />
                 </Grid>
             </StackPanel>
         </UniformGrid>

@@ -81,7 +81,7 @@
                         HorizontalContentAlignment="Center" Content="{Binding Glyph}">
             <ContentControl.DataTemplates>
                 <DataTemplate DataType="models:IconInfo">
-                    <ContentControl Content="{Binding}" ContentTemplate="{x:Static dataTemplates:IconDataTemplate.Instance}" />
+                    <ContentControl Content="{Binding}" ContentTemplate="{dataTemplates:IconDataTemplate}" />
                 </DataTemplate>
                 <DataTemplate DataType="viewModels:FavoritePreview">
                     <views:FavoriteGlyph Preview="{Binding}" />

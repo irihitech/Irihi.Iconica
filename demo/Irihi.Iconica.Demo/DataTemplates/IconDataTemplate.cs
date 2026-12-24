@@ -1,18 +1,20 @@
+using System;
+using Avalonia.Controls;
 using Avalonia.Controls.Templates;
+using Irihi.Avalonia.Shared.MarkupExtensions;
 using Irihi.Iconica.Demo.Models;
-using Control = Avalonia.Controls.Control;
 
 namespace Irihi.Iconica.Demo.DataTemplates;
 
-public class IconDataTemplate: IDataTemplate
+public sealed class IconDataTemplate : IMarkupExtension<IDataTemplate>, IDataTemplate
 {
-    public static IconDataTemplate Instance { get; } = new();
     public Control? Build(object? param)
     {
         if (param is IconInfo i)
         {
             return i.Creator?.Invoke();
         }
+
         return null;
     }
 
@@ -20,4 +22,6 @@ public class IconDataTemplate: IDataTemplate
     {
         return data is IconInfo;
     }
+
+    public IDataTemplate ProvideValue(IServiceProvider serviceProvider) => this;
 }

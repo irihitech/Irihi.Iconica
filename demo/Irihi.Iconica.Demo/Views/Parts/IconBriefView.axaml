@@ -14,7 +14,7 @@
         <Panel>
             <DockPanel Classes="layout" VerticalAlignment="Center">
                 <ContentControl Classes="glyph" HorizontalAlignment="Center" VerticalAlignment="Center"
-                                Content="{Binding}" ContentTemplate="{x:Static dataTemplates:IconDataTemplate.Instance}" />
+                                Content="{Binding}" ContentTemplate="{dataTemplates:IconDataTemplate}" />
                 <StackPanel VerticalAlignment="Center" Spacing="2">
                     <TextBlock Classes="title" FontSize="12" Text="{Binding Title}" TextTrimming="CharacterEllipsis" />
                     <TextBlock Classes="className" Classes.duplicate="{Binding !HasDistinctClassName}" FontSize="12" Text="{Binding ClassName}" TextTrimming="CharacterEllipsis" />

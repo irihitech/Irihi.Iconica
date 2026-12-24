@@ -5,6 +5,7 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:u="https://irihi.tech/ursa"
+    xmlns:converters="using:Irihi.Iconica.Demo.Converters"
     xmlns:views="using:Irihi.Iconica.Demo.Views"
     xmlns:viewModels="clr-namespace:Irihi.Iconica.Demo.ViewModels"
     x:DataType="viewModels:SemiSettingPanelViewModel"
@@ -27,14 +28,14 @@
                 <TextBlock FontSize="12" Opacity="0.8" Text="主色" />
                 <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8">
                     <ColorPicker Classes="swatch" Color="{Binding PrimaryColor, Mode=TwoWay}" />
-                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding PrimaryColor, Mode=TwoWay, Converter={StaticResource HexColor}, UpdateSourceTrigger=LostFocus}" />
+                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding PrimaryColor, Mode=TwoWay, Converter={converters:HexColorConverter}, UpdateSourceTrigger=LostFocus}" />
                 </Grid>
             </StackPanel>
             <StackPanel Margin="6,4" Spacing="5" IsVisible="{Binding ShowSecondaryColor}">
                 <TextBlock FontSize="12" Opacity="0.8" Text="强调色" />
                 <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8">
                     <ColorPicker Classes="swatch" Color="{Binding SecondaryColor, Mode=TwoWay}" />
-                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding SecondaryColor, Mode=TwoWay, Converter={StaticResource HexColor}, UpdateSourceTrigger=LostFocus}" />
+                    <TextBox Grid.Column="1" MaxLength="9" Text="{Binding SecondaryColor, Mode=TwoWay, Converter={converters:HexColorConverter}, UpdateSourceTrigger=LostFocus}" />
                 </Grid>
             </StackPanel>
         </UniformGrid>
