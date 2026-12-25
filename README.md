@@ -6,7 +6,7 @@ English | [简体中文](README.zh-CN.md)
 
 Avalonia icon libraries that ship popular open-source icon sets as **native, runtime-customizable controls** — no SVG files, no asset management, full type safety.
 
-| Package | NuGet | Icons | Icon source |
+| Package | License | Icons | Icon source |
 |---|---|---|---|
 | [Irihi.Iconica.IconPark](src/Irihi.Iconica.IconPark) | Apache-2.0 | 2,600+ | [ByteDance IconPark](https://github.com/bytedance/iconpark) |
 | [Irihi.Iconica.Semi](src/Irihi.Iconica.Semi) | MIT | 500+ | [Semi Design Icons](https://github.com/DouyinFE/semi-design) |
@@ -97,6 +97,7 @@ src/
 tools/
 ├── IconGenerator.Shared/          # Shared generator library
 ├── IconGenerator.IconPark/        # Generates IconPark icon classes from SVG
+├── IconGenerator.Lucide/         # Generates Lucide icon classes from SVG
 ├── IconGenerator.Semi/            # Generates Semi icon classes from SVG
 └── IconGenerator.TDesign/         # Generates TDesign icon classes from SVG
 demo/
@@ -106,6 +107,7 @@ demo/
 external/
 ├── iconpark/                      # IconPark source (git submodule)
 ├── semi-design/                   # Semi Design source (git submodule)
+├── lucide/                        # Lucide source (git submodule)
 └── tdesign-icons/                 # TDesign Icons source (git submodule)
 ```
 
@@ -113,8 +115,9 @@ external/
 
 ### Prerequisites
 
-- .NET 8.0 SDK or later
-- Git
+- .NET 10 SDK (see `global.json`)
+
+The libraries and generators target .NET 8 and .NET 10. The demo requires .NET 10.
 
 ### Steps
 
@@ -134,6 +137,7 @@ To regenerate icon classes after updating a submodule:
 ```bash
 dotnet run --project tools/IconGenerator.IconPark -f net10.0
 dotnet run --project tools/IconGenerator.Semi -f net10.0
+dotnet run --project tools/IconGenerator.Lucide -f net10.0
 dotnet run --project tools/IconGenerator.TDesign -f net10.0
 ```
 
@@ -143,7 +147,7 @@ dotnet run --project tools/IconGenerator.TDesign -f net10.0
 dotnet run --project demo/Irihi.Iconica.Demo.Desktop
 ```
 
-The demo provides a searchable gallery of all icons with live customization options.
+The demo provides a searchable gallery of all icons with live customization, favorites, category filters, and an English / Simplified Chinese language toggle.
 
 ## License
 
@@ -158,5 +162,6 @@ This product includes icons from:
 - **IconPark** (https://github.com/bytedance/iconpark), Copyright 2019-present Bytedance Inc., Apache License 2.0
 - **Semi Design** (https://github.com/DouyinFE/semi-design), Copyright (c) 2020-present ByteDance Inc., MIT License
 - **TDesign Icons** (https://github.com/Tencent/tdesign-icons), Copyright (c) 2021-present TDesign, MIT License
+- **Lucide** (https://github.com/lucide-icons/lucide), ISC License; some icons derive from Feather and use the MIT License. See [Lucide-LICENSE](src/Irihi.Iconica.Lucide/Lucide-LICENSE).
 
 Attribution notices are included in each package's `NOTICE` file. Generated code and libraries: Copyright © 2025 IRIHI Technology Co., Ltd.

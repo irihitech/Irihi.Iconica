@@ -6,7 +6,7 @@
 
 面向 Avalonia 的图标库：将流行的开源图标集封装为**原生、可运行时定制的控件**——无需 SVG 文件、无需资源管理、完全类型安全。
 
-| 包 | NuGet | 图标数 | 图标来源 |
+| 包 | 许可证 | 图标数 | 图标来源 |
 |---|---|---|---|
 | [Irihi.Iconica.IconPark](src/Irihi.Iconica.IconPark) | Apache-2.0 | 2600+ | [字节跳动 IconPark](https://github.com/bytedance/iconpark) |
 | [Irihi.Iconica.Semi](src/Irihi.Iconica.Semi) | MIT | 500+ | [Semi Design Icons](https://github.com/DouyinFE/semi-design) |
@@ -97,6 +97,7 @@ src/
 tools/
 ├── IconGenerator.Shared/          # 生成器共享类库
 ├── IconGenerator.IconPark/        # 从 SVG 生成 IconPark 图标类
+├── IconGenerator.Lucide/         # Lucide 图标生成器
 ├── IconGenerator.Semi/            # 从 SVG 生成 Semi 图标类
 └── IconGenerator.TDesign/         # 从 SVG 生成 TDesign 图标类
 demo/
@@ -106,6 +107,7 @@ demo/
 external/
 ├── iconpark/                      # IconPark 源码（git submodule）
 ├── semi-design/                   # Semi Design 源码（git submodule）
+├── lucide/                        # Lucide 源码（git submodule）
 └── tdesign-icons/                 # TDesign Icons 源码（git submodule）
 ```
 
@@ -113,7 +115,9 @@ external/
 
 ### 环境要求
 
-- .NET 8.0 SDK 或更高版本
+- .NET 10 SDK（见 `global.json`）
+
+库和生成器支持 .NET 8 与 .NET 10，Demo 需要 .NET 10。
 
 ### 步骤
 
@@ -133,6 +137,7 @@ dotnet build Irihi.Iconica.slnx
 ```bash
 dotnet run --project tools/IconGenerator.IconPark -f net10.0
 dotnet run --project tools/IconGenerator.Semi -f net10.0
+dotnet run --project tools/IconGenerator.Lucide -f net10.0
 dotnet run --project tools/IconGenerator.TDesign -f net10.0
 ```
 
@@ -142,7 +147,7 @@ dotnet run --project tools/IconGenerator.TDesign -f net10.0
 dotnet run --project demo/Irihi.Iconica.Demo.Desktop
 ```
 
-Demo 提供全部图标的可搜索画廊，并支持实时定制预览。
+Demo 提供可搜索的图标画廊，支持实时定制、收藏、分类筛选和英语／简体中文切换。
 
 ## 许可证
 
@@ -155,5 +160,6 @@ Demo 提供全部图标的可搜索画廊，并支持实时定制预览。
 - **IconPark**（https://github.com/bytedance/iconpark），Copyright 2019-present Bytedance Inc.，Apache License 2.0
 - **Semi Design**（https://github.com/DouyinFE/semi-design），Copyright (c) 2020-present ByteDance Inc.，MIT License
 - **TDesign Icons**（https://github.com/Tencent/tdesign-icons），Copyright (c) 2021-present TDesign，MIT License
+- **Lucide**（https://github.com/lucide-icons/lucide），ISC License；部分图标源自 Feather，适用 MIT License，详见 [Lucide-LICENSE](src/Irihi.Iconica.Lucide/Lucide-LICENSE)
 
 各包随附的 `NOTICE` 文件中包含上述归因声明。生成代码与库：Copyright © 2025 IRIHI Technology Co., Ltd.（上海铱泓科技服务有限公司）
