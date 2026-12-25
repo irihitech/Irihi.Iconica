@@ -17,5 +17,7 @@ public class IconCategoryGroup
 
     public List<IconInfo> Items { get; }
 
-    public string CategoryDisplay => $"{CategoryChinese} ({Items.Count})";
+    public string DisplayCategory => string.IsNullOrEmpty(CategoryChinese) ? Category : CategoryChinese;
+
+    public string CategoryDisplay => $"{DisplayCategory} ({Items.Count})";
 }

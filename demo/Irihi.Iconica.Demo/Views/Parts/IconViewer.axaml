@@ -105,7 +105,7 @@
                         <u:Anchor.ItemTemplate>
                             <DataTemplate>
                                 <Grid ColumnDefinitions="*,Auto" Width="112" Margin="4">
-                                    <TextBlock Text="{Binding CategoryChinese}" TextTrimming="CharacterEllipsis" />
+                                    <TextBlock Text="{Binding DisplayCategory}" TextTrimming="CharacterEllipsis" />
                                     <TextBlock Grid.Column="1" Opacity="0.6" FontSize="12" Text="{Binding Items.Count}" />
                                 </Grid>
                             </DataTemplate>

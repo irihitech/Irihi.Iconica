@@ -85,7 +85,9 @@ src/
 ├── Irihi.Iconica.IconPark/        # IconPark 包
 ├── Irihi.Iconica.Semi/            # Semi 包（主包图标）
 ├── Irihi.Iconica.Semi.Lab/        # Semi lab 包（彩色图标）
-├── Irihi.Iconica.TDesign/         # TDesign 包
+└── Irihi.Iconica.TDesign/         # TDesign 包
+tools/
+├── IconGenerator.Shared/          # 生成器共享类库
 ├── IconGenerator.IconPark/        # 从 SVG 生成 IconPark 图标类
 ├── IconGenerator.Semi/            # 从 SVG 生成 Semi 图标类
 └── IconGenerator.TDesign/         # 从 SVG 生成 TDesign 图标类
@@ -121,9 +123,9 @@ dotnet build Irihi.Iconica.slnx
 更新子模块后，如需重新生成图标类：
 
 ```bash
-dotnet run --project src/IconGenerator.IconPark -f net10.0
-dotnet run --project src/IconGenerator.Semi -f net10.0
-dotnet run --project src/IconGenerator.TDesign -f net10.0
+dotnet run --project tools/IconGenerator.IconPark -f net10.0
+dotnet run --project tools/IconGenerator.Semi -f net10.0
+dotnet run --project tools/IconGenerator.TDesign -f net10.0
 ```
 
 ### 运行 Demo

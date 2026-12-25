@@ -19,7 +19,7 @@ public partial class IconInfo : ObservableObject
     }
 
     public bool HasDistinctClassName => Title != ClassName;
-    public IReadOnlyList<string> Tags => new[] { CategoryChinese }.Concat(Tag).Distinct().ToList();
+    public IReadOnlyList<string> Tags => new[] { string.IsNullOrEmpty(CategoryChinese) ? Category : CategoryChinese }.Concat(Tag).Where(tag => !string.IsNullOrEmpty(tag)).Distinct().ToList();
 
     public int Id { get; set; }
     public string Title { get; set; } = string.Empty;

@@ -39,7 +39,7 @@ The icon sources are checked out as a git submodule under `external/semi-design`
 the submodule, regenerate the icon classes:
 
 ```bash
-dotnet run --project src/IconGenerator.Semi -f net10.0
+dotnet run --project tools/IconGenerator.Semi -f net10.0
 ```
 
 This regenerates:

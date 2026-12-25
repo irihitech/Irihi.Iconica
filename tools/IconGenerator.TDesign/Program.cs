@@ -1,11 +1,12 @@
 using System.Globalization;
 using System.Text;
 using System.Xml;
+using IconGenerator.Shared;
 using IconGenerator.TDesign;
 using Jint;
 
 // Repository root: explicit --root <path> wins; otherwise infer from build output location
-// (src/IconGenerator.TDesign/bin/{Config}/{TFM} -> 5 levels up).
+// (tools/IconGenerator.TDesign/bin/{Config}/{TFM} -> 5 levels up).
 var rootPath = args.Length >= 2 && args[0] == "--root"
     ? Path.GetFullPath(args[1])
     : Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", ".."));
@@ -69,7 +70,7 @@ foreach (var svgFile in svgFiles)
             ClassName = className,
             Name = iconName,
             Category = meta?.Category ?? "Other",
-            CategoryCN = meta?.CategoryCN ?? "其他",
+            CategoryCN = meta?.CategoryCN ?? string.Empty,
             Title = meta is { Keywords.Count: > 0 } ? meta.Keywords[0] : string.Empty,
             Keywords = meta?.Keywords ?? [],
         });

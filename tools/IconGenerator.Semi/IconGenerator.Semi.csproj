@@ -9,6 +9,6 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <Compile Include="../GenerationOutput.cs" Link="GenerationOutput.cs" />
+        <ProjectReference Include="../IconGenerator.Shared/IconGenerator.Shared.csproj" />
     </ItemGroup>
 </Project>

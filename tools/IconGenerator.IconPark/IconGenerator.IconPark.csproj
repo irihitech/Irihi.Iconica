@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
         <OutputType>Exe</OutputType>
@@ -6,13 +6,10 @@
         <LangVersion>latest</LangVersion>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
+        <RootNamespace>IconGenerator</RootNamespace>
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Jint" />
-    </ItemGroup>
-
-    <ItemGroup>
-        <Compile Include="../GenerationOutput.cs" Link="GenerationOutput.cs" />
+        <ProjectReference Include="../IconGenerator.Shared/IconGenerator.Shared.csproj" />
     </ItemGroup>
 </Project>

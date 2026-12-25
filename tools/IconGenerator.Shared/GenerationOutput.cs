@@ -1,5 +1,7 @@
+namespace IconGenerator.Shared;
+
 // Stage outside the projects so temporary sources never enter the SDK compile glob.
-internal sealed class GenerationOutput(string root) : IDisposable
+public sealed class GenerationOutput(string root) : IDisposable
 {
     private readonly string _stage = Path.Combine(root, $".iconica-{Guid.NewGuid():N}");
     private readonly List<(string Source, string Target, bool Directory)> _entries = [];

@@ -4,7 +4,7 @@ Step-by-step SOP for wiring a new upstream icon set into Irihi.Iconica.
 Read `AGENTS.md` first for the hard rules (generated code, submodules, idempotency).
 
 **TDesign is the reference implementation** — keep its files open alongside this
-document: `src/IconGenerator.TDesign/`, `src/Irihi.Iconica.TDesign/`,
+document: `tools/IconGenerator.TDesign/`, `src/Irihi.Iconica.TDesign/`,
 `demo/Irihi.Iconica.Demo/` (search for "TDesign").
 
 ## 0. Decide the mapping before writing code
@@ -45,7 +45,7 @@ git submodule add git@github.com:<org>/<upstream-repo>.git external/<name>
 
 Existing entries in `.gitmodules` use SSH URLs. Submodules are read-only inputs.
 
-## 2. Create `src/IconGenerator.<Set>`
+## 2. Create `tools/IconGenerator.<Set>`
 
 Console app, `<TargetFrameworks>net8.0;net10.0</TargetFrameworks>`. Copy the
 skeleton from `IconGenerator.TDesign` (SVG + XML parsing) or `IconGenerator.IconPark`
@@ -53,10 +53,11 @@ skeleton from `IconGenerator.TDesign` (SVG + XML parsing) or `IconGenerator.Icon
 
 - Repository root: optional `--root <path>` argument; default is five levels up
   from the build output directory.
-- **Delete and recreate** output directories before writing, so icons removed
-  upstream never linger.
+- Add a project reference to `tools/IconGenerator.Shared/IconGenerator.Shared.csproj`.
+  Use `GenerationOutput` to stage complete
+  output directories and demo metadata. Publish only after validation succeeds.
 - **Fail fast**: collect per-icon failures, print them plus a summary to
-  stderr, `Environment.Exit(1)`.
+  stderr, set `Environment.ExitCode = 1` and return so staged files are cleaned up.
 - **Idempotent output**: single-line header (no dates, no copyright years —
   attribution belongs in `NOTICE`), deterministic ordering.
 - Outputs:
@@ -98,8 +99,8 @@ Copy `Irihi.Iconica.TDesign` and adapt:
 
 ## 5. Solution and CI
 
-- Add the two new projects to `Irihi.Iconica.slnx` (generators at the top
-  level, packages beside the existing ones).
+- Add the two new projects to `Irihi.Iconica.slnx` under the `Generators`
+  and `Libraries` solution folders respectively.
 - `.github/workflows/pack.yml` — add a boolean input `Irihi_Iconica_<Set>` and
   a `dotnet pack src/Irihi.Iconica.<Set> -o nugets` step gated on it.
 - `.github/workflows/release-tag.yml` — pass the new pack option through if it

@@ -3,13 +3,14 @@ using System.Text;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 using System.Xml;
+using IconGenerator.Shared;
 using IconGenerator.IconPark;
 
 // Emit C# numeric literals independently of the host locale.
 CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
 
 // Repository root: explicit --root <path> wins; otherwise infer from build output location
-// (src/IconGenerator.IconPark/bin/{Config}/{TFM} -> 5 levels up).
+// (tools/IconGenerator.IconPark/bin/{Config}/{TFM} -> 5 levels up).
 var rootPath = args.Length >= 2 && args[0] == "--root"
     ? Path.GetFullPath(args[1])
     : Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", ".."));

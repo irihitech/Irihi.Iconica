@@ -17,7 +17,8 @@ git submodule by a console generator. The recurring task in this repo is
 |---|---|
 | `src/Irihi.Iconica.Core` | Shared drawing model (`DrawingElement`, `DrawingContextExtensions`). Referenced by every icon package. |
 | `src/Irihi.Iconica.<Set>` | One publishable package per upstream set. Hand-written `<Set>IconBase` control in `Core/`, machine-generated icon classes in `Generated/`. |
-| `src/IconGenerator.<Set>` | Console app that parses the upstream submodule and regenerates `Generated/` plus demo metadata. |
+| `tools/IconGenerator.Shared/` | Non-packable class library referenced by the generators. |
+| `tools/IconGenerator.<Set>` | Console app that parses the upstream submodule and regenerates `Generated/` plus demo metadata. |
 | `external/<repo>` | Git submodules pinning upstream icon sources. Read-only inputs. |
 | `demo/Irihi.Iconica.Demo` | Shared gallery UI (Views/ViewModels/Models). Hosted by `.Desktop` and `.Browser` projects. |
 | `.github/workflows/` | CI. All publishing workflows are manually triggered (`workflow_dispatch`). |
@@ -52,11 +53,12 @@ dotnet build Irihi.Iconica.slnx
 
 # Regenerate icons (requires initialized submodules).
 # -f is required because generators multi-target net8.0/net10.0.
-dotnet run --project src/IconGenerator.IconPark -f net10.0
-dotnet run --project src/IconGenerator.TDesign  -f net10.0
+dotnet run --project tools/IconGenerator.IconPark -f net10.0
+dotnet run --project tools/IconGenerator.Semi -f net10.0
+dotnet run --project tools/IconGenerator.TDesign  -f net10.0
 
 # Optional: explicit repo root (works from any working directory)
-dotnet run --project src/IconGenerator.TDesign -f net10.0 --root /absolute/path/to/Irihi.Iconica
+dotnet run --project tools/IconGenerator.TDesign -f net10.0 --root /absolute/path/to/Irihi.Iconica
 
 # Run the demo (desktop)
 dotnet run --project demo/Irihi.Iconica.Demo.Desktop

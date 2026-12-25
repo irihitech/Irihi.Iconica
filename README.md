@@ -85,7 +85,9 @@ src/
 ├── Irihi.Iconica.IconPark/        # IconPark package
 ├── Irihi.Iconica.Semi/            # Semi package (main icons)
 ├── Irihi.Iconica.Semi.Lab/        # Semi lab package (colorful icons)
-├── Irihi.Iconica.TDesign/         # TDesign package
+└── Irihi.Iconica.TDesign/         # TDesign package
+tools/
+├── IconGenerator.Shared/          # Shared generator library
 ├── IconGenerator.IconPark/        # Generates IconPark icon classes from SVG
 ├── IconGenerator.Semi/            # Generates Semi icon classes from SVG
 └── IconGenerator.TDesign/         # Generates TDesign icon classes from SVG
@@ -122,9 +124,9 @@ dotnet build Irihi.Iconica.slnx
 To regenerate icon classes after updating a submodule:
 
 ```bash
-dotnet run --project src/IconGenerator.IconPark -f net10.0
-dotnet run --project src/IconGenerator.Semi -f net10.0
-dotnet run --project src/IconGenerator.TDesign -f net10.0
+dotnet run --project tools/IconGenerator.IconPark -f net10.0
+dotnet run --project tools/IconGenerator.Semi -f net10.0
+dotnet run --project tools/IconGenerator.TDesign -f net10.0
 ```
 
 ### Run the demo

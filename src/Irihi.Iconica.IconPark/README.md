@@ -97,8 +97,7 @@ This will clone the ByteDance IconPark repository into the `iconpark` directory.
 #### 3. Run the Icon Generator
 The IconGenerator tool parses SVG files from IconPark and generates C# icon classes:
 ```bash
-cd src/IconGenerator
-dotnet run
+dotnet run --project tools/IconGenerator.IconPark -f net10.0
 ```
 
 This process:
@@ -109,8 +108,7 @@ This process:
 
 #### 4. Build the Solution
 ```bash
-cd ../..
-dotnet build Irihi.Iconica.IconPark.sln
+dotnet build Irihi.Iconica.slnx
 ```
 
 The build will produce:

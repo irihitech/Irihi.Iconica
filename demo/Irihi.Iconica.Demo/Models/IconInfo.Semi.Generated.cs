@@ -24,7 +24,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "AbsoluteStroked",
             Name = "absolute_stroked",
             Title = "AbsoluteStroked",
@@ -35,7 +34,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Activity",
             Name = "activity",
             Title = "Activity",
@@ -46,7 +44,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "One Color",
-            CategoryChinese = "单色",
             ClassName = "AIBellLevel1",
             Name = "ai_bell_level_1",
             Title = "AIBellLevel1",
@@ -57,7 +54,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Two Color",
-            CategoryChinese = "双色",
             ClassName = "AIBellLevel2",
             Name = "ai_bell_level_2",
             Title = "AIBellLevel2",
@@ -68,7 +64,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Multiple Color",
-            CategoryChinese = "多色",
             ClassName = "AIBellLevel3",
             Name = "ai_bell_level_3",
             Title = "AIBellLevel3",
@@ -79,7 +74,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "One Color",
-            CategoryChinese = "单色",
             ClassName = "AIEditLevel1",
             Name = "ai_edit_level_1",
             Title = "AIEditLevel1",
@@ -90,7 +84,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Two Color",
-            CategoryChinese = "双色",
             ClassName = "AIEditLevel2",
             Name = "ai_edit_level_2",
             Title = "AIEditLevel2",
@@ -101,7 +94,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Multiple Color",
-            CategoryChinese = "多色",
             ClassName = "AIEditLevel3",
             Name = "ai_edit_level_3",
             Title = "AIEditLevel3",
@@ -112,7 +104,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "One Color",
-            CategoryChinese = "单色",
             ClassName = "AIFileLevel1",
             Name = "ai_file_level_1",
             Title = "AIFileLevel1",
@@ -123,7 +114,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Two Color",
-            CategoryChinese = "双色",
             ClassName = "AIFileLevel2",
             Name = "ai_file_level_2",
             Title = "AIFileLevel2",
@@ -134,7 +124,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Multiple Color",
-            CategoryChinese = "多色",
             ClassName = "AIFileLevel3",
             Name = "ai_file_level_3",
             Title = "AIFileLevel3",
@@ -145,7 +134,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "One Color",
-            CategoryChinese = "单色",
             ClassName = "AIFilledLevel1",
             Name = "ai_filled_level_1",
             Title = "AIFilledLevel1",
@@ -156,7 +144,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Two Color",
-            CategoryChinese = "双色",
             ClassName = "AIFilledLevel2",
             Name = "ai_filled_level_2",
             Title = "AIFilledLevel2",
@@ -167,7 +154,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Multiple Color",
-            CategoryChinese = "多色",
             ClassName = "AIFilledLevel3",
             Name = "ai_filled_level_3",
             Title = "AIFilledLevel3",
@@ -178,7 +164,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "One Color",
-            CategoryChinese = "单色",
             ClassName = "AIImageLevel1",
             Name = "ai_image_level_1",
             Title = "AIImageLevel1",
@@ -189,7 +174,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Two Color",
-            CategoryChinese = "双色",
             ClassName = "AIImageLevel2",
             Name = "ai_image_level_2",
             Title = "AIImageLevel2",
@@ -200,7 +184,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Multiple Color",
-            CategoryChinese = "多色",
             ClassName = "AIImageLevel3",
             Name = "ai_image_level_3",
             Title = "AIImageLevel3",
@@ -211,7 +194,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Multiple Color",
-            CategoryChinese = "多色",
             ClassName = "AILoading",
             Name = "ai_loading",
             Title = "AILoading",
@@ -222,7 +204,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "One Color",
-            CategoryChinese = "单色",
             ClassName = "AISearchLevel1",
             Name = "ai_search_level_1",
             Title = "AISearchLevel1",
@@ -233,7 +214,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Two Color",
-            CategoryChinese = "双色",
             ClassName = "AISearchLevel2",
             Name = "ai_search_level_2",
             Title = "AISearchLevel2",
@@ -244,7 +224,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Multiple Color",
-            CategoryChinese = "多色",
             ClassName = "AISearchLevel3",
             Name = "ai_search_level_3",
             Title = "AISearchLevel3",
@@ -255,7 +234,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "One Color",
-            CategoryChinese = "单色",
             ClassName = "AIStrokedLevel1",
             Name = "ai_stroked_level_1",
             Title = "AIStrokedLevel1",
@@ -266,7 +244,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Two Color",
-            CategoryChinese = "双色",
             ClassName = "AIStrokedLevel2",
             Name = "ai_stroked_level_2",
             Title = "AIStrokedLevel2",
@@ -277,7 +254,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Multiple Color",
-            CategoryChinese = "多色",
             ClassName = "AIStrokedLevel3",
             Name = "ai_stroked_level_3",
             Title = "AIStrokedLevel3",
@@ -288,7 +264,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "One Color",
-            CategoryChinese = "单色",
             ClassName = "AIWandLevel1",
             Name = "ai_wand_level_1",
             Title = "AIWandLevel1",
@@ -299,7 +274,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Two Color",
-            CategoryChinese = "双色",
             ClassName = "AIWandLevel2",
             Name = "ai_wand_level_2",
             Title = "AIWandLevel2",
@@ -310,7 +284,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Multiple Color",
-            CategoryChinese = "多色",
             ClassName = "AIWandLevel3",
             Name = "ai_wand_level_3",
             Title = "AIWandLevel3",
@@ -321,7 +294,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Time",
-            CategoryChinese = "时间",
             ClassName = "Alarm",
             Name = "alarm",
             Title = "Alarm",
@@ -332,7 +304,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Time",
-            CategoryChinese = "时间",
             ClassName = "AlarmStroked",
             Name = "alarm_stroked",
             Title = "AlarmStroked",
@@ -343,7 +314,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Alert",
-            CategoryChinese = "警示",
             ClassName = "AlertCircle",
             Name = "alert_circle",
             Title = "AlertCircle",
@@ -354,7 +324,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Alert",
-            CategoryChinese = "警示",
             ClassName = "AlertTriangle",
             Name = "alert_triangle",
             Title = "AlertTriangle",
@@ -365,7 +334,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "AlignBottom",
             Name = "align_bottom",
             Title = "AlignBottom",
@@ -376,7 +344,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "AlignCenter",
             Name = "align_center",
             Title = "AlignCenter",
@@ -387,7 +354,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "AlignCenterVertical",
             Name = "align_center_vertical",
             Title = "AlignCenterVertical",
@@ -398,7 +364,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Editor",
-            CategoryChinese = "编辑器",
             ClassName = "AlignHCenterStroked",
             Name = "align_h_center_stroked",
             Title = "AlignHCenterStroked",
@@ -409,7 +374,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Editor",
-            CategoryChinese = "编辑器",
             ClassName = "AlignHLeftStroked",
             Name = "align_h_left_stroked",
             Title = "AlignHLeftStroked",
@@ -420,7 +384,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Editor",
-            CategoryChinese = "编辑器",
             ClassName = "AlignHRightStroked",
             Name = "align_h_right_stroked",
             Title = "AlignHRightStroked",
@@ -431,7 +394,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "AlignJustify",
             Name = "align_justify",
             Title = "AlignJustify",
@@ -442,7 +404,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "AlignLeft",
             Name = "align_left",
             Title = "AlignLeft",
@@ -453,7 +414,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "AlignRight",
             Name = "align_right",
             Title = "AlignRight",
@@ -464,7 +424,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "AlignTop",
             Name = "align_top",
             Title = "AlignTop",
@@ -475,7 +434,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "AlignVBotStroked",
             Name = "align_v_bot_stroked",
             Title = "AlignVBotStroked",
@@ -486,7 +444,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Editor",
-            CategoryChinese = "编辑器",
             ClassName = "AlignVBottomStroked",
             Name = "align_v_bottom_stroked",
             Title = "AlignVBottomStroked",
@@ -497,7 +454,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Editor",
-            CategoryChinese = "编辑器",
             ClassName = "AlignVCenterStroked",
             Name = "align_v_center_stroked",
             Title = "AlignVCenterStroked",
@@ -508,7 +464,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Editor",
-            CategoryChinese = "编辑器",
             ClassName = "AlignVTopStroked",
             Name = "align_v_top_stroked",
             Title = "AlignVTopStroked",
@@ -519,7 +474,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Building",
-            CategoryChinese = "建筑",
             ClassName = "Apartment",
             Name = "apartment",
             Title = "Apartment",
@@ -530,7 +484,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Layout",
-            CategoryChinese = "布局",
             ClassName = "AppCenter",
             Name = "app_center",
             Title = "AppCenter",
@@ -541,7 +494,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Layout",
-            CategoryChinese = "布局",
             ClassName = "Apps",
             Name = "apps",
             Title = "Apps",
@@ -552,7 +504,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Archive",
             Name = "archive",
             Title = "Archive",
@@ -563,7 +514,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "ArrowDown",
             Name = "arrow_down",
             Title = "ArrowDown",
@@ -574,7 +524,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "ArrowDownLeft",
             Name = "arrow_down_left",
             Title = "ArrowDownLeft",
@@ -585,7 +534,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "ArrowDownRight",
             Name = "arrow_down_right",
             Title = "ArrowDownRight",
@@ -596,7 +544,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "ArrowLeft",
             Name = "arrow_left",
             Title = "ArrowLeft",
@@ -607,7 +554,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "ArrowRight",
             Name = "arrow_right",
             Title = "ArrowRight",
@@ -618,7 +564,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "ArrowUp",
             Name = "arrow_up",
             Title = "ArrowUp",
@@ -629,7 +574,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "ArrowUpLeft",
             Name = "arrow_up_left",
             Title = "ArrowUpLeft",
@@ -640,7 +584,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "ArrowUpRight",
             Name = "arrow_up_right",
             Title = "ArrowUpRight",
@@ -651,7 +594,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Article",
             Name = "article",
             Title = "Article",
@@ -662,7 +604,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Ascend",
             Name = "ascend",
             Title = "Ascend",
@@ -673,7 +614,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "At",
             Name = "at",
             Title = "At",
@@ -684,7 +624,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "BackTop",
             Name = "back_top",
             Title = "BackTop",
@@ -695,7 +634,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Backward",
             Name = "backward",
             Title = "Backward",
@@ -706,7 +644,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Chart & Diagram",
-            CategoryChinese = "图表与图示",
             ClassName = "BarChartHStroked",
             Name = "bar_chart_h_stroked",
             Title = "BarChartHStroked",
@@ -717,7 +654,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Chart & Diagram",
-            CategoryChinese = "图表与图示",
             ClassName = "BarChartVStroked",
             Name = "bar_chart_v_stroked",
             Title = "BarChartVStroked",
@@ -728,7 +664,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Beaker",
             Name = "beaker",
             Title = "Beaker",
@@ -739,7 +674,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Alert",
-            CategoryChinese = "警示",
             ClassName = "Bell",
             Name = "bell",
             Title = "Bell",
@@ -750,7 +684,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "BellStroked",
             Name = "bell_stroked",
             Title = "BellStroked",
@@ -761,7 +694,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Bold",
             Name = "bold",
             Title = "Bold",
@@ -772,7 +704,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "Bolt",
             Name = "bolt",
             Title = "Bolt",
@@ -783,7 +714,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "Book",
             Name = "book",
             Title = "Book",
@@ -794,7 +724,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "BookH5Stroked",
             Name = "book_h5_stroked",
             Title = "BookH5Stroked",
@@ -805,7 +734,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "BookOpenStroked",
             Name = "book_open_stroked",
             Title = "BookOpenStroked",
@@ -816,7 +744,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "BookStroked",
             Name = "book_stroked",
             Title = "BookStroked",
@@ -827,7 +754,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Bookmark",
             Name = "bookmark",
             Title = "Bookmark",
@@ -838,7 +764,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "BookmarkAddStroked",
             Name = "bookmark_add_stroked",
             Title = "BookmarkAddStroked",
@@ -849,7 +774,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "BookmarkDeleteStroked",
             Name = "bookmark_delete_stroked",
             Title = "BookmarkDeleteStroked",
@@ -860,7 +784,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "BottomCenterStroked",
             Name = "bottom_center_stroked",
             Title = "BottomCenterStroked",
@@ -871,7 +794,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "BottomLeftStroked",
             Name = "bottom_left_stroked",
             Title = "BottomLeftStroked",
@@ -882,7 +804,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "BottomRightStroked",
             Name = "bottom_right_stroked",
             Title = "BottomRightStroked",
@@ -893,7 +814,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Box",
             Name = "box",
             Title = "Box",
@@ -904,7 +824,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Brackets",
             Name = "brackets",
             Title = "Brackets",
@@ -915,7 +834,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Code",
-            CategoryChinese = "代码",
             ClassName = "Branch",
             Name = "branch",
             Title = "Branch",
@@ -926,7 +844,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "BriefStroked",
             Name = "brief_stroked",
             Title = "BriefStroked",
@@ -937,7 +854,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Business",
-            CategoryChinese = "商业",
             ClassName = "Briefcase",
             Name = "briefcase",
             Title = "Briefcase",
@@ -948,7 +864,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Business",
-            CategoryChinese = "商业",
             ClassName = "BriefcaseStroked",
             Name = "briefcase_stroked",
             Title = "BriefcaseStroked",
@@ -959,7 +874,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Bulb",
             Name = "bulb",
             Title = "Bulb",
@@ -970,7 +884,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "ButtonStroked",
             Name = "button_stroked",
             Title = "ButtonStroked",
@@ -981,7 +894,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "BytedanceLogo",
             Name = "bytedance_logo",
             Title = "BytedanceLogo",
@@ -992,7 +904,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Time",
-            CategoryChinese = "时间",
             ClassName = "Calendar",
             Name = "calendar",
             Title = "Calendar",
@@ -1003,7 +914,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Time",
-            CategoryChinese = "时间",
             ClassName = "CalendarClock",
             Name = "calendar_clock",
             Title = "CalendarClock",
@@ -1014,7 +924,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Time",
-            CategoryChinese = "时间",
             ClassName = "CalendarClockStroked",
             Name = "calendar_clock_stroked",
             Title = "CalendarClockStroked",
@@ -1025,7 +934,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "CalendarStroked",
             Name = "calendar_stroked",
             Title = "CalendarStroked",
@@ -1036,7 +944,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Photo&Video",
-            CategoryChinese = "图像与视频",
             ClassName = "Camera",
             Name = "camera",
             Title = "Camera",
@@ -1047,7 +954,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Photo&Video",
-            CategoryChinese = "图像与视频",
             ClassName = "CameraStroked",
             Name = "camera_stroked",
             Title = "CameraStroked",
@@ -1058,7 +964,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Chart & Diagram",
-            CategoryChinese = "图表与图示",
             ClassName = "CandlestickChartStroked",
             Name = "candlestick_chart_stroked",
             Title = "CandlestickChartStroked",
@@ -1069,7 +974,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "Caretdown",
             Name = "caretdown",
             Title = "Caretdown",
@@ -1080,7 +984,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "Caretup",
             Name = "caretup",
             Title = "Caretup",
@@ -1091,7 +994,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "CarouselStroked",
             Name = "carousel_stroked",
             Title = "CarouselStroked",
@@ -1102,7 +1004,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Business",
-            CategoryChinese = "商业",
             ClassName = "Cart",
             Name = "cart",
             Title = "Cart",
@@ -1113,7 +1014,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Business",
-            CategoryChinese = "商业",
             ClassName = "CartStroked",
             Name = "cart_stroked",
             Title = "CartStroked",
@@ -1128,7 +1028,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "CaseSensitive",
             Name = "case_sensitive",
             Title = "CaseSensitive",
@@ -1139,7 +1038,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "CenterLeftStroked",
             Name = "center_left_stroked",
             Title = "CenterLeftStroked",
@@ -1150,7 +1048,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "CenterRightStroked",
             Name = "center_right_stroked",
             Title = "CenterRightStroked",
@@ -1161,7 +1058,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ChainStroked",
             Name = "chain_stroked",
             Title = "ChainStroked",
@@ -1172,7 +1068,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "CheckChoiceStroked",
             Name = "check_choice_stroked",
             Title = "CheckChoiceStroked",
@@ -1183,7 +1078,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "CheckCircleStroked",
             Name = "check_circle_stroked",
             Title = "CheckCircleStroked",
@@ -1194,7 +1088,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "CheckList",
             Name = "check_list",
             Title = "CheckList",
@@ -1205,7 +1098,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "CheckboxIndeterminate",
             Name = "checkbox_indeterminate",
             Title = "CheckboxIndeterminate",
@@ -1216,7 +1108,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "CheckboxTick",
             Name = "checkbox_tick",
             Title = "CheckboxTick",
@@ -1227,7 +1118,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ChecklistStroked",
             Name = "checklist_stroked",
             Title = "ChecklistStroked",
@@ -1238,7 +1128,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "ChevronDown",
             Name = "chevron_down",
             Title = "ChevronDown",
@@ -1249,7 +1138,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ChevronDownStroked",
             Name = "chevron_down_stroked",
             Title = "ChevronDownStroked",
@@ -1260,7 +1148,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "ChevronLeft",
             Name = "chevron_left",
             Title = "ChevronLeft",
@@ -1271,7 +1158,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "ChevronRight",
             Name = "chevron_right",
             Title = "ChevronRight",
@@ -1282,7 +1168,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ChevronRightStroked",
             Name = "chevron_right_stroked",
             Title = "ChevronRightStroked",
@@ -1293,7 +1178,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "ChevronUp",
             Name = "chevron_up",
             Title = "ChevronUp",
@@ -1304,7 +1188,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "ChevronUpDown",
             Name = "chevron_up_down",
             Title = "ChevronUpDown",
@@ -1315,7 +1198,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Clear",
             Name = "clear",
             Title = "Clear",
@@ -1326,7 +1208,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Time",
-            CategoryChinese = "时间",
             ClassName = "Clock",
             Name = "clock",
             Title = "Clock",
@@ -1337,7 +1218,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Time",
-            CategoryChinese = "时间",
             ClassName = "ClockStroked",
             Name = "clock_stroked",
             Title = "ClockStroked",
@@ -1348,7 +1228,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Close",
             Name = "close",
             Title = "Close",
@@ -1359,7 +1238,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Files&Folder",
-            CategoryChinese = "文件与文件夹",
             ClassName = "Cloud",
             Name = "cloud",
             Title = "Cloud",
@@ -1370,7 +1248,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "CloudStroked",
             Name = "cloud_stroked",
             Title = "CloudStroked",
@@ -1381,7 +1258,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "CloudUploadStroked",
             Name = "cloud_upload_stroked",
             Title = "CloudUploadStroked",
@@ -1392,7 +1268,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Code",
-            CategoryChinese = "代码",
             ClassName = "Code",
             Name = "code",
             Title = "Code",
@@ -1403,7 +1278,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "CodeStroked",
             Name = "code_stroked",
             Title = "CodeStroked",
@@ -1414,7 +1288,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "CoinMoney",
             Name = "coin_money",
             Title = "CoinMoney",
@@ -1425,7 +1298,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "CoinMoneyStroked",
             Name = "coin_money_stroked",
             Title = "CoinMoneyStroked",
@@ -1436,7 +1308,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "ColorPalette",
             Name = "color_palette",
             Title = "ColorPalette",
@@ -1447,7 +1318,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ColumnsStroked",
             Name = "columns_stroked",
             Title = "ColumnsStroked",
@@ -1458,7 +1328,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Command",
             Name = "command",
             Title = "Command",
@@ -1469,7 +1338,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "Comment",
             Name = "comment",
             Title = "Comment",
@@ -1480,7 +1348,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "CommentStroked",
             Name = "comment_stroked",
             Title = "CommentStroked",
@@ -1491,7 +1358,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Component",
             Name = "component",
             Title = "Component",
@@ -1502,7 +1368,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "ComponentPlaceholderStroked",
             Name = "component_placeholder_stroked",
             Title = "ComponentPlaceholderStroked",
@@ -1513,7 +1378,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "ComponentStroked",
             Name = "component_stroked",
             Title = "ComponentStroked",
@@ -1524,7 +1388,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ConfigStroked",
             Name = "config_stroked",
             Title = "ConfigStroked",
@@ -1535,7 +1398,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "ConnectionPoint1",
             Name = "connection_point_1",
             Title = "ConnectionPoint1",
@@ -1546,7 +1408,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "ConnectionPoint2",
             Name = "connection_point_2",
             Title = "ConnectionPoint2",
@@ -1557,7 +1418,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Photo&Video",
-            CategoryChinese = "图像与视频",
             ClassName = "Contrast",
             Name = "contrast",
             Title = "Contrast",
@@ -1568,7 +1428,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Copy",
             Name = "copy",
             Title = "Copy",
@@ -1579,7 +1438,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "CopyAdd",
             Name = "copy_add",
             Title = "CopyAdd",
@@ -1590,7 +1448,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "CopyStroked",
             Name = "copy_stroked",
             Title = "CopyStroked",
@@ -1601,7 +1458,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Editor",
-            CategoryChinese = "编辑器",
             ClassName = "CornerRadiusStroked",
             Name = "corner_radius_stroked",
             Title = "CornerRadiusStroked",
@@ -1612,7 +1468,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Business",
-            CategoryChinese = "商业",
             ClassName = "CreditCard",
             Name = "credit_card",
             Title = "CreditCard",
@@ -1623,7 +1478,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Business",
-            CategoryChinese = "商业",
             ClassName = "CreditCardStroked",
             Name = "credit_card_stroked",
             Title = "CreditCardStroked",
@@ -1634,7 +1488,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Photo&Video",
-            CategoryChinese = "图像与视频",
             ClassName = "Crop",
             Name = "crop",
             Title = "Crop",
@@ -1645,7 +1498,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "CrossCircleStroked",
             Name = "cross_circle_stroked",
             Title = "CrossCircleStroked",
@@ -1656,7 +1508,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "CrossStroked",
             Name = "cross_stroked",
             Title = "CrossStroked",
@@ -1667,7 +1518,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Crown",
             Name = "crown",
             Title = "Crown",
@@ -1678,7 +1528,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "CrownStroked",
             Name = "crown_stroked",
             Title = "CrownStroked",
@@ -1689,7 +1538,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Accessibility",
-            CategoryChinese = "无障碍",
             ClassName = "CustomerSupport",
             Name = "customer_support",
             Title = "CustomerSupport",
@@ -1700,7 +1548,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "CustomerSupportStroked",
             Name = "customer_support_stroked",
             Title = "CustomerSupportStroked",
@@ -1711,7 +1558,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Layout",
-            CategoryChinese = "布局",
             ClassName = "Customize",
             Name = "customize",
             Title = "Customize",
@@ -1722,7 +1568,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Delete",
             Name = "delete",
             Title = "Delete",
@@ -1733,7 +1578,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "DeleteStroked",
             Name = "delete_stroked",
             Title = "DeleteStroked",
@@ -1744,7 +1588,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Descend",
             Name = "descend",
             Title = "Descend",
@@ -1755,7 +1598,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Descend2",
             Name = "descend2",
             Title = "Descend2",
@@ -1766,7 +1608,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Device",
-            CategoryChinese = "设备",
             ClassName = "Desktop",
             Name = "desktop",
             Title = "Desktop",
@@ -1777,7 +1618,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Disc",
             Name = "disc",
             Title = "Disc",
@@ -1788,7 +1628,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "DislikeThumb",
             Name = "dislike_thumb",
             Title = "DislikeThumb",
@@ -1799,7 +1638,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Divide",
             Name = "divide",
             Title = "Divide",
@@ -1810,7 +1648,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "DongchediLogo",
             Name = "dongchedi_logo",
             Title = "DongchediLogo",
@@ -1821,7 +1658,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "DoubleChevronLeft",
             Name = "double_chevron_left",
             Title = "DoubleChevronLeft",
@@ -1832,7 +1668,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "DoubleChevronRight",
             Name = "double_chevron_right",
             Title = "DoubleChevronRight",
@@ -1843,7 +1678,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "DownCircle",
             Name = "down_circle",
             Title = "DownCircle",
@@ -1854,7 +1688,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "DownCircleStroked",
             Name = "down_circle_stroked",
             Title = "DownCircleStroked",
@@ -1865,7 +1698,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "Download",
             Name = "download",
             Title = "Download",
@@ -1876,7 +1708,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "DownloadStroked",
             Name = "download_stroked",
             Title = "DownloadStroked",
@@ -1887,7 +1718,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Duration",
             Name = "duration",
             Title = "Duration",
@@ -1898,7 +1728,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Edit",
             Name = "edit",
             Title = "Edit",
@@ -1909,7 +1738,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "Edit2",
             Name = "edit_2",
             Title = "Edit2",
@@ -1920,7 +1748,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "Edit2Stroked",
             Name = "edit_2_stroked",
             Title = "Edit2Stroked",
@@ -1931,7 +1758,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "EditStroked",
             Name = "edit_stroked",
             Title = "EditStroked",
@@ -1942,7 +1768,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ElementStroked",
             Name = "element_stroked",
             Title = "ElementStroked",
@@ -1953,7 +1778,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Emoji",
             Name = "emoji",
             Title = "Emoji",
@@ -1964,7 +1788,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Other",
-            CategoryChinese = "Other",
             ClassName = "Excel",
             Name = "excel",
             Title = "Excel",
@@ -1975,7 +1798,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Exit",
             Name = "exit",
             Title = "Exit",
@@ -1986,7 +1808,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Expand",
             Name = "expand",
             Title = "Expand",
@@ -1997,7 +1818,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "Export",
             Name = "export",
             Title = "Export",
@@ -2008,7 +1828,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "ExternalOpen",
             Name = "external_open",
             Title = "ExternalOpen",
@@ -2019,7 +1838,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "ExternalOpenStroked",
             Name = "external_open_stroked",
             Title = "ExternalOpenStroked",
@@ -2030,7 +1848,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "EyeClosed",
             Name = "eye_closed",
             Title = "EyeClosed",
@@ -2041,7 +1858,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "EyeClosedSolid",
             Name = "eye_closed_solid",
             Title = "EyeClosedSolid",
@@ -2052,7 +1868,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "EyeClosedSolidStroked",
             Name = "eye_closed_solid_stroked",
             Title = "EyeClosedSolidStroked",
@@ -2063,7 +1878,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "EyeClosedStroked",
             Name = "eye_closed_stroked",
             Title = "EyeClosedStroked",
@@ -2074,7 +1888,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "EyeOpened",
             Name = "eye_opened",
             Title = "EyeOpened",
@@ -2085,7 +1898,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "EyeOpenedStroked",
             Name = "eye_opened_stroked",
             Title = "EyeOpenedStroked",
@@ -2096,7 +1908,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Other",
-            CategoryChinese = "Other",
             ClassName = "Eyedropper",
             Name = "eyedropper",
             Title = "Eyedropper",
@@ -2107,7 +1918,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "Facebook",
             Name = "facebook",
             Title = "Facebook",
@@ -2118,7 +1928,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "FaceuLogo",
             Name = "faceu_logo",
             Title = "FaceuLogo",
@@ -2129,7 +1938,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "FastForward",
             Name = "fast_forward",
             Title = "FastForward",
@@ -2140,7 +1948,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Other",
-            CategoryChinese = "Other",
             ClassName = "FastFoward",
             Name = "fast_foward",
             Title = "FastFoward",
@@ -2151,7 +1958,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "FavoriteList",
             Name = "favorite_list",
             Title = "FavoriteList",
@@ -2162,7 +1968,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "FeishuLogo",
             Name = "feishu_logo",
             Title = "FeishuLogo",
@@ -2173,7 +1978,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "User",
-            CategoryChinese = "用户",
             ClassName = "Female",
             Name = "female",
             Title = "Female",
@@ -2184,7 +1988,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "Figma",
             Name = "figma",
             Title = "Figma",
@@ -2195,7 +1998,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Files&Folder",
-            CategoryChinese = "文件与文件夹",
             ClassName = "File",
             Name = "file",
             Title = "File",
@@ -2206,7 +2008,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Editor",
-            CategoryChinese = "编辑器",
             ClassName = "FillStroked",
             Name = "fill_stroked",
             Title = "FillStroked",
@@ -2217,7 +2018,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "FilledArrowDown",
             Name = "filled_arrow_down",
             Title = "FilledArrowDown",
@@ -2232,7 +2032,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "FilledArrowUp",
             Name = "filled_arrow_up",
             Title = "FilledArrowUp",
@@ -2243,7 +2042,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Photo&Video",
-            CategoryChinese = "图像与视频",
             ClassName = "FilpVertical",
             Name = "filp_vertical",
             Title = "FilpVertical",
@@ -2254,7 +2052,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Filter",
             Name = "filter",
             Title = "Filter",
@@ -2265,7 +2062,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "FilterStroked",
             Name = "filter_stroked",
             Title = "FilterStroked",
@@ -2276,7 +2072,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "FingerLeftStroked",
             Name = "finger_left_stroked",
             Title = "FingerLeftStroked",
@@ -2287,7 +2082,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "FixedStroked",
             Name = "fixed_stroked",
             Title = "FixedStroked",
@@ -2298,7 +2092,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Flag",
             Name = "flag",
             Title = "Flag",
@@ -2309,7 +2102,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "FlagStroked",
             Name = "flag_stroked",
             Title = "FlagStroked",
@@ -2320,7 +2112,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Photo&Video",
-            CategoryChinese = "图像与视频",
             ClassName = "FlipHorizontal",
             Name = "flip_horizontal",
             Title = "FlipHorizontal",
@@ -2331,7 +2122,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Chart & Diagram",
-            CategoryChinese = "图表与图示",
             ClassName = "FlowChartStroked",
             Name = "flow_chart_stroked",
             Title = "FlowChartStroked",
@@ -2342,7 +2132,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Files&Folder",
-            CategoryChinese = "文件与文件夹",
             ClassName = "Folder",
             Name = "folder",
             Title = "Folder",
@@ -2353,7 +2142,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Files&Folder",
-            CategoryChinese = "文件与文件夹",
             ClassName = "FolderOpen",
             Name = "folder_open",
             Title = "FolderOpen",
@@ -2364,7 +2152,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Files&Folder",
-            CategoryChinese = "文件与文件夹",
             ClassName = "FolderOpenStroked",
             Name = "folder_open_stroked",
             Title = "FolderOpenStroked",
@@ -2375,7 +2162,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "FolderStroked",
             Name = "folder_stroked",
             Title = "FolderStroked",
@@ -2386,7 +2172,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "FollowStroked",
             Name = "follow_stroked",
             Title = "FollowStroked",
@@ -2397,7 +2182,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Font",
             Name = "font",
             Title = "Font",
@@ -2408,7 +2192,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "FontColor",
             Name = "font_color",
             Title = "FontColor",
@@ -2419,7 +2202,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "Forward",
             Name = "forward",
             Title = "Forward",
@@ -2430,7 +2212,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ForwardStroked",
             Name = "forward_stroked",
             Title = "ForwardStroked",
@@ -2441,7 +2222,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "FullScreenStroked",
             Name = "full_screen_stroked",
             Title = "FullScreenStroked",
@@ -2452,7 +2232,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Gallery",
             Name = "gallery",
             Title = "Gallery",
@@ -2463,7 +2242,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Business",
-            CategoryChinese = "商业",
             ClassName = "Gift",
             Name = "gift",
             Title = "Gift",
@@ -2474,7 +2252,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "GiftStroked",
             Name = "gift_stroked",
             Title = "GiftStroked",
@@ -2485,7 +2262,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "Git",
             Name = "git",
             Title = "Git",
@@ -2496,7 +2272,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "GithubLogo",
             Name = "github_logo",
             Title = "GithubLogo",
@@ -2507,7 +2282,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "GitlabLogo",
             Name = "gitlab_logo",
             Title = "GitlabLogo",
@@ -2518,7 +2292,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Globe",
             Name = "globe",
             Title = "Globe",
@@ -2529,7 +2302,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "GlobeStroke",
             Name = "globe_stroke",
             Title = "GlobeStroke",
@@ -2540,7 +2312,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "GlobeStrokeStroked",
             Name = "globe_stroke_stroked",
             Title = "GlobeStrokeStroked",
@@ -2551,7 +2322,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "GlobeStroked",
             Name = "globe_stroked",
             Title = "GlobeStroked",
@@ -2562,7 +2332,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "GridRectangle",
             Name = "grid-rectangle",
             Title = "GridRectangle",
@@ -2573,7 +2342,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "GridSquare",
             Name = "grid-square",
             Title = "GridSquare",
@@ -2584,7 +2352,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "GridStroked",
             Name = "grid_stroked",
             Title = "GridStroked",
@@ -2595,7 +2362,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Layout",
-            CategoryChinese = "布局",
             ClassName = "GridView",
             Name = "grid_view",
             Title = "GridView",
@@ -2606,7 +2372,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Layout",
-            CategoryChinese = "布局",
             ClassName = "GridView1",
             Name = "grid_view1",
             Title = "GridView1",
@@ -2617,7 +2382,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "H1",
             Name = "h1",
             Title = "H1",
@@ -2628,7 +2392,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "H2",
             Name = "h2",
             Title = "H2",
@@ -2639,7 +2402,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "H3",
             Name = "h3",
             Title = "H3",
@@ -2650,7 +2412,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "H4",
             Name = "h4",
             Title = "H4",
@@ -2661,7 +2422,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "H5",
             Name = "h5",
             Title = "H5",
@@ -2672,7 +2432,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "H6",
             Name = "h6",
             Title = "H6",
@@ -2683,7 +2442,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "H7",
             Name = "h7",
             Title = "H7",
@@ -2694,7 +2452,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "H8",
             Name = "h8",
             Title = "H8",
@@ -2705,7 +2462,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "H9",
             Name = "h9",
             Title = "H9",
@@ -2716,7 +2472,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Handle",
             Name = "handle",
             Title = "Handle",
@@ -2727,7 +2482,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "Hash",
             Name = "hash",
             Title = "Hash",
@@ -2738,7 +2492,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "HeartStroked",
             Name = "heart_stroked",
             Title = "HeartStroked",
@@ -2749,7 +2502,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Helm",
             Name = "helm",
             Title = "Helm",
@@ -2760,7 +2512,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Accessibility",
-            CategoryChinese = "无障碍",
             ClassName = "HelpCircle",
             Name = "help_circle",
             Title = "HelpCircle",
@@ -2771,7 +2522,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "HelpCircleStroked",
             Name = "help_circle_stroked",
             Title = "HelpCircleStroked",
@@ -2782,7 +2532,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Business",
-            CategoryChinese = "商业",
             ClassName = "Histogram",
             Name = "histogram",
             Title = "Histogram",
@@ -2793,7 +2542,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "History",
             Name = "history",
             Title = "History",
@@ -2804,7 +2552,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Hn",
             Name = "hn",
             Title = "Hn",
@@ -2815,7 +2562,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Building",
-            CategoryChinese = "建筑",
             ClassName = "Home",
             Name = "home",
             Title = "Home",
@@ -2826,7 +2572,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "HomeStroked",
             Name = "home_stroked",
             Title = "HomeStroked",
@@ -2837,7 +2582,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Horn",
             Name = "horn",
             Title = "Horn",
@@ -2848,7 +2592,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "HornStroked",
             Name = "horn_stroked",
             Title = "HornStroked",
@@ -2859,7 +2602,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Hourglass",
             Name = "hourglass",
             Title = "Hourglass",
@@ -2870,7 +2612,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "HourglassStroked",
             Name = "hourglass_stroked",
             Title = "HourglassStroked",
@@ -2881,7 +2622,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Business",
-            CategoryChinese = "商业",
             ClassName = "IdCard",
             Name = "id_card",
             Title = "IdCard",
@@ -2892,7 +2632,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Business",
-            CategoryChinese = "商业",
             ClassName = "IdCardStroked",
             Name = "id_card_stroked",
             Title = "IdCardStroked",
@@ -2903,7 +2642,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Identity",
             Name = "identity",
             Title = "Identity",
@@ -2914,7 +2652,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Photo&Video",
-            CategoryChinese = "图像与视频",
             ClassName = "Image",
             Name = "image",
             Title = "Image",
@@ -2925,7 +2662,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ImageStroked",
             Name = "image_stroked",
             Title = "ImageStroked",
@@ -2936,7 +2672,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "Import",
             Name = "import",
             Title = "Import",
@@ -2947,7 +2682,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Inbox",
             Name = "inbox",
             Title = "Inbox",
@@ -2958,7 +2692,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "IndenpentCornersStroked",
             Name = "indenpent_corners_stroked",
             Title = "IndenpentCornersStroked",
@@ -2969,7 +2702,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "IndentLeft",
             Name = "indent_left",
             Title = "IndentLeft",
@@ -2980,7 +2712,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "IndentRight",
             Name = "indent_right",
             Title = "IndentRight",
@@ -2991,7 +2722,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "IndependentCornersStroked",
             Name = "independent_corners_stroked",
             Title = "IndependentCornersStroked",
@@ -3002,7 +2732,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Accessibility",
-            CategoryChinese = "无障碍",
             ClassName = "InfoCircle",
             Name = "info_circle",
             Title = "InfoCircle",
@@ -3013,7 +2742,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Inherit",
             Name = "inherit",
             Title = "Inherit",
@@ -3024,7 +2752,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "InheritStroked",
             Name = "inherit_stroked",
             Title = "InheritStroked",
@@ -3035,7 +2762,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "InnerSectionStroked",
             Name = "inner_section_stroked",
             Title = "InnerSectionStroked",
@@ -3046,7 +2772,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "Instagram",
             Name = "instagram",
             Title = "Instagram",
@@ -3057,7 +2782,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "InteractiveStroked",
             Name = "interactive_stroked",
             Title = "InteractiveStroked",
@@ -3068,7 +2792,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "InviteStroked",
             Name = "invite_stroked",
             Title = "InviteStroked",
@@ -3079,7 +2802,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "IssueStroked",
             Name = "issue_stroked",
             Title = "IssueStroked",
@@ -3090,7 +2812,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Italic",
             Name = "italic",
             Title = "Italic",
@@ -3101,7 +2822,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "Jianying",
             Name = "jianying",
             Title = "Jianying",
@@ -3112,7 +2832,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Layout",
-            CategoryChinese = "布局",
             ClassName = "Kanban",
             Name = "kanban",
             Title = "Kanban",
@@ -3123,7 +2842,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Key",
             Name = "key",
             Title = "Key",
@@ -3134,7 +2852,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "KeyStroked",
             Name = "key_stroked",
             Title = "KeyStroked",
@@ -3145,7 +2862,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Accessibility",
-            CategoryChinese = "无障碍",
             ClassName = "Language",
             Name = "language",
             Title = "Language",
@@ -3156,7 +2872,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Layers",
             Name = "layers",
             Title = "Layers",
@@ -3167,7 +2882,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Other",
-            CategoryChinese = "Other",
             ClassName = "LeftCircle",
             Name = "left-circle",
             Title = "LeftCircle",
@@ -3178,7 +2892,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "LeftCircleStroked",
             Name = "left_circle_stroked",
             Title = "LeftCircleStroked",
@@ -3189,7 +2902,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "LightningStroked",
             Name = "lightning_stroked",
             Title = "LightningStroked",
@@ -3200,7 +2912,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "LikeHeart",
             Name = "like_heart",
             Title = "LikeHeart",
@@ -3211,7 +2922,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "LikeThumb",
             Name = "like_thumb",
             Title = "LikeThumb",
@@ -3222,7 +2932,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Chart & Diagram",
-            CategoryChinese = "图表与图示",
             ClassName = "LineChartStroked",
             Name = "line_chart_stroked",
             Title = "LineChartStroked",
@@ -3233,7 +2942,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "LineHeight",
             Name = "line_height",
             Title = "LineHeight",
@@ -3244,7 +2952,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Link",
             Name = "link",
             Title = "Link",
@@ -3255,7 +2962,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "List",
             Name = "list",
             Title = "List",
@@ -3266,7 +2972,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Layout",
-            CategoryChinese = "布局",
             ClassName = "ListView",
             Name = "list_view",
             Title = "ListView",
@@ -3277,7 +2982,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Device",
-            CategoryChinese = "设备",
             ClassName = "Live",
             Name = "live",
             Title = "Live",
@@ -3288,7 +2992,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Loading",
             Name = "loading",
             Title = "Loading",
@@ -3299,7 +3002,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Lock",
             Name = "lock",
             Title = "Lock",
@@ -3310,7 +3012,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "LockStroked",
             Name = "lock_stroked",
             Title = "LockStroked",
@@ -3321,7 +3022,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "LoopTextStroked",
             Name = "loop_text_stroked",
             Title = "LoopTextStroked",
@@ -3336,7 +3036,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "Mail",
             Name = "mail",
             Title = "Mail",
@@ -3347,7 +3046,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "MailStroked",
             Name = "mail_stroked",
             Title = "MailStroked",
@@ -3358,7 +3056,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "MailStroked1",
             Name = "mail_stroked_1",
             Title = "MailStroked1",
@@ -3369,7 +3066,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "User",
-            CategoryChinese = "用户",
             ClassName = "Male",
             Name = "male",
             Title = "Male",
@@ -3380,7 +3076,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "MapPin",
             Name = "map_pin",
             Title = "MapPin",
@@ -3391,7 +3086,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "MapPinStroked",
             Name = "map_pin_stroked",
             Title = "MapPinStroked",
@@ -3402,7 +3096,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "MarginLeftStroked",
             Name = "margin_left_stroked",
             Title = "MarginLeftStroked",
@@ -3413,7 +3106,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Editor",
-            CategoryChinese = "编辑器",
             ClassName = "MarginStroked",
             Name = "margin_stroked",
             Title = "MarginStroked",
@@ -3424,7 +3116,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Mark",
             Name = "mark",
             Title = "Mark",
@@ -3435,7 +3126,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Maximize",
             Name = "maximize",
             Title = "Maximize",
@@ -3446,7 +3136,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Maximize2",
             Name = "maximize2",
             Title = "Maximize2",
@@ -3457,7 +3146,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Maximize2Stroked",
             Name = "maximize2_stroked",
             Title = "Maximize2Stroked",
@@ -3468,7 +3156,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "User",
-            CategoryChinese = "用户",
             ClassName = "Member",
             Name = "member",
             Title = "Member",
@@ -3479,7 +3166,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Menu",
             Name = "menu",
             Title = "Menu",
@@ -3490,7 +3176,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "Microphone",
             Name = "microphone",
             Title = "Microphone",
@@ -3501,7 +3186,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "MicrophoneOff",
             Name = "microphone_off",
             Title = "MicrophoneOff",
@@ -3512,7 +3196,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "MicrophoneOffStroked",
             Name = "microphone_off_stroked",
             Title = "MicrophoneOffStroked",
@@ -3523,7 +3206,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "MicrophoneStroked",
             Name = "microphone_stroked",
             Title = "MicrophoneStroked",
@@ -3534,7 +3216,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Other",
-            CategoryChinese = "Other",
             ClassName = "MiniPlayer",
             Name = "mini_player",
             Title = "MiniPlayer",
@@ -3545,7 +3226,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Minimize",
             Name = "minimize",
             Title = "Minimize",
@@ -3556,7 +3236,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Minus",
             Name = "minus",
             Title = "Minus",
@@ -3567,7 +3246,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "MinusCircle",
             Name = "minus_circle",
             Title = "MinusCircle",
@@ -3578,7 +3256,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "MinusCircleStroked",
             Name = "minus_circle_stroked",
             Title = "MinusCircleStroked",
@@ -3589,7 +3266,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "MinusStroked",
             Name = "minus_stroked",
             Title = "MinusStroked",
@@ -3600,7 +3276,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "ModalStroked",
             Name = "modal_stroked",
             Title = "ModalStroked",
@@ -3611,7 +3286,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "MoneyExchangeStroked",
             Name = "money_exchange_stroked",
             Title = "MoneyExchangeStroked",
@@ -3622,7 +3296,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "MonitorStroked",
             Name = "monitor_stroked",
             Title = "MonitorStroked",
@@ -3633,7 +3306,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Moon",
             Name = "moon",
             Title = "Moon",
@@ -3644,7 +3316,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "MoonStroked",
             Name = "moon_stroked",
             Title = "MoonStroked",
@@ -3655,7 +3326,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "More",
             Name = "more",
             Title = "More",
@@ -3666,7 +3336,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "MoreStroked",
             Name = "more_stroked",
             Title = "MoreStroked",
@@ -3677,7 +3346,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Music",
             Name = "music",
             Title = "Music",
@@ -3688,7 +3356,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "MusicNoteStroked",
             Name = "music_note_stroked",
             Title = "MusicNoteStroked",
@@ -3699,7 +3366,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Mute",
             Name = "mute",
             Title = "Mute",
@@ -3710,7 +3376,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "MuteStroked",
             Name = "mute_stroked",
             Title = "MuteStroked",
@@ -3721,7 +3386,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "NineGridStroked",
             Name = "nine_grid_stroked",
             Title = "NineGridStroked",
@@ -3732,7 +3396,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "NoteMoney",
             Name = "note_money",
             Title = "NoteMoney",
@@ -3743,7 +3406,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "NoteMoneyStroked",
             Name = "note_money_stroked",
             Title = "NoteMoneyStroked",
@@ -3754,7 +3416,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Option",
             Name = "option",
             Title = "Option",
@@ -3765,7 +3426,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "OrderedList",
             Name = "ordered_list",
             Title = "OrderedList",
@@ -3776,7 +3436,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "OrderedListStroked",
             Name = "ordered_list_stroked",
             Title = "OrderedListStroked",
@@ -3787,7 +3446,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Files&Folder",
-            CategoryChinese = "文件与文件夹",
             ClassName = "Paperclip",
             Name = "paperclip",
             Title = "Paperclip",
@@ -3798,7 +3456,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Files&Folder",
-            CategoryChinese = "文件与文件夹",
             ClassName = "PaperclipStroked",
             Name = "paperclip_stroked",
             Title = "PaperclipStroked",
@@ -3809,7 +3466,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Pause",
             Name = "pause",
             Title = "Pause",
@@ -3820,7 +3476,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Other",
-            CategoryChinese = "Other",
             ClassName = "Pdf",
             Name = "pdf",
             Title = "Pdf",
@@ -3831,7 +3486,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Percentage",
             Name = "percentage",
             Title = "Percentage",
@@ -3842,7 +3496,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Device",
-            CategoryChinese = "设备",
             ClassName = "Phone",
             Name = "phone",
             Title = "Phone",
@@ -3853,7 +3506,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Device",
-            CategoryChinese = "设备",
             ClassName = "PhoneStroke",
             Name = "phone_stroke",
             Title = "PhoneStroke",
@@ -3864,7 +3516,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Device",
-            CategoryChinese = "设备",
             ClassName = "PhoneStroked",
             Name = "phone_stroked",
             Title = "PhoneStroked",
@@ -3875,7 +3526,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Chart & Diagram",
-            CategoryChinese = "图表与图示",
             ClassName = "PieChart2Stroked",
             Name = "pie_chart_2_stroked",
             Title = "PieChart2Stroked",
@@ -3886,7 +3536,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Chart & Diagram",
-            CategoryChinese = "图表与图示",
             ClassName = "PieChartStroked",
             Name = "pie_chart_stroked",
             Title = "PieChartStroked",
@@ -3897,7 +3546,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "PiechartH5Stroked",
             Name = "piechart_h5_stroked",
             Title = "PiechartH5Stroked",
@@ -3908,7 +3556,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Pin",
             Name = "pin",
             Title = "Pin",
@@ -3919,7 +3566,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "PinOff",
             Name = "pin_off",
             Title = "PinOff",
@@ -3930,7 +3576,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "PinOffStroked",
             Name = "pin_off_stroked",
             Title = "PinOffStroked",
@@ -3941,7 +3586,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "PinStroked",
             Name = "pin_stroked",
             Title = "PinStroked",
@@ -3952,7 +3596,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "PipixiaLogo",
             Name = "pipixia_logo",
             Title = "PipixiaLogo",
@@ -3963,7 +3606,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Play",
             Name = "play",
             Title = "Play",
@@ -3974,7 +3616,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "PlayCircle",
             Name = "play_circle",
             Title = "PlayCircle",
@@ -3985,7 +3626,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Plus",
             Name = "plus",
             Title = "Plus",
@@ -3996,7 +3636,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "PlusCircle",
             Name = "plus_circle",
             Title = "PlusCircle",
@@ -4007,7 +3646,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "PlusCircleStroked",
             Name = "plus_circle_stroked",
             Title = "PlusCircleStroked",
@@ -4018,7 +3656,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "PlusStroked",
             Name = "plus_stroked",
             Title = "PlusStroked",
@@ -4029,7 +3666,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Business",
-            CategoryChinese = "商业",
             ClassName = "PriceTag",
             Name = "price_tag",
             Title = "PriceTag",
@@ -4040,7 +3676,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Device",
-            CategoryChinese = "设备",
             ClassName = "Print",
             Name = "print",
             Title = "Print",
@@ -4051,7 +3686,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "Prize",
             Name = "prize",
             Title = "Prize",
@@ -4062,7 +3696,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "PrizeStroked",
             Name = "prize_stroked",
             Title = "PrizeStroked",
@@ -4073,7 +3706,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Pulse",
             Name = "pulse",
             Title = "Pulse",
@@ -4084,7 +3716,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Puzzle",
             Name = "puzzle",
             Title = "Puzzle",
@@ -4095,7 +3726,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "Qingyan",
             Name = "qingyan",
             Title = "Qingyan",
@@ -4106,7 +3736,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "QrCode",
             Name = "qr_code",
             Title = "QrCode",
@@ -4117,7 +3746,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Quit",
             Name = "quit",
             Title = "Quit",
@@ -4128,7 +3756,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Quote",
             Name = "quote",
             Title = "Quote",
@@ -4139,7 +3766,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Radio",
             Name = "radio",
             Title = "Radio",
@@ -4150,7 +3776,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "RankingCardStroked",
             Name = "ranking_card_stroked",
             Title = "RankingCardStroked",
@@ -4161,7 +3786,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "RealSize",
             Name = "real_size",
             Title = "RealSize",
@@ -4172,7 +3796,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "RealSizeStroked",
             Name = "real_size_stroked",
             Title = "RealSizeStroked",
@@ -4183,7 +3806,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Redo",
             Name = "redo",
             Title = "Redo",
@@ -4194,7 +3816,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "RedoStroked",
             Name = "redo_stroked",
             Title = "RedoStroked",
@@ -4205,7 +3826,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Refresh",
             Name = "refresh",
             Title = "Refresh",
@@ -4216,7 +3836,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Refresh2",
             Name = "refresh2",
             Title = "Refresh2",
@@ -4227,7 +3846,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "RegExp",
             Name = "reg_exp",
             Title = "RegExp",
@@ -4238,7 +3856,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "Reply",
             Name = "reply",
             Title = "Reply",
@@ -4249,7 +3866,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ReplyStroked",
             Name = "reply_stroked",
             Title = "ReplyStroked",
@@ -4260,7 +3876,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "Resso",
             Name = "resso",
             Title = "Resso",
@@ -4271,7 +3886,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Restart",
             Name = "restart",
             Title = "Restart",
@@ -4282,7 +3896,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Restore",
             Name = "restore",
             Title = "Restore",
@@ -4293,7 +3906,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "RestoreStroked",
             Name = "restore_stroked",
             Title = "RestoreStroked",
@@ -4304,7 +3916,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Chart & Diagram",
-            CategoryChinese = "图表与图示",
             ClassName = "RingChartStroked",
             Name = "ring_chart_stroked",
             Title = "RingChartStroked",
@@ -4315,7 +3926,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Photo&Video",
-            CategoryChinese = "图像与视频",
             ClassName = "Rotate",
             Name = "rotate",
             Title = "Rotate",
@@ -4326,7 +3936,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "RotationStroked",
             Name = "rotation_stroked",
             Title = "RotationStroked",
@@ -4337,7 +3946,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "Route",
             Name = "route",
             Title = "Route",
@@ -4348,7 +3956,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "RowsStroked",
             Name = "rows_stroked",
             Title = "RowsStroked",
@@ -4359,7 +3966,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Safe",
             Name = "safe",
             Title = "Safe",
@@ -4370,7 +3976,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "SafeStroked",
             Name = "safe_stroked",
             Title = "SafeStroked",
@@ -4381,7 +3986,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Save",
             Name = "save",
             Title = "Save",
@@ -4392,7 +3996,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "SaveStroked",
             Name = "save_stroked",
             Title = "SaveStroked",
@@ -4403,7 +4006,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Photo&Video",
-            CategoryChinese = "图像与视频",
             ClassName = "Scan",
             Name = "scan",
             Title = "Scan",
@@ -4414,7 +4016,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Scissors",
             Name = "scissors",
             Title = "Scissors",
@@ -4425,7 +4026,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "ScissorsStroked",
             Name = "scissors_stroked",
             Title = "ScissorsStroked",
@@ -4440,7 +4040,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Search",
             Name = "search",
             Title = "Search",
@@ -4451,7 +4050,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "SearchStroked",
             Name = "search_stroked",
             Title = "SearchStroked",
@@ -4462,7 +4060,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "SectionStroked",
             Name = "section_stroked",
             Title = "SectionStroked",
@@ -4473,7 +4070,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "SemiLogo",
             Name = "semi_logo",
             Title = "SemiLogo",
@@ -4484,7 +4080,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "Send",
             Name = "send",
             Title = "Send",
@@ -4495,7 +4090,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "SendMsgStroked",
             Name = "send_msg_stroked",
             Title = "SendMsgStroked",
@@ -4506,7 +4100,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "SendStroked",
             Name = "send_stroked",
             Title = "SendStroked",
@@ -4517,7 +4110,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Server",
             Name = "server",
             Title = "Server",
@@ -4528,7 +4120,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ServerStroked",
             Name = "server_stroked",
             Title = "ServerStroked",
@@ -4539,7 +4130,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Setting",
             Name = "setting",
             Title = "Setting",
@@ -4550,7 +4140,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "SettingStroked",
             Name = "setting_stroked",
             Title = "SettingStroked",
@@ -4561,7 +4150,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "Share",
             Name = "share",
             Title = "Share",
@@ -4572,7 +4160,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "ShareMoneyStroked",
             Name = "share_money_stroked",
             Title = "ShareMoneyStroked",
@@ -4583,7 +4170,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ShareStroked",
             Name = "share_stroked",
             Title = "ShareStroked",
@@ -4594,7 +4180,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Shield",
             Name = "shield",
             Title = "Shield",
@@ -4605,7 +4190,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "ShieldStroked",
             Name = "shield_stroked",
             Title = "ShieldStroked",
@@ -4616,7 +4200,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Shift",
             Name = "shift",
             Title = "Shift",
@@ -4627,7 +4210,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Business",
-            CategoryChinese = "商业",
             ClassName = "ShoppingBag",
             Name = "shopping_bag",
             Title = "ShoppingBag",
@@ -4638,7 +4220,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Business",
-            CategoryChinese = "商业",
             ClassName = "ShoppingBagStroked",
             Name = "shopping_bag_stroked",
             Title = "ShoppingBagStroked",
@@ -4649,7 +4230,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Shrink",
             Name = "shrink",
             Title = "Shrink",
@@ -4660,7 +4240,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ShrinkScreenStroked",
             Name = "shrink_screen_stroked",
             Title = "ShrinkScreenStroked",
@@ -4671,7 +4250,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Layout",
-            CategoryChinese = "布局",
             ClassName = "Sidebar",
             Name = "sidebar",
             Title = "Sidebar",
@@ -4682,7 +4260,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Device",
-            CategoryChinese = "设备",
             ClassName = "Signal",
             Name = "signal",
             Title = "Signal",
@@ -4693,7 +4270,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Photo&Video",
-            CategoryChinese = "图像与视频",
             ClassName = "Similarity",
             Name = "similarity",
             Title = "Similarity",
@@ -4704,7 +4280,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "SmallTriangleDown",
             Name = "small_triangle_down",
             Title = "SmallTriangleDown",
@@ -4715,7 +4290,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "SmallTriangleLeft",
             Name = "small_triangle_left",
             Title = "SmallTriangleLeft",
@@ -4726,7 +4300,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "SmallTriangleRight",
             Name = "small_triangle_right",
             Title = "SmallTriangleRight",
@@ -4737,7 +4310,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "SmallTriangleTop",
             Name = "small_triangle_top",
             Title = "SmallTriangleTop",
@@ -4748,7 +4320,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "SmartphoneCheckStroked",
             Name = "smartphone_check_stroked",
             Title = "SmartphoneCheckStroked",
@@ -4759,7 +4330,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "SmartphoneStroked",
             Name = "smartphone_stroked",
             Title = "SmartphoneStroked",
@@ -4770,7 +4340,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Song",
             Name = "song",
             Title = "Song",
@@ -4781,7 +4350,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "SonicStroked",
             Name = "sonic_stroked",
             Title = "SonicStroked",
@@ -4792,7 +4360,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "Sort",
             Name = "sort",
             Title = "Sort",
@@ -4803,7 +4370,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "SortStroked",
             Name = "sort_stroked",
             Title = "SortStroked",
@@ -4814,7 +4380,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Code",
-            CategoryChinese = "代码",
             ClassName = "SourceControl",
             Name = "source_control",
             Title = "SourceControl",
@@ -4825,7 +4390,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Spin",
             Name = "spin",
             Title = "Spin",
@@ -4836,7 +4400,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Chart & Diagram",
-            CategoryChinese = "图表与图示",
             ClassName = "StackBarChartStroked",
             Name = "stack_bar_chart_stroked",
             Title = "StackBarChartStroked",
@@ -4847,7 +4410,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Star",
             Name = "star",
             Title = "Star",
@@ -4858,7 +4420,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "StarStroked",
             Name = "star_stroked",
             Title = "StarStroked",
@@ -4869,7 +4430,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Stop",
             Name = "stop",
             Title = "Stop",
@@ -4880,7 +4440,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "StopwatchStroked",
             Name = "stopwatch_stroked",
             Title = "StopwatchStroked",
@@ -4891,7 +4450,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "StoryStroked",
             Name = "story_stroked",
             Title = "StoryStroked",
@@ -4902,7 +4460,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "StrikeThrough",
             Name = "strike_through",
             Title = "StrikeThrough",
@@ -4913,7 +4470,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Sun",
             Name = "sun",
             Title = "Sun",
@@ -4924,7 +4480,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "SunStroked",
             Name = "sun_stroked",
             Title = "SunStroked",
@@ -4935,7 +4490,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Sync",
             Name = "sync",
             Title = "Sync",
@@ -4946,7 +4500,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "TabArrowStroked",
             Name = "tab_arrow_stroked",
             Title = "TabArrowStroked",
@@ -4957,7 +4510,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "TabsStroked",
             Name = "tabs_stroked",
             Title = "TabsStroked",
@@ -4968,7 +4520,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "TaskMoneyStroked",
             Name = "task_money_stroked",
             Title = "TaskMoneyStroked",
@@ -4979,7 +4530,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Layout",
-            CategoryChinese = "布局",
             ClassName = "Template",
             Name = "template",
             Title = "Template",
@@ -4990,7 +4540,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "TemplateStroked",
             Name = "template_stroked",
             Title = "TemplateStroked",
@@ -5001,7 +4550,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Code",
-            CategoryChinese = "代码",
             ClassName = "Terminal",
             Name = "terminal",
             Title = "Terminal",
@@ -5012,7 +4560,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "TestScore",
             Name = "test_score",
             Title = "TestScore",
@@ -5023,7 +4570,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "TestScoreStroked",
             Name = "test_score_stroked",
             Title = "TestScoreStroked",
@@ -5034,7 +4580,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Text",
             Name = "text",
             Title = "Text",
@@ -5045,7 +4590,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "TextRectangle",
             Name = "text_rectangle",
             Title = "TextRectangle",
@@ -5056,7 +4600,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "TextStroked",
             Name = "text_stroked",
             Title = "TextStroked",
@@ -5067,7 +4610,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "ThumbUpStroked",
             Name = "thumb_up_stroked",
             Title = "ThumbUpStroked",
@@ -5078,7 +4620,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Tick",
             Name = "tick",
             Title = "Tick",
@@ -5089,7 +4630,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "TickCircle",
             Name = "tick_circle",
             Title = "TickCircle",
@@ -5100,7 +4640,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "TicketCode",
             Name = "ticket_code",
             Title = "TicketCode",
@@ -5111,7 +4650,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "TicketCodeExchangeStroked",
             Name = "ticket_code_exchange_stroked",
             Title = "TicketCodeExchangeStroked",
@@ -5122,7 +4660,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "TicketCodeStroked",
             Name = "ticket_code_stroked",
             Title = "TicketCodeStroked",
@@ -5133,7 +4670,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "TiktokLogo",
             Name = "tiktok_logo",
             Title = "TiktokLogo",
@@ -5144,7 +4680,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Top",
             Name = "top",
             Title = "Top",
@@ -5155,7 +4690,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "TopCenterStroked",
             Name = "top_center_stroked",
             Title = "TopCenterStroked",
@@ -5166,7 +4700,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "TopLeftStroked",
             Name = "top_left_stroked",
             Title = "TopLeftStroked",
@@ -5177,7 +4710,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "TopRightStroked",
             Name = "top_right_stroked",
             Title = "TopRightStroked",
@@ -5188,7 +4720,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "TopbuzzLogo",
             Name = "topbuzz_logo",
             Title = "TopbuzzLogo",
@@ -5199,7 +4730,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "ToutiaoLogo",
             Name = "toutiao_logo",
             Title = "ToutiaoLogo",
@@ -5210,7 +4740,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Editor",
-            CategoryChinese = "编辑器",
             ClassName = "TransparentStroked",
             Name = "transparent_stroked",
             Title = "TransparentStroked",
@@ -5221,7 +4750,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "TreeTriangleDown",
             Name = "tree_triangle_down",
             Title = "TreeTriangleDown",
@@ -5232,7 +4760,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "TreeTriangleRight",
             Name = "tree_triangle_right",
             Title = "TreeTriangleRight",
@@ -5243,7 +4770,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "TriangleArrow",
             Name = "triangle_arrow",
             Title = "TriangleArrow",
@@ -5254,7 +4780,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "TriangleArrowVertical",
             Name = "triangle_arrow_vertical",
             Title = "TriangleArrowVertical",
@@ -5265,7 +4790,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "TriangleDown",
             Name = "triangle_down",
             Title = "TriangleDown",
@@ -5276,7 +4800,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "TriangleUp",
             Name = "triangle_up",
             Title = "TriangleUp",
@@ -5287,7 +4810,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "TrueFalseStroked",
             Name = "true_false_stroked",
             Title = "TrueFalseStroked",
@@ -5298,7 +4820,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "TvCheckedStroked",
             Name = "tv_checked_stroked",
             Title = "TvCheckedStroked",
@@ -5309,7 +4830,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "Twitter",
             Name = "twitter",
             Title = "Twitter",
@@ -5320,7 +4840,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Typograph",
             Name = "typograph",
             Title = "Typograph",
@@ -5331,7 +4850,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "UnChainStroked",
             Name = "un_chain_stroked",
             Title = "UnChainStroked",
@@ -5342,7 +4860,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Underline",
             Name = "underline",
             Title = "Underline",
@@ -5353,7 +4870,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Undo",
             Name = "undo",
             Title = "Undo",
@@ -5364,7 +4880,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "Unlink",
             Name = "unlink",
             Title = "Unlink",
@@ -5375,7 +4890,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Unlock",
             Name = "unlock",
             Title = "Unlock",
@@ -5386,7 +4900,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "UnlockStroked",
             Name = "unlock_stroked",
             Title = "UnlockStroked",
@@ -5397,7 +4910,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Arrow",
-            CategoryChinese = "箭头",
             ClassName = "Upload",
             Name = "upload",
             Title = "Upload",
@@ -5408,7 +4920,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "UploadError",
             Name = "upload_error",
             Title = "UploadError",
@@ -5419,7 +4930,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "User",
-            CategoryChinese = "用户",
             ClassName = "User",
             Name = "user",
             Title = "User",
@@ -5430,7 +4940,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "User",
-            CategoryChinese = "用户",
             ClassName = "UserAdd",
             Name = "user_add",
             Title = "UserAdd",
@@ -5441,7 +4950,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "UserCardPhone",
             Name = "user_card_phone",
             Title = "UserCardPhone",
@@ -5452,7 +4960,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "UserCardVideo",
             Name = "user_card_video",
             Title = "UserCardVideo",
@@ -5463,7 +4970,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Communication",
-            CategoryChinese = "沟通",
             ClassName = "UserCardVideoStroked",
             Name = "user_card_video_stroked",
             Title = "UserCardVideoStroked",
@@ -5474,7 +4980,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "User",
-            CategoryChinese = "用户",
             ClassName = "UserCircle",
             Name = "user_circle",
             Title = "UserCircle",
@@ -5485,7 +4990,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "UserCircleStroked",
             Name = "user_circle_stroked",
             Title = "UserCircleStroked",
@@ -5496,7 +5000,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "User",
-            CategoryChinese = "用户",
             ClassName = "UserGroup",
             Name = "user_group",
             Title = "UserGroup",
@@ -5507,7 +5010,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "UserList",
             Name = "user_list",
             Title = "UserList",
@@ -5518,7 +5020,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "UserListStroked",
             Name = "user_list_stroked",
             Title = "UserListStroked",
@@ -5529,7 +5030,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "User",
-            CategoryChinese = "用户",
             ClassName = "UserSetting",
             Name = "user_setting",
             Title = "UserSetting",
@@ -5544,7 +5044,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "UserStroked",
             Name = "user_stroked",
             Title = "UserStroked",
@@ -5555,7 +5054,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Chart & Diagram",
-            CategoryChinese = "图表与图示",
             ClassName = "VennChartStroked",
             Name = "venn_chart_stroked",
             Title = "VennChartStroked",
@@ -5566,7 +5064,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Interface",
-            CategoryChinese = "界面",
             ClassName = "Verify",
             Name = "verify",
             Title = "Verify",
@@ -5577,7 +5074,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "VersionStroked",
             Name = "version_stroked",
             Title = "VersionStroked",
@@ -5588,7 +5084,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Photo&Video",
-            CategoryChinese = "图像与视频",
             ClassName = "Video",
             Name = "video",
             Title = "Video",
@@ -5599,7 +5094,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "VideoDouyinStroked",
             Name = "video_douyin_stroked",
             Title = "VideoDouyinStroked",
@@ -5610,7 +5104,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "VideoListStroked",
             Name = "video_list_stroked",
             Title = "VideoListStroked",
@@ -5621,7 +5114,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "VideoStroked",
             Name = "video_stroked",
             Title = "VideoStroked",
@@ -5632,7 +5124,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "VideoUrlStroked",
             Name = "video_url_stroked",
             Title = "VideoUrlStroked",
@@ -5643,7 +5134,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "VigoLogo",
             Name = "vigo_logo",
             Title = "VigoLogo",
@@ -5654,7 +5144,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Volume1",
             Name = "volume_1",
             Title = "Volume1",
@@ -5665,7 +5154,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Volume1Stroked",
             Name = "volume_1_stroked",
             Title = "Volume1Stroked",
@@ -5676,7 +5164,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Volume2",
             Name = "volume_2",
             Title = "Volume2",
@@ -5687,7 +5174,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "Volume2Stroked",
             Name = "volume_2_stroked",
             Title = "Volume2Stroked",
@@ -5698,7 +5184,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "VolumeSilentStroked",
             Name = "volume_silent_stroked",
             Title = "VolumeSilentStroked",
@@ -5709,7 +5194,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Music",
-            CategoryChinese = "音乐",
             ClassName = "VolumnSilent",
             Name = "volumn_silent",
             Title = "VolumnSilent",
@@ -5720,7 +5204,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "VoteStroked",
             Name = "vote_stroked",
             Title = "VoteStroked",
@@ -5731,7 +5214,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Magic Customized",
-            CategoryChinese = "魔法定制",
             ClassName = "VoteVideoStroked",
             Name = "vote_video_stroked",
             Title = "VoteVideoStroked",
@@ -5742,7 +5224,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "Weibo",
             Name = "weibo",
             Title = "Weibo",
@@ -5753,7 +5234,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Writing",
-            CategoryChinese = "写作",
             ClassName = "WholeWord",
             Name = "whole_word",
             Title = "WholeWord",
@@ -5764,7 +5244,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Device",
-            CategoryChinese = "设备",
             ClassName = "Wifi",
             Name = "wifi",
             Title = "Wifi",
@@ -5775,7 +5254,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Basic",
-            CategoryChinese = "基础",
             ClassName = "WindowAdaptionStroked",
             Name = "window_adaption_stroked",
             Title = "WindowAdaptionStroked",
@@ -5786,7 +5264,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Other",
-            CategoryChinese = "Other",
             ClassName = "Word",
             Name = "word",
             Title = "Word",
@@ -5797,7 +5274,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "Wrench",
             Name = "wrench",
             Title = "Wrench",
@@ -5808,7 +5284,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Objects",
-            CategoryChinese = "物品",
             ClassName = "WrenchStroked",
             Name = "wrench_stroked",
             Title = "WrenchStroked",
@@ -5819,7 +5294,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "XiguaLogo",
             Name = "xigua_logo",
             Title = "XiguaLogo",
@@ -5830,7 +5304,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Brands",
-            CategoryChinese = "品牌",
             ClassName = "Youtube",
             Name = "youtube",
             Title = "Youtube",
@@ -5841,7 +5314,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Accessibility",
             Name = "accessibility",
             Title = "Accessibility",
@@ -5852,7 +5324,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Anchor",
             Name = "anchor",
             Title = "Anchor",
@@ -5863,7 +5334,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Autocomplete",
             Name = "autocomplete",
             Title = "Autocomplete",
@@ -5874,7 +5344,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Avatar",
             Name = "avatar",
             Title = "Avatar",
@@ -5885,7 +5354,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "BackTop",
             Name = "back-top",
             Title = "BackTop",
@@ -5896,7 +5364,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "BadgeStar",
             Name = "badge-star",
             Title = "BadgeStar",
@@ -5907,7 +5374,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Badge",
             Name = "badge",
             Title = "Badge",
@@ -5918,7 +5384,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Banner",
             Name = "banner",
             Title = "Banner",
@@ -5929,7 +5394,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Breadcrumb",
             Name = "breadcrumb",
             Title = "Breadcrumb",
@@ -5940,7 +5404,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Button",
             Name = "button",
             Title = "Button",
@@ -5951,7 +5414,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Calendar",
             Name = "calendar",
             Title = "Calendar",
@@ -5962,7 +5424,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Card",
             Name = "card",
             Title = "Card",
@@ -5973,7 +5434,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Carousel",
             Name = "carousel",
             Title = "Carousel",
@@ -5984,7 +5444,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Cascader",
             Name = "cascader",
             Title = "Cascader",
@@ -5995,7 +5454,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Changelog",
             Name = "changelog",
             Title = "Changelog",
@@ -6006,7 +5464,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Chart",
             Name = "chart",
             Title = "Chart",
@@ -6017,7 +5474,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Chat",
             Name = "chat",
             Title = "Chat",
@@ -6028,7 +5484,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Checkbox",
             Name = "checkbox",
             Title = "Checkbox",
@@ -6039,7 +5494,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "CodeHighlight",
             Name = "code-highlight",
             Title = "CodeHighlight",
@@ -6050,7 +5504,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Collapse",
             Name = "collapse",
             Title = "Collapse",
@@ -6061,7 +5514,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Collapsible",
             Name = "collapsible",
             Title = "Collapsible",
@@ -6072,7 +5524,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "ColorPlatteNew",
             Name = "color-platte-new",
             Title = "ColorPlatteNew",
@@ -6083,7 +5534,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "ColorPlatte",
             Name = "color-platte",
             Title = "ColorPlatte",
@@ -6094,7 +5544,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Config",
             Name = "config",
             Title = "Config",
@@ -6105,7 +5554,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "DarkMode",
             Name = "dark-mode",
             Title = "DarkMode",
@@ -6116,7 +5564,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "DatePicker",
             Name = "date-picker",
             Title = "DatePicker",
@@ -6127,7 +5574,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Descriptions",
             Name = "descriptions",
             Title = "Descriptions",
@@ -6138,7 +5584,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Divider",
             Name = "divider",
             Title = "Divider",
@@ -6149,7 +5594,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Dropdown",
             Name = "dropdown",
             Title = "Dropdown",
@@ -6160,7 +5604,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Empty",
             Name = "empty",
             Title = "Empty",
@@ -6171,7 +5614,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Faq",
             Name = "faq",
             Title = "Faq",
@@ -6182,7 +5624,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Form",
             Name = "form",
             Title = "Form",
@@ -6193,7 +5634,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "GettingStarted",
             Name = "getting-started",
             Title = "GettingStarted",
@@ -6204,7 +5644,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Grid",
             Name = "grid",
             Title = "Grid",
@@ -6215,7 +5654,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Heart",
             Name = "heart",
             Title = "Heart",
@@ -6226,7 +5664,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Highlight",
             Name = "highlight",
             Title = "Highlight",
@@ -6237,7 +5674,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Image",
             Name = "image",
             Title = "Image",
@@ -6248,7 +5684,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "InputNumber",
             Name = "input-number",
             Title = "InputNumber",
@@ -6259,7 +5694,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Input",
             Name = "input",
             Title = "Input",
@@ -6270,7 +5704,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Intro",
             Name = "intro",
             Title = "Intro",
@@ -6281,7 +5714,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "JsonViewer",
             Name = "json-viewer",
             Title = "JsonViewer",
@@ -6292,7 +5724,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Layout",
             Name = "layout",
             Title = "Layout",
@@ -6303,7 +5734,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "List",
             Name = "list",
             Title = "List",
@@ -6314,7 +5744,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "LocaleProvider",
             Name = "locale-provider",
             Title = "LocaleProvider",
@@ -6325,7 +5754,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Lottie",
             Name = "lottie",
             Title = "Lottie",
@@ -6336,7 +5764,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Markdown",
             Name = "markdown",
             Title = "Markdown",
@@ -6347,7 +5774,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Modal",
             Name = "modal",
             Title = "Modal",
@@ -6358,7 +5784,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Navigation",
             Name = "navigation",
             Title = "Navigation",
@@ -6369,7 +5794,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Notification",
             Name = "notification",
             Title = "Notification",
@@ -6380,7 +5804,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Overflow",
             Name = "overflow",
             Title = "Overflow",
@@ -6391,7 +5814,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Pagination",
             Name = "pagination",
             Title = "Pagination",
@@ -6402,7 +5824,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Pincode",
             Name = "pincode",
             Title = "Pincode",
@@ -6413,7 +5834,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Popconfirm",
             Name = "popconfirm",
             Title = "Popconfirm",
@@ -6424,7 +5844,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Popover",
             Name = "popover",
             Title = "Popover",
@@ -6435,7 +5854,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Progress",
             Name = "progress",
             Title = "Progress",
@@ -6446,7 +5864,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Radio",
             Name = "radio",
             Title = "Radio",
@@ -6457,7 +5874,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Rating",
             Name = "rating",
             Title = "Rating",
@@ -6468,7 +5884,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "ScrollList",
             Name = "scroll-list",
             Title = "ScrollList",
@@ -6479,7 +5894,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Select",
             Name = "select",
             Title = "Select",
@@ -6490,7 +5904,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "SideSheet",
             Name = "side-sheet",
             Title = "SideSheet",
@@ -6501,7 +5914,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Skeleton",
             Name = "skeleton",
             Title = "Skeleton",
@@ -6512,7 +5924,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Slider",
             Name = "slider",
             Title = "Slider",
@@ -6523,7 +5934,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Space",
             Name = "space",
             Title = "Space",
@@ -6534,7 +5944,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Spin",
             Name = "spin",
             Title = "Spin",
@@ -6545,7 +5954,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Steps",
             Name = "steps",
             Title = "Steps",
@@ -6556,7 +5964,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Switch",
             Name = "switch",
             Title = "Switch",
@@ -6567,7 +5974,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Table",
             Name = "table",
             Title = "Table",
@@ -6578,7 +5984,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Tabs",
             Name = "tabs",
             Title = "Tabs",
@@ -6589,7 +5994,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "TagInput",
             Name = "tag-input",
             Title = "TagInput",
@@ -6600,7 +6004,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Tag",
             Name = "tag",
             Title = "Tag",
@@ -6611,7 +6014,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "TimePicker",
             Name = "time-picker",
             Title = "TimePicker",
@@ -6622,7 +6024,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Timeline",
             Name = "timeline",
             Title = "Timeline",
@@ -6633,7 +6034,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Toast",
             Name = "toast",
             Title = "Toast",
@@ -6648,7 +6048,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Token",
             Name = "token",
             Title = "Token",
@@ -6659,7 +6058,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Tooltip",
             Name = "tooltip",
             Title = "Tooltip",
@@ -6670,7 +6068,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Transfer",
             Name = "transfer",
             Title = "Transfer",
@@ -6681,7 +6078,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "TreeSelect",
             Name = "tree-select",
             Title = "TreeSelect",
@@ -6692,7 +6088,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Tree",
             Name = "tree",
             Title = "Tree",
@@ -6703,7 +6098,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Typography",
             Name = "typography",
             Title = "Typography",
@@ -6714,7 +6108,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Upload",
             Name = "upload",
             Title = "Upload",
@@ -6725,7 +6118,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "VersionOne",
             Name = "version-one",
             Title = "VersionOne",
@@ -6736,7 +6128,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "VersionTwo",
             Name = "version-two",
             Title = "VersionTwo",
@@ -6747,7 +6138,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "Webcomponents",
             Name = "webcomponents",
             Title = "Webcomponents",
@@ -6758,7 +6148,6 @@ public partial class IconInfo
         new IconInfo()
         {
             Category = "Lab",
-            CategoryChinese = "Lab",
             ClassName = "WheelChair",
             Name = "wheel-chair",
             Title = "WheelChair",

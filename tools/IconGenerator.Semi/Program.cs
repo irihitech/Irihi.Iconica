@@ -3,10 +3,11 @@ using System.Text;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 using System.Xml;
+using IconGenerator.Shared;
 using IconGenerator.Semi;
 
 // Repository root: explicit --root <path> wins; otherwise infer from build output location
-// (src/IconGenerator.Semi/bin/{Config}/{TFM} -> 5 levels up).
+// (tools/IconGenerator.Semi/bin/{Config}/{TFM} -> 5 levels up).
 var rootPath = args.Length >= 2 && args[0] == "--root"
     ? Path.GetFullPath(args[1])
     : Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "..", ".."));
@@ -22,7 +23,6 @@ var mainStage = output.StageDirectory(mainTargetPath);
 var labStage = output.StageDirectory(labTargetPath);
 
 var categories = LoadCategories(metaPath);
-var categoryChinese = CreateCategoryChinese();
 var failures = new List<(string File, string Error)>();
 var iconsInfo = new List<IconInfo>();
 // Class names only need to be unique within a package (the two packages have separate xmlns).
@@ -97,7 +97,6 @@ void ProcessFile(string svgFile, bool isLab)
             categoryEn = meta;
         }
 
-        var categoryCn = isLab ? "Lab" : categoryChinese.GetValueOrDefault(categoryEn, categoryEn);
         // Titles stay as written (LikeHeart); splitting them reads as two names.
         var title = className.TrimStart('_');
 
@@ -107,7 +106,6 @@ void ProcessFile(string svgFile, bool isLab)
             Namespace = isLab ? "Lab" : "Icons",
             Name = stem,
             Category = categoryEn,
-            CategoryCN = categoryCn,
             Title = title,
             Keywords = new[] { stem, className, title }.Distinct().ToList(),
         });
@@ -520,7 +518,6 @@ static string GenerateDemoDocument(List<IconInfo> icons)
             sb.AppendLine("        new IconInfo()");
             sb.AppendLine("        {");
             sb.AppendLine($"            Category = \"{icon.Category}\",");
-            sb.AppendLine($"            CategoryChinese = \"{icon.CategoryCN}\",");
             sb.AppendLine($"            ClassName = \"{icon.ClassName}\",");
             sb.AppendLine($"            Name = \"{icon.Name}\",");
             sb.AppendLine($"            Title = \"{icon.Title}\",");
@@ -642,35 +639,6 @@ static Dictionary<string, string> LoadCategories(string path)
 
     return result;
 }
-
-static Dictionary<string, string> CreateCategoryChinese() => new()
-{
-    ["Basic"] = "基础",
-    ["Interface"] = "界面",
-    ["Objects"] = "物品",
-    ["Magic Customized"] = "魔法定制",
-    ["Writing"] = "写作",
-    ["Arrow"] = "箭头",
-    ["Brands"] = "品牌",
-    ["Music"] = "音乐",
-    ["Communication"] = "沟通",
-    ["Business"] = "商业",
-    ["Photo&Video"] = "图像与视频",
-    ["Editor"] = "编辑器",
-    ["Chart & Diagram"] = "图表与图示",
-    ["Layout"] = "布局",
-    ["User"] = "用户",
-    ["Device"] = "设备",
-    ["Time"] = "时间",
-    ["Files&Folder"] = "文件与文件夹",
-    ["Accessibility"] = "无障碍",
-    ["Code"] = "代码",
-    ["Alert"] = "警示",
-    ["Building"] = "建筑",
-    ["One Color"] = "单色",
-    ["Two Color"] = "双色",
-    ["Multiple Color"] = "多色",
-};
 
 // Intermediate SVG shape representation shared by both emitters.
 class SvgElement

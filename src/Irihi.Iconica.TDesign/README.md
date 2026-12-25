@@ -36,7 +36,7 @@ Irihi.Iconica.TDesign is a .NET library that provides 2,300+ icons for Avalonia 
 The icon sources are checked out as a git submodule under `external/tdesign-icons`. After updating the submodule, regenerate the icon classes:
 
 ```bash
-dotnet run --project src/IconGenerator.TDesign
+dotnet run --project tools/IconGenerator.TDesign -f net10.0
 ```
 
 This regenerates:
