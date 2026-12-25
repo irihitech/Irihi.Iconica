@@ -163,6 +163,8 @@ for (var chunk = 0; chunk < (icons.Count + 99) / 100; chunk++)
 }
 demo.AppendLine("}");
 await output.StageFileAsync(Path.Combine(root, "demo", "Irihi.Iconica.Demo", "Models", "IconInfo.Lucide.Generated.cs"), demo.ToString());
+await IconCatalog.StageAsync(output, root, "Lucide", icons.Select(i =>
+    IconCatalog.Create("Lucide", i.ClassName, i.Name, i.Name, i.Category, "", i.Tags)));
 output.Publish();
 Console.WriteLine($"Generated {icons.Count} Lucide icons.");
 

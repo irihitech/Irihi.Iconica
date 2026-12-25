@@ -387,6 +387,9 @@ if (failures.Count > 0)
     return;
 }
 if (validIcons.Count == 0) throw new InvalidDataException("Empty icon set.");
+await IconCatalog.StageAsync(output, rootPath, "IconPark", validIcons.Select(i =>
+    IconCatalog.Create("IconPark", i.ClassName.Trim(), i.Name.Trim(), i.Title.Trim(),
+        i.Category.Trim(), i.CategoryCN.Trim(), i.Tag.Append(i.Title))));
 output.Publish();
 Console.WriteLine($"Generated {validIcons.Count} icons -> {sourceTargetPath}");
 Console.WriteLine($"Generated demo info -> {iconInfoFile}");

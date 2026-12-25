@@ -64,6 +64,9 @@ skeleton from `IconGenerator.TDesign` (SVG + XML parsing) or `IconGenerator.Icon
   - `src/Irihi.Iconica.<Set>/Generated/**/<Class>.cs`
   - `demo/Irihi.Iconica.Demo/Models/IconInfo.<Set>.Generated.cs`
     (partial `IconInfo`, chunked into `Create<Set>Chunk_XXXX()` methods of 100)
+  - `.agents/skills/irihi-iconica/assets/catalog/<Set>.jsonl`
+    (use `IconCatalog.Create` and `IconCatalog.StageAsync` from the shared
+    generator library, and add the set's namespace mapping and search filter)
 
 ## 3. Create the package `src/Irihi.Iconica.<Set>`
 
@@ -117,3 +120,5 @@ Copy `Irihi.Iconica.TDesign` and adapt:
    step 0 (gradients, fixed colors, non-24 viewBox, evenodd paths).
 4. Confirm `git status` contains only intended changes (no submodule dirt, no
    stray generated leftovers).
+5. Run `python3 .agents/skills/irihi-iconica/scripts/test_search_icons.py` to
+   verify that the skill catalog matches the generated controls.

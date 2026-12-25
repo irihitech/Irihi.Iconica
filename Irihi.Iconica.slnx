@@ -16,6 +16,23 @@
     <Folder Name="/Solution Items/demo/">
         <File Path="demo/Directory.Build.targets"/>
     </Folder>
+    <Folder Name="/AI/">
+        <File Path=".agents/skills/irihi-iconica/SKILL.md"/>
+    </Folder>
+    <Folder Name="/AI/References/">
+        <File Path=".agents/skills/irihi-iconica/references/properties.md"/>
+    </Folder>
+    <Folder Name="/AI/Scripts/">
+        <File Path=".agents/skills/irihi-iconica/scripts/search_icons.py"/>
+        <File Path=".agents/skills/irihi-iconica/scripts/test_search_icons.py"/>
+    </Folder>
+    <Folder Name="/AI/Catalog/">
+        <File Path=".agents/skills/irihi-iconica/assets/catalog/IconPark.jsonl"/>
+        <File Path=".agents/skills/irihi-iconica/assets/catalog/Semi.jsonl"/>
+        <File Path=".agents/skills/irihi-iconica/assets/catalog/Semi.Lab.jsonl"/>
+        <File Path=".agents/skills/irihi-iconica/assets/catalog/TDesign.jsonl"/>
+        <File Path=".agents/skills/irihi-iconica/assets/catalog/Lucide.jsonl"/>
+    </Folder>
     <Folder Name="/Generators/">
         <Project Path="tools/IconGenerator.IconPark/IconGenerator.IconPark.csproj"/>
         <Project Path="tools/IconGenerator.Semi/IconGenerator.Semi.csproj"/>

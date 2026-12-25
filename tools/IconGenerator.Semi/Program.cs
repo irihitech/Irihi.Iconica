@@ -48,6 +48,12 @@ if (failures.Count > 0)
     return;
 }
 if (mainFiles.Length == 0 || labFiles.Length == 0) throw new InvalidDataException("Empty icon set.");
+foreach (var (set, iconNamespace) in new[] { ("Semi", "Icons"), ("Semi.Lab", "Lab") })
+{
+    await IconCatalog.StageAsync(output, rootPath, set, iconsInfo
+        .Where(i => i.Namespace == iconNamespace)
+        .Select(i => IconCatalog.Create(set, i.ClassName, i.Name, i.Title, i.Category, "", i.Keywords)));
+}
 output.Publish();
 Console.WriteLine($"Generated {mainFiles.Length} main icons -> {mainTargetPath}");
 Console.WriteLine($"Generated {labFiles.Length} lab icons -> {labTargetPath}");

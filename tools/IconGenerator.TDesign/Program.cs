@@ -96,6 +96,9 @@ if (failures.Count > 0)
     return;
 }
 if (iconsInfo.Count == 0) throw new InvalidDataException("Empty icon set.");
+await IconCatalog.StageAsync(output, rootPath, "TDesign", iconsInfo.Select(i =>
+    IconCatalog.Create("TDesign", i.ClassName, i.Name, i.Title, i.Category, i.CategoryCN,
+        i.Keywords.Append(i.Title))));
 output.Publish();
 Console.WriteLine($"Generated {iconsInfo.Count} icons -> {sourceTargetPath}");
 Console.WriteLine($"Generated demo info -> {demoFile}");

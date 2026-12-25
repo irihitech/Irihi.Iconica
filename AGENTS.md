@@ -36,6 +36,8 @@ Per-set pattern (the "five pieces"): **submodule → generator → package → d
 3. **Generators must stay idempotent.** Running a generator twice with unchanged
    inputs must produce a zero diff (headers carry no dates). After touching any
    generator, verify: run it twice and compare `git diff` — it must be identical.
+   The skill's `assets/catalog/*.jsonl` files are generated too. Never edit
+   them by hand.
 4. **Generators fail fast.** Per-icon parse failures are collected, printed to
    stderr with a summary, and the process exits with code 1. Never swallow errors.
 5. **Central package versions only** — `Directory.Packages.props` (CPM).
@@ -92,6 +94,10 @@ live in each package's `NOTICE`, which is packed into the NuGet package):
 - Do not commit the `.zcode/` directory or other local tooling artifacts.
 
 ## Conventions
+
+For tasks that use Iconica in an Avalonia application, see the
+[Irihi.Iconica skill](.agents/skills/irihi-iconica/SKILL.md). Its search script
+can resolve keywords to generated class names and XAML namespaces.
 
 - Code, comments, commit messages, and PRs in English. Conventional Commits
   (`feat:` / `fix:` / `chore:` / `ci:` ...), one logical change per commit.

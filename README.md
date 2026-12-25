@@ -84,6 +84,22 @@ For per-package details, see the package READMEs:
 - [Irihi.Iconica.Lucide/README.md](src/Irihi.Iconica.Lucide/README.md)
 - [Irihi.Iconica.TDesign/README.md](src/Irihi.Iconica.TDesign/README.md)
 
+## AI coding agents
+
+The repository includes an [Irihi.Iconica skill](.agents/skills/irihi-iconica/SKILL.md)
+for selecting real icon classes and using their Avalonia properties. Agents
+that support repository skills can discover it under `.agents/skills/`.
+
+Search the bundled, generated icon catalog with Python 3 from the repository root.
+
+```bash
+python3 .agents/skills/irihi-iconica/scripts/search_icons.py home --set Lucide
+python3 .agents/skills/irihi-iconica/scripts/search_icons.py heart --format json
+```
+
+Results include the NuGet package, CLR type, XAML namespace and element.
+Use `--help` for filters and limits. Copy the entire skill directory to use it outside the repository.
+
 ## Repository layout
 
 ```

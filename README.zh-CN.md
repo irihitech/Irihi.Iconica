@@ -84,6 +84,19 @@ dotnet add package Irihi.Iconica.Lucide     # Lucide
 - [Irihi.Iconica.Lucide/README.md](src/Irihi.Iconica.Lucide/README.md)
 - [Irihi.Iconica.TDesign/README.md](src/Irihi.Iconica.TDesign/README.md)
 
+## AI 编码代理
+
+仓库提供 [Irihi.Iconica 技能](.agents/skills/irihi-iconica/SKILL.md)，帮助代理选择真实的图标类并使用 Avalonia 属性。支持仓库技能的代理可从 `.agents/skills/` 发现它。
+
+在仓库根目录使用 Python 3 检索技能附带的自动生成图标目录。
+
+```bash
+python3 .agents/skills/irihi-iconica/scripts/search_icons.py home --set Lucide
+python3 .agents/skills/irihi-iconica/scripts/search_icons.py heart --format json
+```
+
+结果包含 NuGet 包、CLR 类型、XAML 命名空间和元素。使用 `--help` 查看筛选和数量限制。复制整个技能目录即可在其他项目中使用。
+
 ## 仓库结构
 
 ```
