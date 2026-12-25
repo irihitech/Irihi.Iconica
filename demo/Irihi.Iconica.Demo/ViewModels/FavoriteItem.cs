@@ -11,6 +11,7 @@ public sealed class FavoriteItem : ObservableObject, IIconDetail
     public IconInfo Icon { get; }
     public IconInfo IconInfo => Icon;
     public string Library { get; }
+    public LibraryVersion VersionInfo => LibraryVersions.GetForIcon(Library, Icon);
     public object Glyph => Preview;
     public IExportSettings Settings { get; }
     public FavoritePreview Preview => new(Icon, Configuration);

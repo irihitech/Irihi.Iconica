@@ -54,6 +54,7 @@ foreach (var (set, iconNamespace) in new[] { ("Semi", "Icons"), ("Semi.Lab", "La
         .Where(i => i.Namespace == iconNamespace)
         .Select(i => IconCatalog.Create(set, i.ClassName, i.Name, i.Title, i.Category, "", i.Keywords)));
 }
+await UpstreamVersion.StageAsync(output, rootPath, "Semi", "semi-design", "packages/semi-icons/package.json");
 output.Publish();
 Console.WriteLine($"Generated {mainFiles.Length} main icons -> {mainTargetPath}");
 Console.WriteLine($"Generated {labFiles.Length} lab icons -> {labTargetPath}");

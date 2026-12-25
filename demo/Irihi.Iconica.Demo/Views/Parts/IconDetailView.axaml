@@ -73,11 +73,21 @@
     </UserControl.Styles>
     <StackPanel Spacing="12">
         <Grid ColumnDefinitions="*,Auto,Auto" Margin="0,-6,-6,0">
-            <StackPanel Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                <ContentControl ContentTemplate="{DynamicResource LibraryLogo}"
-                                Content="{Binding Library, Converter={x:Static views:LibraryOption.ForLibrary}}" />
-                <TextBlock Text="{Binding Library}" FontSize="13" VerticalAlignment="Center" />
-            </StackPanel>
+            <WrapPanel VerticalAlignment="Center">
+                <Label Theme="{StaticResource TagLabel}" Margin="0,0,4,0" AutomationProperties.Name="Iconica version">
+                    <StackPanel Orientation="Horizontal" Spacing="4">
+                        <Image Width="16" Height="16" Source="{DynamicResource TitleLogo}" />
+                        <TextBlock VerticalAlignment="Center" Text="{Binding VersionInfo.Package, StringFormat='v{0}'}" />
+                    </StackPanel>
+                </Label>
+                <Label Theme="{StaticResource TagLabel}" AutomationProperties.Name="{Binding Library}">
+                    <StackPanel Orientation="Horizontal" Spacing="4">
+                        <ContentControl ContentTemplate="{DynamicResource LibraryLogo}"
+                                        Content="{Binding Library, Converter={x:Static views:LibraryOption.ForLibrary}}" />
+                        <TextBlock VerticalAlignment="Center" Text="{Binding VersionInfo.Upstream.Display}" />
+                    </StackPanel>
+                </Label>
+            </WrapPanel>
             <Button Name="FavoriteButton" Grid.Column="1" Theme="{DynamicResource GlyphButton}" Cursor="Hand"
                     Width="32" Height="32" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.ToggleFavorite}}" AutomationProperties.Name="{Translate {x:Static loc:LanguageManager+Keys.ToggleFavorite}}"
                     Command="{Binding $parent[views:MainView].((viewModels:MainWindowViewModel)DataContext).ToggleFavoriteCommand}">

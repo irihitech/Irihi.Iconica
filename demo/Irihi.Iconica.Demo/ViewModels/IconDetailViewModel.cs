@@ -7,6 +7,7 @@ public interface IIconDetail
 {
     IconInfo? IconInfo { get; }
     string Library { get; }
+    LibraryVersion VersionInfo { get; }
     object? Glyph { get; }
 }
 
@@ -14,8 +15,9 @@ public partial class IconDetailViewModel(string library) : ObservableObject, IIc
 {
     public string Library { get; } = library;
     public object? Glyph => IconInfo;
+    public LibraryVersion VersionInfo => LibraryVersions.GetForIcon(Library, IconInfo);
 
-    [NotifyPropertyChangedFor(nameof(Glyph))]
+    [NotifyPropertyChangedFor(nameof(Glyph), nameof(VersionInfo))]
     [ObservableProperty] public partial IconInfo? IconInfo { get; set; }
 
     partial void OnIconInfoChanged(IconInfo? oldValue, IconInfo? newValue)
