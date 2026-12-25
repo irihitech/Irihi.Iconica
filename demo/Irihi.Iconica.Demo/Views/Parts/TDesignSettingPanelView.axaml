@@ -48,7 +48,7 @@
                     </ListBox.ItemsPanel>
                     <ListBox.ItemTemplate>
                         <DataTemplate>
-                            <TextBlock VerticalAlignment="Center">
+                            <TextBlock VerticalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap">
                                 <TextBlock.Text>
                                     <MultiBinding Converter="{x:Static converters:ModeLabelConverter.Instance}">
                                         <Binding />

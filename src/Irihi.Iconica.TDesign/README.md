@@ -9,7 +9,7 @@ Irihi.Iconica.TDesign is a .NET library that provides 2,300+ icons for Avalonia 
 ## Key Features
 
 - **2,300+ Icons**: Complete collection from Tencent TDesign Icons (Outline + Filled)
-- **Multiple Icon Modes**: OutlineSingle, OutlineDouble, FilledDouble, and FilledMultiple
+- **Multiple Icon Modes**: OutlineSingle, OutlineDouble, OutlineFilledDouble, and OutlineFilledMultiple
 - **Runtime Customization**: Dynamically change colors (Stroke1 / Fill1 / Stroke2 / Fill2), stroke width, and line caps
 - **Type-Safe**: Every icon is a strongly-typed C# class
 - **Avalonia Native**: Icons are rendered as Avalonia controls using `DrawingContext`
@@ -27,9 +27,13 @@ Irihi.Iconica.TDesign is a .NET library that provides 2,300+ icons for Avalonia 
 <StackPanel Orientation="Horizontal">
     <tdicon:AddCircle />
     <tdicon:AddCircleFilled />
-    <tdicon:User Mode="FilledMultiple" />
+    <tdicon:User Mode="OutlineFilledMultiple" />
 </StackPanel>
 ```
+
+`OutlineFilledDouble` and `OutlineFilledMultiple` are aliases for `FilledDouble` and
+`FilledMultiple`, respectively. The original names remain available for compatibility.
+Enum name formatting may return either alias.
 
 ## Regenerating Icons
 

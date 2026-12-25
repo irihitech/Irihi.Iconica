@@ -1,5 +1,6 @@
+using System;
 using System.Collections.Generic;
-using System.Collections.ObjectModel;
+using System.Linq;
 using Avalonia.Media;
 using Avalonia.Styling;
 using CommunityToolkit.Mvvm.ComponentModel;
@@ -121,7 +122,7 @@ public partial class TDesignSettingPanelViewModel : ObservableObject, IExportSet
 
         Stroke.Reset();
         StrokeWidth = 2;
-        SelectedMode = IconMode.FilledMultiple;
+        SelectedMode = IconMode.OutlineFilledMultiple;
         if (_currentThemeVariant == ThemeVariant.Light)
         {
             Stroke1Color = _lightDefaultStroke1Color;
@@ -163,15 +164,14 @@ public partial class TDesignSettingPanelViewModel : ObservableObject, IExportSet
     [NotifyPropertyChangedFor(nameof(ShowStroke2), nameof(ShowFill1), nameof(ShowFill2))]
     [ObservableProperty] public partial bool IsFillOnly { get; set; }
 
-    public bool ShowStroke2 => !IsFillOnly && SelectedMode is IconMode.OutlineDouble or IconMode.FilledMultiple;
-    public bool ShowFill1 => !IsFillOnly && SelectedMode is IconMode.FilledDouble or IconMode.FilledMultiple;
-    public bool ShowFill2 => !IsFillOnly && SelectedMode == IconMode.FilledMultiple;
+    public bool ShowStroke2 => !IsFillOnly && SelectedMode is IconMode.OutlineDouble or IconMode.OutlineFilledMultiple;
+    public bool ShowFill1 => !IsFillOnly && SelectedMode is IconMode.OutlineFilledDouble or IconMode.OutlineFilledMultiple;
+    public bool ShowFill2 => !IsFillOnly && SelectedMode == IconMode.OutlineFilledMultiple;
 
     [NotifyPropertyChangedFor(nameof(ShowStroke2), nameof(ShowFill1), nameof(ShowFill2))]
-    [ObservableProperty] public partial IconMode SelectedMode { get; set; } = IconMode.FilledMultiple;
+    [ObservableProperty] public partial IconMode SelectedMode { get; set; } = IconMode.OutlineFilledMultiple;
 
-    public ObservableCollection<IconMode> Modes { get; set; } =
-        [IconMode.OutlineSingle, IconMode.OutlineDouble, IconMode.FilledDouble, IconMode.FilledMultiple];
+    public IconMode[] Modes { get; } = Enum.GetValues<IconMode>().Distinct().ToArray();
 
     #endregion
 

@@ -133,22 +133,22 @@
     <value>Fill</value>
   </data>
   <data name="TwoTone" xml:space="preserve">
-    <value>Two tone</value>
+    <value>Two-tone</value>
   </data>
   <data name="MultiColor" xml:space="preserve">
-    <value>Multicolor</value>
+    <value>Multi-color</value>
   </data>
   <data name="OutlineSingle" xml:space="preserve">
-    <value>Single outline</value>
+    <value>OutlineSingle</value>
   </data>
   <data name="OutlineDouble" xml:space="preserve">
-    <value>Double outline</value>
+    <value>OutlineDouble</value>
   </data>
-  <data name="FilledDouble" xml:space="preserve">
-    <value>Double fill</value>
+  <data name="OutlineFilledDouble" xml:space="preserve">
+    <value>OutlineFilledDouble</value>
   </data>
-  <data name="FilledMultiple" xml:space="preserve">
-    <value>Multicolor fill</value>
+  <data name="OutlineFilledMultiple" xml:space="preserve">
+    <value>OutlineFilledMultiple</value>
   </data>
   <data name="Outline" xml:space="preserve">
     <value>Outline</value>
@@ -163,7 +163,7 @@
     <value>Fill</value>
   </data>
   <data name="SemiStroke" xml:space="preserve">
-    <value>Stroke</value>
+    <value>Stroked</value>
   </data>
   <data name="CopySuccess" xml:space="preserve">
     <value>Copied {0}</value>

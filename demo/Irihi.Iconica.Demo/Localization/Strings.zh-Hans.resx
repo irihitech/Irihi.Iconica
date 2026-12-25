@@ -144,11 +144,11 @@
   <data name="OutlineDouble" xml:space="preserve">
     <value>双色描边</value>
   </data>
-  <data name="FilledDouble" xml:space="preserve">
-    <value>双色填充</value>
+  <data name="OutlineFilledDouble" xml:space="preserve">
+    <value>双色描边-填充</value>
   </data>
-  <data name="FilledMultiple" xml:space="preserve">
-    <value>多色填充</value>
+  <data name="OutlineFilledMultiple" xml:space="preserve">
+    <value>多色描边-填充</value>
   </data>
   <data name="Outline" xml:space="preserve">
     <value>描边</value>

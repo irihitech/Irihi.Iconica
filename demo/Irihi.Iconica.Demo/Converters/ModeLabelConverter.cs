@@ -20,8 +20,8 @@ public sealed class ModeLabelConverter : IMultiValueConverter
             IconPark.IconMode.MultiColor => "MultiColor",
             TDesign.IconMode.OutlineSingle => "OutlineSingle",
             TDesign.IconMode.OutlineDouble => "OutlineDouble",
-            TDesign.IconMode.FilledDouble => "FilledDouble",
-            TDesign.IconMode.FilledMultiple => "FilledMultiple",
+            TDesign.IconMode.OutlineFilledDouble => "OutlineFilledDouble",
+            TDesign.IconMode.OutlineFilledMultiple => "OutlineFilledMultiple",
             _ => null
         };
         return key == null ? values[0]?.ToString() : Languages.Text(key);
