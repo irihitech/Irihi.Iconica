@@ -18,6 +18,9 @@
     x:DataType="viewModels:IIconDetail"
     mc:Ignorable="d">
     <UserControl.Styles>
+        <Style Selector="Label.tagAction:pointerover, Label.tagAction:focus-visible">
+            <Setter Property="Opacity" Value="0.75" />
+        </Style>
         <Style Selector="ContentControl.preview :is(lucide|LucideIconBase)">
             <Setter Property="Width" Value="{DynamicResource IconSize}" />
             <Setter Property="Height" Value="{DynamicResource IconSize}" />
@@ -121,8 +124,10 @@
             </ItemsPanelTemplate>
         </ItemsControl.ItemsPanel>
         <ItemsControl.ItemTemplate>
-            <DataTemplate x:DataType="x:String">
-                <Label Theme="{StaticResource TagLabel}" Content="{Binding}" Margin="0,0,4,4" />
+            <DataTemplate x:DataType="models:IconTag">
+                <Label Theme="{StaticResource TagLabel}" Classes="tagAction" Classes.Blue="{Binding IsCategory}"
+                       Content="{Binding Text}" Margin="0,0,4,4" Cursor="Hand" Focusable="True"
+                       Tapped="OnTagTapped" PointerPressed="OnTagPointerPressed" KeyDown="OnTagKeyDown" />
             </DataTemplate>
         </ItemsControl.ItemTemplate>
     </ItemsControl>

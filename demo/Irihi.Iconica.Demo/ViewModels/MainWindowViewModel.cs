@@ -4,6 +4,8 @@ using System.Collections.ObjectModel;
 using System.Linq;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
+using CommunityToolkit.Mvvm.Messaging;
+using Irihi.Iconica.Demo.Messages;
 using Irihi.Iconica.Demo.Models;
 using Irihi.Iconica.Demo.Localization;
 
@@ -22,10 +24,33 @@ public partial class MainWindowViewModel : ObservableObject
         TDesignPage = new TDesignPageViewModel();
         SemiPage = new SemiPageViewModel();
         LucidePage = new LucidePageViewModel();
+        WeakReferenceMessenger.Default.Register<MainWindowViewModel, IconTagRequestedMessage>(this,
+            static (recipient, message) => recipient.NavigateToTag(message));
         Languages.Changed += () =>
         {
             foreach (var item in Favorites) item.Icon.RefreshLanguage();
         };
+    }
+
+    private void NavigateToTag(IconTagRequestedMessage message)
+    {
+        if (ShowingFavorites)
+        {
+            FavoriteSearch = message.Tag.Text;
+            return;
+        }
+
+        var index = message.Library switch
+        {
+            "IconPark" => 0,
+            "TDesign" => 1,
+            "Semi" or "Semi.Lab" => 2,
+            "Lucide" => 3,
+            _ => -1
+        };
+        if (index < 0) return;
+        SelectedTabIndex = index;
+        Viewer.NavigateToTag(message.Icon, message.Tag);
     }
 
     public IconParkPageViewModel IconParkPage { get; }

@@ -165,6 +165,9 @@
   <data name="SemiStroke" xml:space="preserve">
     <value>Stroked</value>
   </data>
+  <data name="SearchTag" xml:space="preserve">
+    <value>Search this tag</value>
+  </data>
   <data name="CopySuccess" xml:space="preserve">
     <value>Copied {0}</value>
   </data>

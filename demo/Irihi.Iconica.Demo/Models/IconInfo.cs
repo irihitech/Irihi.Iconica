@@ -7,6 +7,8 @@ using CommunityToolkit.Mvvm.ComponentModel;
 
 namespace Irihi.Iconica.Demo.Models;
 
+public sealed record IconTag(string Text, bool IsCategory);
+
 public partial class IconInfo : ObservableObject
 {
     [ObservableProperty] public partial bool IsSelected { get; set; }
@@ -34,9 +36,21 @@ public partial class IconInfo : ObservableObject
         OnPropertyChanged(nameof(Tags));
     }
 
-    public IReadOnlyList<string> Tags => new[] { IsChinese && !string.IsNullOrEmpty(CategoryChinese) ? CategoryChinese : Category }
-        .Concat(Tag.Where(tag => IsChinese || !ContainsHan(tag)))
-        .Where(tag => !string.IsNullOrEmpty(tag)).Distinct().ToList();
+    public IReadOnlyList<IconTag> Tags
+    {
+        get
+        {
+            var category = IsChinese && !string.IsNullOrEmpty(CategoryChinese) ? CategoryChinese : Category;
+            var tags = Tag.Where(tag => !string.IsNullOrEmpty(tag) && (IsChinese || !ContainsHan(tag)))
+                .Where(tag => !string.Equals(tag, category, StringComparison.OrdinalIgnoreCase))
+                .Distinct(StringComparer.OrdinalIgnoreCase).ToList();
+            var result = new List<IconTag>();
+            if (!string.IsNullOrEmpty(category))
+                result.Add(new IconTag(category, true));
+            result.AddRange(tags.Select(tag => new IconTag(tag, false)));
+            return result;
+        }
+    }
 
     public int Id { get; set; }
     public string Title { get; set; } = string.Empty;

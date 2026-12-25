@@ -52,6 +52,17 @@ public partial class IconViewerViewModel : ObservableObject
         Detail.IconInfo = icon;
     }
 
+    public void NavigateToTag(IconInfo icon, IconTag tag)
+    {
+        for (var i = 0; i < Families.Count; i++)
+        {
+            if (Families[i].Matches?.Invoke(icon) != true) continue;
+            FamilyIndex = i;
+            break;
+        }
+        SearchInput = tag.Text;
+    }
+
     private void Reload()
     {
         var query = SearchInput?.Trim();
