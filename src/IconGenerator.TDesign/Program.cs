@@ -13,14 +13,25 @@ var svgPath = Path.Combine(rootPath, "external", "tdesign-icons", "svg");
 var svgFiles = Directory.GetFiles(svgPath, "*.svg").OrderBy(f => f, StringComparer.Ordinal).ToArray();
 
 var sourceTargetPath = Path.Combine(rootPath, "src", "Irihi.Iconica.TDesign", "Generated");
-var outlineTargetPath = Path.Combine(sourceTargetPath, "Outline");
-var filledTargetPath = Path.Combine(sourceTargetPath, "Filled");
-if (Directory.Exists(sourceTargetPath)) Directory.Delete(sourceTargetPath, true);
+using var output = new GenerationOutput(rootPath);
+var stagedPath = output.StageDirectory(sourceTargetPath);
+var outlineTargetPath = Path.Combine(stagedPath, "Outline");
+var filledTargetPath = Path.Combine(stagedPath, "Filled");
 Directory.CreateDirectory(outlineTargetPath);
 Directory.CreateDirectory(filledTargetPath);
 
 var manifestPath = Path.Combine(rootPath, "external", "tdesign-icons", "packages", "view", "src", "manifest.js");
-var manifest = LoadManifest(manifestPath);
+Dictionary<string, IconMeta> manifest;
+try
+{
+    manifest = LoadManifest(manifestPath);
+}
+catch (Exception e)
+{
+    Console.Error.WriteLine($"Failed to load {manifestPath}: {e.Message}");
+    Environment.ExitCode = 1;
+    return;
+}
 
 var iconsInfo = new List<IconInfo>();
 var failures = new List<(string File, string Error)>();
@@ -73,17 +84,20 @@ foreach (var svgFile in svgFiles)
 
 var demoFile = Path.Combine(rootPath, "demo", "Irihi.Iconica.Demo", "Models", "IconInfo.TDesign.Generated.cs");
 var demoCode = GenerateDemoDocument(iconsInfo);
-await File.WriteAllTextAsync(demoFile, demoCode);
+await output.StageFileAsync(demoFile, demoCode);
 
-Console.WriteLine($"Generated {iconsInfo.Count} icons -> {sourceTargetPath}");
-Console.WriteLine($"Generated demo info -> {demoFile}");
 if (failures.Count > 0)
 {
     Console.Error.WriteLine($"{failures.Count} icons failed to generate:");
     foreach (var (file, error) in failures)
         Console.Error.WriteLine($"  {Path.GetFileName(file)}: {error}");
-    Environment.Exit(1);
+    Environment.ExitCode = 1;
+    return;
 }
+if (iconsInfo.Count == 0) throw new InvalidDataException("Empty icon set.");
+output.Publish();
+Console.WriteLine($"Generated {iconsInfo.Count} icons -> {sourceTargetPath}");
+Console.WriteLine($"Generated demo info -> {demoFile}");
 
 void WalkElements(XmlElement parent, string? inheritedLayer, List<DrawingElement> result)
 {
@@ -343,60 +357,46 @@ static string EscapeCsString(string value)
 static Dictionary<string, IconMeta> LoadManifest(string path)
 {
     var result = new Dictionary<string, IconMeta>();
-    if (!File.Exists(path))
+    var js = File.ReadAllText(path);
+    var marker = "export const manifest =";
+    var index = js.IndexOf(marker, StringComparison.Ordinal);
+    if (index < 0)
+        throw new InvalidDataException($"Invalid manifest: {path}");
+
+    // manifest.js 是 ES 模块(export const),Jint 是脚本执行器,const 声明不进全局对象,
+    // 去掉 export 并改用 var 后执行,再从全局对象取值。
+    js = js[..index] + "var manifest =" + js[(index + marker.Length)..];
+    var engine = new Engine();
+    engine.Execute(js);
+    if (engine.GetValue("manifest").ToObject() is not IDictionary<string, object> root)
+        throw new InvalidDataException($"Invalid manifest: {path}");
+
+    foreach (var typeValue in root.Values)
     {
-        Console.WriteLine($"Manifest not found: {path}");
-        return result;
-    }
-
-    try
-    {
-        var js = File.ReadAllText(path);
-        var marker = "export const manifest =";
-        var index = js.IndexOf(marker, StringComparison.Ordinal);
-        if (index < 0)
+        if (typeValue is not IDictionary<string, object> categories)
+            throw new InvalidDataException($"Invalid manifest entry: {path}");
+        foreach (var categoryValue in categories.Values)
         {
-            Console.WriteLine($"Unexpected manifest format: {path}");
-            return result;
-        }
-
-        // manifest.js 是 ES 模块(export const),Jint 是脚本执行器,const 声明不进全局对象,
-        // 去掉 export 并改用 var 后执行,再从全局对象取值。
-        js = js[..index] + "var manifest =" + js[(index + marker.Length)..];
-        var engine = new Engine();
-        engine.Execute(js);
-        if (engine.GetValue("manifest").ToObject() is not IDictionary<string, object> root)
-        {
-            Console.WriteLine($"Failed to parse manifest: {path}");
-            return result;
-        }
-
-        foreach (var typeValue in root.Values)
-        {
-            if (typeValue is not IDictionary<string, object> categories) continue;
-            foreach (var categoryValue in categories.Values)
+            if (categoryValue is not IDictionary<string, object> category)
+                throw new InvalidDataException($"Invalid manifest entry: {path}");
+            var labelCN = GetValue<string>(category, "labelCN") ?? string.Empty;
+            var labelEn = GetValue<string>(category, "labelEn") ?? string.Empty;
+            if (GetValue<object[]>(category, "icons") is not { } icons)
+                throw new InvalidDataException($"Invalid manifest entry: {path}");
+            foreach (var iconValue in icons)
             {
-                if (categoryValue is not IDictionary<string, object> category) continue;
-                var labelCN = GetValue<string>(category, "labelCN") ?? string.Empty;
-                var labelEn = GetValue<string>(category, "labelEn") ?? string.Empty;
-                if (GetValue<object[]>(category, "icons") is not { } icons) continue;
-                foreach (var iconValue in icons)
-                {
-                    if (iconValue is not IDictionary<string, object> icon) continue;
-                    if (GetValue<string>(icon, "name") is not { } name) continue;
-                    var keywords = new List<string>();
-                    if (GetValue<object[]>(icon, "keywords") is { } keywordList)
-                        keywords.AddRange(keywordList.OfType<string>());
-                    result[name] = new IconMeta(labelEn, labelCN, keywords);
-                }
+                if (iconValue is not IDictionary<string, object> icon)
+                    throw new InvalidDataException($"Invalid manifest entry: {path}");
+                if (GetValue<string>(icon, "name") is not { Length: > 0 } name)
+                    throw new InvalidDataException($"Invalid manifest entry: {path}");
+                var keywords = new List<string>();
+                if (GetValue<object[]>(icon, "keywords") is { } keywordList)
+                    keywords.AddRange(keywordList.OfType<string>());
+                result[name] = new IconMeta(labelEn, labelCN, keywords);
             }
         }
     }
-    catch (Exception e)
-    {
-        Console.WriteLine($"Failed to parse manifest: {e.Message}");
-    }
-
+    if (result.Count == 0) throw new InvalidDataException($"Empty manifest: {path}");
     return result;
 }
 

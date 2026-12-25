@@ -13,9 +13,8 @@ var svgPath = Path.Combine(rootPath, "external", "iconpark", "packages", "react"
 var fileNames = Directory.GetFiles(svgPath, "*.tsx");
 var sourceTargetPath = Path.Combine(rootPath, "src", "Irihi.Iconica.IconPark", "Generated");
 
-// Recreate the output directory so icons removed upstream never linger as stale files.
-if (Directory.Exists(sourceTargetPath)) Directory.Delete(sourceTargetPath, true);
-Directory.CreateDirectory(sourceTargetPath);
+using var output = new GenerationOutput(rootPath);
+var stagedPath = output.StageDirectory(sourceTargetPath);
 
 var iconsInfoFile = Path.Combine(rootPath, "external", "iconpark", "packages", "react", "icons.json");
 var iconsInfoFileContent = File.ReadAllText(iconsInfoFile);
@@ -308,7 +307,7 @@ foreach (var fileName in fileNames)
 
         var sourceCode = GenerateDocument(className, list);
 
-        var targetPath = Path.Combine(sourceTargetPath, $"{className}.cs");
+        var targetPath = Path.Combine(stagedPath, $"{className}.cs");
 
         await File.WriteAllTextAsync(targetPath, sourceCode);
         info.Valid = true;
@@ -376,17 +375,20 @@ for (var chunkIndex = 0; chunkIndex < chunkCount; chunkIndex++)
 builder.AppendLine("}");
 
 var iconInfoFile = Path.Combine(rootPath, "demo", "Irihi.Iconica.Demo", "Models", "IconInfo.IconPark.Generated.cs");
-await File.WriteAllTextAsync(iconInfoFile, builder.ToString());
+await output.StageFileAsync(iconInfoFile, builder.ToString());
 
-Console.WriteLine($"Generated {validIcons.Count} icons -> {sourceTargetPath}");
-Console.WriteLine($"Generated demo info -> {iconInfoFile}");
 if (failures.Count > 0)
 {
     Console.Error.WriteLine($"{failures.Count} icons failed to generate:");
     foreach (var (file, error) in failures)
         Console.Error.WriteLine($"  {Path.GetFileName(file)}: {error}");
-    Environment.Exit(1);
+    Environment.ExitCode = 1;
+    return;
 }
+if (validIcons.Count == 0) throw new InvalidDataException("Empty icon set.");
+output.Publish();
+Console.WriteLine($"Generated {validIcons.Count} icons -> {sourceTargetPath}");
+Console.WriteLine($"Generated demo info -> {iconInfoFile}");
 
 static string? CreateMatrix(string? transformString)
 {

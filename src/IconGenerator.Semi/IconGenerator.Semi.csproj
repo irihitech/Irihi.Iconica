@@ -8,4 +8,7 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+        <Compile Include="../GenerationOutput.cs" Link="GenerationOutput.cs" />
+    </ItemGroup>
 </Project>

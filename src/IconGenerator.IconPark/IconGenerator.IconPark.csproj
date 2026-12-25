@@ -9,4 +9,7 @@
         <RootNamespace>IconGenerator</RootNamespace>
     </PropertyGroup>
 
+    <ItemGroup>
+        <Compile Include="../GenerationOutput.cs" Link="GenerationOutput.cs" />
+    </ItemGroup>
 </Project>

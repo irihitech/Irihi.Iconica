@@ -12,4 +12,7 @@
         <PackageReference Include="Jint" />
     </ItemGroup>
 
+    <ItemGroup>
+        <Compile Include="../GenerationOutput.cs" Link="GenerationOutput.cs" />
+    </ItemGroup>
 </Project>

@@ -17,12 +17,9 @@ var metaPath = Path.Combine(mainSvgPath, "meta.json");
 
 var mainTargetPath = Path.Combine(rootPath, "src", "Irihi.Iconica.Semi", "Generated");
 var labTargetPath = Path.Combine(rootPath, "src", "Irihi.Iconica.Semi.Lab", "Generated");
-// Recreate the output directories so icons removed upstream never linger as stale files.
-foreach (var target in new[] { mainTargetPath, labTargetPath })
-{
-    if (Directory.Exists(target)) Directory.Delete(target, true);
-    Directory.CreateDirectory(target);
-}
+using var output = new GenerationOutput(rootPath);
+var mainStage = output.StageDirectory(mainTargetPath);
+var labStage = output.StageDirectory(labTargetPath);
 
 var categories = LoadCategories(metaPath);
 var categoryChinese = CreateCategoryChinese();
@@ -40,18 +37,21 @@ foreach (var svgFile in labFiles) ProcessFile(svgFile, isLab: true);
 
 var demoFile = Path.Combine(rootPath, "demo", "Irihi.Iconica.Demo", "Models", "IconInfo.Semi.Generated.cs");
 var demoCode = GenerateDemoDocument(iconsInfo);
-await File.WriteAllTextAsync(demoFile, demoCode);
+await output.StageFileAsync(demoFile, demoCode);
 
-Console.WriteLine($"Generated {mainFiles.Length} main icons -> {mainTargetPath}");
-Console.WriteLine($"Generated {labFiles.Length} lab icons -> {labTargetPath}");
-Console.WriteLine($"Generated demo info -> {demoFile}");
 if (failures.Count > 0)
 {
     Console.Error.WriteLine($"{failures.Count} icons failed to generate:");
     foreach (var (file, error) in failures)
         Console.Error.WriteLine($"  {Path.GetFileName(file)}: {error}");
-    Environment.Exit(1);
+    Environment.ExitCode = 1;
+    return;
 }
+if (mainFiles.Length == 0 || labFiles.Length == 0) throw new InvalidDataException("Empty icon set.");
+output.Publish();
+Console.WriteLine($"Generated {mainFiles.Length} main icons -> {mainTargetPath}");
+Console.WriteLine($"Generated {labFiles.Length} lab icons -> {labTargetPath}");
+Console.WriteLine($"Generated demo info -> {demoFile}");
 
 void ProcessFile(string svgFile, bool isLab)
 {
@@ -79,7 +79,7 @@ void ProcessFile(string svgFile, bool isLab)
         var sourceCode = isLab
             ? GenerateLabDocument(className, elements, viewBoxWidth, viewBoxHeight)
             : GenerateMainDocument(className, elements, viewBoxWidth, viewBoxHeight);
-        var targetDir = isLab ? labTargetPath : mainTargetPath;
+        var targetDir = isLab ? labStage : mainStage;
         var targetPath = Path.Combine(targetDir, $"{className}.cs");
         File.WriteAllText(targetPath, sourceCode);
 
