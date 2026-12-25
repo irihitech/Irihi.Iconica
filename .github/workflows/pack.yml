@@ -23,6 +23,10 @@ on:
         description: 'Pack Irihi.Iconica.Semi.Lab'
         default: true
         type: boolean
+      Irihi_Iconica_Lucide:
+        description: 'Pack Irihi.Iconica.Lucide'
+        default: true
+        type: boolean
       Irihi_Iconica_TDesign:
         description: 'Pack Irihi.Iconica.TDesign'
         default: true
@@ -42,6 +46,9 @@ on:
         type: boolean
         default: true
       Irihi_Iconica_Semi_Lab:
+        type: boolean
+        default: true
+      Irihi_Iconica_Lucide:
         type: boolean
         default: true
       Irihi_Iconica_TDesign:
@@ -73,6 +80,10 @@ jobs:
       - name: Pack Irihi.Iconica.Semi.Lab
         if: ${{ inputs.Irihi_Iconica_Semi_Lab }}
         run: dotnet pack src/Irihi.Iconica.Semi.Lab -o nugets
+
+      - name: Pack Irihi.Iconica.Lucide
+        if: ${{ inputs.Irihi_Iconica_Lucide }}
+        run: dotnet pack src/Irihi.Iconica.Lucide -o nugets
 
       - name: Pack Irihi.Iconica.TDesign
         if: ${{ inputs.Irihi_Iconica_TDesign }}

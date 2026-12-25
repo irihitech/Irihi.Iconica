@@ -21,9 +21,10 @@ public record LibraryOption(string Name, Bitmap? Logo)
     public bool IsFavorites => Name == "收藏";
     public bool HasLogo => Logo != null;
     public bool IsSemi => Name == "Semi";
+    public bool IsLucide => Name == "Lucide";
 
     public static LibraryOption[] All { get; } =
-        [Load("IconPark"), Load("TDesign"), new("Semi", null), new("收藏", null)];
+        [Load("IconPark"), Load("TDesign"), new("Semi", null), new("Lucide", null), new("收藏", null)];
 
     public static readonly FuncValueConverter<string, LibraryOption> ForLibrary =
         new(name => name switch
@@ -31,6 +32,7 @@ public record LibraryOption(string Name, Bitmap? Logo)
             "IconPark" => All[0],
             "TDesign" => All[1],
             "Semi" or "Semi.Lab" => All[2],
+            "Lucide" => All[3],
             _ => throw new ArgumentOutOfRangeException(nameof(name))
         });
 

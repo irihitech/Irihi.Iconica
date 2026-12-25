@@ -22,6 +22,7 @@
             </MenuFlyout>
             <DataTemplate x:Key="LibraryLogo" x:DataType="views:LibraryOption">
                 <Panel Width="18" Height="18">
+                    <Image Source="{DynamicResource LucideBrandLogo}" IsVisible="{Binding IsLucide}" Width="18" Height="18" />
                     <Image Source="{Binding Logo}" IsVisible="{Binding HasLogo}" Width="18" Height="18" />
                     <icons:Star Primary="{DynamicResource SemiYellow5}" IsVisible="{Binding IsFavorites}" Width="17" Height="17" />
                     <icons:SemiLogo IsVisible="{Binding IsSemi}" Width="18" Height="18"
@@ -45,9 +46,11 @@
             </DataTemplate>
             <ResourceDictionary.ThemeDictionaries>
                 <ResourceDictionary x:Key="Light">
+                    <Bitmap x:Key="LucideBrandLogo">/Assets/Brands/Lucide.png</Bitmap>
                     <StaticResource x:Key="GalleryBackdrop" ResourceKey="SemiColorFill0" />
                 </ResourceDictionary>
                 <ResourceDictionary x:Key="Dark">
+                    <Bitmap x:Key="LucideBrandLogo">/Assets/Brands/Lucide-dark.png</Bitmap>
                     <SolidColorBrush x:Key="GalleryBackdrop" Color="Transparent" />
                 </ResourceDictionary>
             </ResourceDictionary.ThemeDictionaries>
@@ -163,6 +166,8 @@
             <views:SemiPage
                 DataContext="{Binding SemiPage}"
                 IsVisible="{Binding $parent[UserControl].((vm:MainWindowViewModel)DataContext).SemiPageVisible}" />
+            <views:LucidePage DataContext="{Binding LucidePage}"
+                              IsVisible="{Binding $parent[UserControl].((vm:MainWindowViewModel)DataContext).LucidePageVisible}" />
         </Panel>
         <views:FavoritesView Grid.Row="1" IsVisible="{Binding ShowingFavorites}" />
         <u:WindowToastManager Name="Toasts" Grid.RowSpan="2" MaxItems="2" />

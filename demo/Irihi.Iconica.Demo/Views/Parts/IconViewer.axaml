@@ -8,6 +8,7 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:iconpark="https://irihi.tech/iconica/iconpark"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:lucide="https://irihi.tech/iconica/lucide"
     xmlns:tdicon="https://irihi.tech/iconica/tdesign"
     xmlns:u="https://irihi.tech/ursa"
     xmlns:viewModels="clr-namespace:Irihi.Iconica.Demo.ViewModels"
@@ -121,6 +122,12 @@
                 <ScrollViewer
                     Name="IconsContainer">
                     <ScrollViewer.Styles>
+                        <Style Selector=":is(lucide|LucideIconBase)">
+                            <Setter Property="Stroke" Value="{DynamicResource LucideStroke}" />
+                            <Setter Property="StrokeWidth" Value="{DynamicResource IconStrokeWidth}" />
+                            <Setter Property="LineCap" Value="{Binding $parent[views:LucidePage].((viewModels:LucidePageViewModel)DataContext).SettingPanel.Stroke.Cap}" />
+                            <Setter Property="LineJoin" Value="{Binding $parent[views:LucidePage].((viewModels:LucidePageViewModel)DataContext).SettingPanel.Stroke.Join}" />
+                        </Style>
                         <Style Selector="ContentControl.glyph :is(semiicon|SemiIconBase)">
                             <Setter Property="Primary" Value="{DynamicResource PrimaryColor}" />
                             <Setter Property="Secondary" Value="{DynamicResource SecondaryColor}" />
@@ -142,11 +149,15 @@
                             <Setter Property="Stroke1" Value="{DynamicResource Stroke1Color}" />
                             <Setter Property="Stroke2" Value="{DynamicResource Stroke2Color}" />
                         </Style>
-                        <Style Selector=":is(iconpark|IconParkBase), :is(tdicon|TDesignIconBase), :is(semiicon|SemiIconBase), :is(lab|SemiLabIconBase)">
+                        <Style Selector=":is(iconpark|IconParkBase), :is(tdicon|TDesignIconBase), :is(semiicon|SemiIconBase), :is(lab|SemiLabIconBase), :is(lucide|LucideIconBase)">
                             <Setter Property="Width" Value="32" />
                             <Setter Property="Height" Value="32" />
                         </Style>
-                        <Style Selector="views|IconBriefView.list :is(iconpark|IconParkBase), views|IconBriefView.list :is(tdicon|TDesignIconBase), views|IconBriefView.list :is(semiicon|SemiIconBase), views|IconBriefView.list :is(lab|SemiLabIconBase)">
+                        <Style Selector=":is(lucide|LucideIconBase)">
+                            <Setter Property="Width" Value="{DynamicResource IconSize}" />
+                            <Setter Property="Height" Value="{DynamicResource IconSize}" />
+                        </Style>
+                        <Style Selector="views|IconBriefView.list :is(iconpark|IconParkBase), views|IconBriefView.list :is(tdicon|TDesignIconBase), views|IconBriefView.list :is(semiicon|SemiIconBase), views|IconBriefView.list :is(lab|SemiLabIconBase), views|IconBriefView.list :is(lucide|LucideIconBase)">
                             <Setter Property="Width" Value="24" />
                             <Setter Property="Height" Value="24" />
                         </Style>

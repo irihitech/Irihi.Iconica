@@ -30,6 +30,7 @@ public sealed record IconConfiguration(
         var lab = settings is SemiSettingPanelViewModel && IconInfo.IsSemiLab(icon);
         var library = settings switch
         {
+            LucideSettingPanelViewModel => "Lucide",
             IconParkSettingPanelViewModel => "IconPark",
             TDesignSettingPanelViewModel => "TDesign",
             SemiSettingPanelViewModel => lab ? "Semi.Lab" : "Semi",

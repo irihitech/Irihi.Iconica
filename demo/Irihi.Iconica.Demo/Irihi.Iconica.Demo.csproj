@@ -31,6 +31,7 @@
     </ItemGroup>
 
     <ItemGroup>
+      <ProjectReference Include="..\..\src\Irihi.Iconica.Lucide\Irihi.Iconica.Lucide.csproj" />
       <ProjectReference Include="..\..\src\Irihi.Iconica.IconPark\Irihi.Iconica.IconPark.csproj" />
       <ProjectReference Include="..\..\src\Irihi.Iconica.Semi\Irihi.Iconica.Semi.csproj" />
       <ProjectReference Include="..\..\src\Irihi.Iconica.Semi.Lab\Irihi.Iconica.Semi.Lab.csproj" />

@@ -35,6 +35,12 @@ internal static class IconRenderer
         IBrush BrushFor(string property) => new SolidColorBrush(Color.Parse(config.Colors[property]));
         switch (icon)
         {
+            case Lucide.LucideIconBase lucide:
+                lucide.Stroke = BrushFor(nameof(lucide.Stroke));
+                lucide.StrokeWidth = config.StrokeWidth!.Value;
+                lucide.LineCap = Enum.Parse<PenLineCap>(config.LineCap!);
+                lucide.LineJoin = Enum.Parse<PenLineJoin>(config.LineJoin!);
+                break;
             case IconPark.IconParkBase park:
                 park.OuterStroke = BrushFor(nameof(park.OuterStroke));
                 park.OuterFill = BrushFor(nameof(park.OuterFill));

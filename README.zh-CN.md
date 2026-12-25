@@ -12,6 +12,7 @@
 | [Irihi.Iconica.Semi](src/Irihi.Iconica.Semi) | MIT | 500+ | [Semi Design Icons](https://github.com/DouyinFE/semi-design) |
 | [Irihi.Iconica.Semi.Lab](src/Irihi.Iconica.Semi.Lab) | MIT | 84 | [Semi Design Icons Lab](https://github.com/DouyinFE/semi-design) |
 | [Irihi.Iconica.TDesign](src/Irihi.Iconica.TDesign) | MIT | 2300+ | [腾讯 TDesign Icons](https://github.com/Tencent/tdesign-icons) |
+| [Irihi.Iconica.Lucide](src/Irihi.Iconica.Lucide) | ISC / MIT | 2,200+ | [Lucide](https://github.com/lucide-icons/lucide) |
 
 ## 为什么选择这个库？
 
@@ -32,6 +33,7 @@ dotnet add package Irihi.Iconica.IconPark   # IconPark 图标
 dotnet add package Irihi.Iconica.Semi       # Semi Design 图标（跟随主题前景色）
 dotnet add package Irihi.Iconica.Semi.Lab   # Semi Design lab 图标（彩色固定配色）
 dotnet add package Irihi.Iconica.TDesign    # TDesign 图标
+dotnet add package Irihi.Iconica.Lucide     # Lucide
 ```
 
 ### 用法（XAML）
@@ -41,6 +43,7 @@ dotnet add package Irihi.Iconica.TDesign    # TDesign 图标
         xmlns:iconpark="https://irihi.tech/iconica/iconpark"
         xmlns:semiicon="https://irihi.tech/iconica/semi"
         xmlns:semilabicon="https://irihi.tech/iconica/semi/lab"
+        xmlns:lucide="https://irihi.tech/iconica/lucide"
         xmlns:tdicon="https://irihi.tech/iconica/tdesign">
     <StackPanel>
         <!-- IconPark：基础图标 -->
@@ -63,6 +66,9 @@ dotnet add package Irihi.Iconica.TDesign    # TDesign 图标
         <!-- Semi lab 图标：保留设计的多色配色 -->
         <semilabicon:Anchor />
 
+        <!-- Lucide 图标 -->
+        <lucide:Search StrokeWidth="2" />
+
         <!-- TDesign 图标 -->
         <tdicon:AddCircle />
         <tdicon:AddCircleFilled />
@@ -75,6 +81,7 @@ dotnet add package Irihi.Iconica.TDesign    # TDesign 图标
 - [Irihi.Iconica.IconPark/README.md](src/Irihi.Iconica.IconPark/README.md)
 - [Irihi.Iconica.Semi/README.md](src/Irihi.Iconica.Semi/README.md)
 - [Irihi.Iconica.Semi.Lab/README.md](src/Irihi.Iconica.Semi.Lab/README.md)
+- [Irihi.Iconica.Lucide/README.md](src/Irihi.Iconica.Lucide/README.md)
 - [Irihi.Iconica.TDesign/README.md](src/Irihi.Iconica.TDesign/README.md)
 
 ## 仓库结构
@@ -85,6 +92,7 @@ src/
 ├── Irihi.Iconica.IconPark/        # IconPark 包
 ├── Irihi.Iconica.Semi/            # Semi 包（主包图标）
 ├── Irihi.Iconica.Semi.Lab/        # Semi lab 包（彩色图标）
+├── Irihi.Iconica.Lucide/          # Lucide
 └── Irihi.Iconica.TDesign/         # TDesign 包
 tools/
 ├── IconGenerator.Shared/          # 生成器共享类库

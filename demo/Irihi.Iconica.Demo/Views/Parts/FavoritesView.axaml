@@ -101,6 +101,7 @@
                             <ContentControl.DataTemplates>
                                 <DataTemplate DataType="vm:IconParkSettingPanelViewModel"><views:IconParkSettingPanelView /></DataTemplate>
                                 <DataTemplate DataType="vm:TDesignSettingPanelViewModel"><views:TDesignSettingPanelView /></DataTemplate>
+                                <DataTemplate DataType="vm:LucideSettingPanelViewModel"><views:LucideSettingPanelView /></DataTemplate>
                                 <DataTemplate DataType="vm:SemiSettingPanelViewModel"><views:SemiSettingPanelView /></DataTemplate>
                             </ContentControl.DataTemplates>
                         </ContentControl>

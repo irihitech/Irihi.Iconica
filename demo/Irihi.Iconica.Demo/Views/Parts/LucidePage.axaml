@@ -1,0 +1,50 @@
+<UserControl
+    x:Class="Irihi.Iconica.Demo.Views.LucidePage"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:lucide="https://irihi.tech/iconica/lucide"
+    xmlns:views="clr-namespace:Irihi.Iconica.Demo.Views"
+    xmlns:vm="using:Irihi.Iconica.Demo.ViewModels"
+    x:DataType="vm:LucidePageViewModel"
+    mc:Ignorable="d">
+    <UserControl.Styles>
+        <Style Selector=":is(lucide|LucideIconBase)">
+            <Setter Property="Stroke" Value="{DynamicResource LucideStroke}" />
+            <Setter Property="StrokeWidth" Value="{DynamicResource IconStrokeWidth}" />
+            <Setter Property="LineCap" Value="{Binding $parent[views:LucidePage].((vm:LucidePageViewModel)DataContext).SettingPanel.Stroke.Cap}" />
+            <Setter Property="LineJoin" Value="{Binding $parent[views:LucidePage].((vm:LucidePageViewModel)DataContext).SettingPanel.Stroke.Join}" />
+        </Style>
+    </UserControl.Styles>
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <x:Double x:Key="IconSize">24</x:Double>
+            <x:Double x:Key="IconStrokeWidth">2</x:Double>
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Light">
+                    <SolidColorBrush x:Key="LucideStroke" Color="Black" />
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="Dark">
+                    <SolidColorBrush x:Key="LucideStroke" Color="White" />
+                </ResourceDictionary>
+            </ResourceDictionary.ThemeDictionaries>
+        </ResourceDictionary>
+    </UserControl.Resources>
+    <Grid ColumnDefinitions="*,356" ColumnSpacing="8">
+        <views:IconViewer DataContext="{Binding Viewer}" />
+        <Grid Grid.Column="1" RowDefinitions="Auto,*">
+            <Border Theme="{DynamicResource CardBorder}" Margin="0,0,0,8" Padding="18"
+                    IsVisible="{Binding Detail.IconInfo, Converter={x:Static ObjectConverters.IsNotNull}}">
+                <views:IconDetailView DataContext="{Binding Detail}" />
+            </Border>
+            <!-- The card is the fixed container; only its content scrolls, so
+                 the rounded corners survive scrolling. -->
+            <Border Grid.Row="1" Theme="{DynamicResource CardBorder}" Margin="0" Padding="4,0">
+                <ScrollViewer>
+                    <views:LucideSettingPanelView Margin="14,18" DataContext="{Binding SettingPanel}" />
+                </ScrollViewer>
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>

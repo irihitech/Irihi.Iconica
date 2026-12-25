@@ -7,3 +7,6 @@
 [submodule "external/semi-design"]
 	path = external/semi-design
 	url = git@github.com:douyinfe/semi-design.git
+[submodule "external/lucide"]
+	path = external/lucide
+	url = git@github.com:lucide-icons/lucide.git

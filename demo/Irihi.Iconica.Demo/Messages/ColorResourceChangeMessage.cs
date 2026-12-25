@@ -9,6 +9,7 @@ public static class MessengerChannels
 {
     public const string IconPark = "IconPark";
     public const string TDesign = "TDesign";
+    public const string Lucide = "Lucide";
     public const string Semi = "Semi";
 }
 

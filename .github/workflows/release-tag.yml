@@ -27,6 +27,10 @@ on:
         description: 'Pack Irihi.Iconica.Semi.Lab'
         default: true
         type: boolean
+      Irihi_Iconica_Lucide:
+        description: 'Pack Irihi.Iconica.Lucide'
+        default: true
+        type: boolean
       Irihi_Iconica_TDesign:
         description: 'Pack Irihi.Iconica.TDesign'
         default: true
@@ -55,6 +59,7 @@ jobs:
       Irihi_Iconica_IconPark: ${{ inputs.Irihi_Iconica_IconPark }}
       Irihi_Iconica_Semi: ${{ inputs.Irihi_Iconica_Semi }}
       Irihi_Iconica_Semi_Lab: ${{ inputs.Irihi_Iconica_Semi_Lab }}
+      Irihi_Iconica_Lucide: ${{ inputs.Irihi_Iconica_Lucide }}
       Irihi_Iconica_TDesign: ${{ inputs.Irihi_Iconica_TDesign }}
     secrets: inherit
 

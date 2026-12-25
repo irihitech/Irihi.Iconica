@@ -10,12 +10,21 @@
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:semiicon="https://irihi.tech/iconica/semi"
     xmlns:semilabicon="https://irihi.tech/iconica/semi/lab"
+    xmlns:lucide="https://irihi.tech/iconica/lucide"
     xmlns:tdicon="https://irihi.tech/iconica/tdesign"
     xmlns:u="https://irihi.tech/ursa"
     xmlns:viewModels="clr-namespace:Irihi.Iconica.Demo.ViewModels"
     x:DataType="viewModels:IIconDetail"
     mc:Ignorable="d">
     <UserControl.Styles>
+        <Style Selector=":is(lucide|LucideIconBase)">
+            <Setter Property="Width" Value="{DynamicResource IconSize}" />
+            <Setter Property="Height" Value="{DynamicResource IconSize}" />
+            <Setter Property="Stroke" Value="{DynamicResource LucideStroke}" />
+            <Setter Property="StrokeWidth" Value="{DynamicResource IconStrokeWidth}" />
+            <Setter Property="LineCap" Value="{Binding $parent[views:LucidePage].((viewModels:LucidePageViewModel)DataContext).SettingPanel.Stroke.Cap}" />
+            <Setter Property="LineJoin" Value="{Binding $parent[views:LucidePage].((viewModels:LucidePageViewModel)DataContext).SettingPanel.Stroke.Join}" />
+        </Style>
         <Style Selector="Button#FavoriteButton semiicon|Star, Button#FavoriteButton semiicon|StarStroked">
             <Setter Property="Primary" Value="{DynamicResource SemiYellow5}" />
         </Style>

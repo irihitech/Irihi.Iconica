@@ -12,6 +12,7 @@ Avalonia icon libraries that ship popular open-source icon sets as **native, run
 | [Irihi.Iconica.Semi](src/Irihi.Iconica.Semi) | MIT | 500+ | [Semi Design Icons](https://github.com/DouyinFE/semi-design) |
 | [Irihi.Iconica.Semi.Lab](src/Irihi.Iconica.Semi.Lab) | MIT | 84 | [Semi Design Icons Lab](https://github.com/DouyinFE/semi-design) |
 | [Irihi.Iconica.TDesign](src/Irihi.Iconica.TDesign) | MIT | 2,300+ | [Tencent TDesign Icons](https://github.com/Tencent/tdesign-icons) |
+| [Irihi.Iconica.Lucide](src/Irihi.Iconica.Lucide) | ISC / MIT | 2,200+ | [Lucide](https://github.com/lucide-icons/lucide) |
 
 ## Why this library?
 
@@ -32,6 +33,7 @@ dotnet add package Irihi.Iconica.IconPark   # IconPark icons
 dotnet add package Irihi.Iconica.Semi       # Semi Design icons (theme-aware)
 dotnet add package Irihi.Iconica.Semi.Lab   # Semi Design lab icons (colorful, fixed palette)
 dotnet add package Irihi.Iconica.TDesign    # TDesign icons
+dotnet add package Irihi.Iconica.Lucide     # Lucide
 ```
 
 ### Usage (XAML)
@@ -41,6 +43,7 @@ dotnet add package Irihi.Iconica.TDesign    # TDesign icons
         xmlns:iconpark="https://irihi.tech/iconica/iconpark"
         xmlns:semiicon="https://irihi.tech/iconica/semi"
         xmlns:semilabicon="https://irihi.tech/iconica/semi/lab"
+        xmlns:lucide="https://irihi.tech/iconica/lucide"
         xmlns:tdicon="https://irihi.tech/iconica/tdesign">
     <StackPanel>
         <!-- IconPark: basic icon -->
@@ -63,6 +66,9 @@ dotnet add package Irihi.Iconica.TDesign    # TDesign icons
         <!-- Semi lab icons keep their designed multi-color palette -->
         <semilabicon:Anchor />
 
+        <!-- Lucide -->
+        <lucide:Search StrokeWidth="2" />
+
         <!-- TDesign icons -->
         <tdicon:AddCircle />
         <tdicon:AddCircleFilled />
@@ -75,6 +81,7 @@ For per-package details, see the package READMEs:
 - [Irihi.Iconica.IconPark/README.md](src/Irihi.Iconica.IconPark/README.md)
 - [Irihi.Iconica.Semi/README.md](src/Irihi.Iconica.Semi/README.md)
 - [Irihi.Iconica.Semi.Lab/README.md](src/Irihi.Iconica.Semi.Lab/README.md)
+- [Irihi.Iconica.Lucide/README.md](src/Irihi.Iconica.Lucide/README.md)
 - [Irihi.Iconica.TDesign/README.md](src/Irihi.Iconica.TDesign/README.md)
 
 ## Repository layout
@@ -85,6 +92,7 @@ src/
 ├── Irihi.Iconica.IconPark/        # IconPark package
 ├── Irihi.Iconica.Semi/            # Semi package (main icons)
 ├── Irihi.Iconica.Semi.Lab/        # Semi lab package (colorful icons)
+├── Irihi.Iconica.Lucide/          # Lucide
 └── Irihi.Iconica.TDesign/         # TDesign package
 tools/
 ├── IconGenerator.Shared/          # Shared generator library
