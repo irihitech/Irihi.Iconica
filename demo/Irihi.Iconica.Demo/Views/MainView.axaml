@@ -2,6 +2,7 @@
     x:Class="Irihi.Iconica.Demo.Views.MainView"
     xmlns="https://github.com/avaloniaui"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:semi="https://irihi.tech/semi"
     xmlns:loc="using:Irihi.Iconica.Demo.Localization"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
@@ -25,9 +26,9 @@
                 <Panel Width="18" Height="18">
                     <Image Source="{DynamicResource LucideBrandLogo}" IsVisible="{Binding IsLucide}" Width="18" Height="18" />
                     <Image Source="{Binding Logo}" IsVisible="{Binding HasLogo}" Width="18" Height="18" />
-                    <icons:Star Primary="{DynamicResource SemiYellow5}" IsVisible="{Binding IsFavorites}" Width="17" Height="17" />
+                    <icons:Star Primary="{DynamicResource {x:Static semi:PaletteKeys.Yellow5}}" IsVisible="{Binding IsFavorites}" Width="17" Height="17" />
                     <icons:SemiLogo IsVisible="{Binding IsSemi}" Width="18" Height="18"
-                                    Primary="{DynamicResource SemiColorText0}" />
+                                    Primary="{DynamicResource {x:Static semi:PaletteKeys.ColorText0}}" />
                 </Panel>
             </DataTemplate>
             <DataTemplate x:Key="LibraryTemplate" x:DataType="views:LibraryOption">
@@ -48,7 +49,7 @@
             <ResourceDictionary.ThemeDictionaries>
                 <ResourceDictionary x:Key="Light">
                     <Bitmap x:Key="LucideBrandLogo">/Assets/Brands/Lucide.png</Bitmap>
-                    <StaticResource x:Key="GalleryBackdrop" ResourceKey="SemiColorFill0" />
+                    <StaticResource x:Key="GalleryBackdrop" ResourceKey="{x:Static semi:PaletteKeys.ColorFill0}" />
                 </ResourceDictionary>
                 <ResourceDictionary x:Key="Dark">
                     <Bitmap x:Key="LucideBrandLogo">/Assets/Brands/Lucide-dark.png</Bitmap>
@@ -68,10 +69,10 @@
         </Style>
         <Style Selector="Border.tile:pointerover">
             <Setter Property="BoxShadow" Value="{DynamicResource BorderCardBoxShadow}" />
-            <Setter Property="Background" Value="{DynamicResource SemiColorFill0}" />
+            <Setter Property="Background" Value="{DynamicResource {x:Static semi:PaletteKeys.ColorFill0}}" />
         </Style>
         <Style Selector="Border.tile.selected, ListBox.favorites ListBoxItem:selected Border.tile">
-            <Setter Property="Background" Value="{DynamicResource SemiColorPrimaryLight}" />
+            <Setter Property="Background" Value="{DynamicResource {x:Static semi:PaletteKeys.ColorPrimaryLight}}" />
         </Style>
         <Style Selector="ColorPicker.swatch">
             <Setter Property="Theme" Value="{DynamicResource SimpleColorPicker}" />
@@ -87,7 +88,7 @@
             <Setter Property="IsVisible" Value="False" />
         </Style>
         <Style Selector="Border.buttonGroup">
-            <Setter Property="Background" Value="{DynamicResource SemiColorFill0}" />
+            <Setter Property="Background" Value="{DynamicResource {x:Static semi:PaletteKeys.ColorFill0}}" />
             <Setter Property="CornerRadius" Value="7" />
             <Setter Property="Padding" Value="3" />
         </Style>

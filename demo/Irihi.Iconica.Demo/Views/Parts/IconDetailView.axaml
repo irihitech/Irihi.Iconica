@@ -2,6 +2,7 @@
     x:Class="Irihi.Iconica.Demo.Views.IconDetailView"
     xmlns="https://github.com/avaloniaui"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:semi="https://irihi.tech/semi"
     xmlns:loc="using:Irihi.Iconica.Demo.Localization"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:views="using:Irihi.Iconica.Demo.Views"
@@ -30,13 +31,13 @@
             <Setter Property="LineJoin" Value="{Binding $parent[views:LucidePage].((viewModels:LucidePageViewModel)DataContext).SettingPanel.Stroke.Join}" />
         </Style>
         <Style Selector="Button#FavoriteButton semiicon|Star, Button#FavoriteButton semiicon|StarStroked">
-            <Setter Property="Primary" Value="{DynamicResource SemiYellow5}" />
+            <Setter Property="Primary" Value="{DynamicResource {x:Static semi:PaletteKeys.Yellow5}}" />
         </Style>
         <Style Selector="Button#FavoriteButton:pointerover semiicon|Star, Button#FavoriteButton:pointerover semiicon|StarStroked">
-            <Setter Property="Primary" Value="{DynamicResource SemiYellow6}" />
+            <Setter Property="Primary" Value="{DynamicResource {x:Static semi:PaletteKeys.Yellow6}}" />
         </Style>
         <Style Selector="Button#FavoriteButton:pressed semiicon|Star, Button#FavoriteButton:pressed semiicon|StarStroked">
-            <Setter Property="Primary" Value="{DynamicResource SemiYellow7}" />
+            <Setter Property="Primary" Value="{DynamicResource {x:Static semi:PaletteKeys.Yellow7}}" />
         </Style>
         <Style Selector="ContentControl.preview :is(iconpark|IconParkBase)">
             <Setter Property="Width" Value="{DynamicResource IconSize}" />

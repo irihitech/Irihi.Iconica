@@ -2,6 +2,7 @@
     x:Class="Irihi.Iconica.Demo.Views.IconBriefView"
     xmlns="https://github.com/avaloniaui"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:semi="https://irihi.tech/semi"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:dataTemplates="clr-namespace:Irihi.Iconica.Demo.DataTemplates"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
@@ -20,7 +21,7 @@
                     <TextBlock Classes="className" Classes.duplicate="{Binding !HasSecondaryTitle}" FontSize="12" Text="{Binding ClassName}" TextTrimming="CharacterEllipsis" />
                 </StackPanel>
             </DockPanel>
-            <icons:Star Width="13" Height="13" Margin="5" Primary="{DynamicResource SemiYellow5}"
+            <icons:Star Width="13" Height="13" Margin="5" Primary="{DynamicResource {x:Static semi:PaletteKeys.Yellow5}}"
                         IsVisible="{Binding IsFavorite}" HorizontalAlignment="Right" VerticalAlignment="Top"
                         IsHitTestVisible="False" />
         </Panel>
