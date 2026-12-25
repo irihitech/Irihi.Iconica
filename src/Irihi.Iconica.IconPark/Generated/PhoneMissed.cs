@@ -30,6 +30,7 @@ public class PhoneMissed: IconParkBase
             InheritStrokeWidth = false,
             InheritStrokeCap = false,
             InheritStrokeJoin = false,
+            Opacity = 0.01,
         },
         new PathDrawingElement()
         {

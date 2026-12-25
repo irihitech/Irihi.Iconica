@@ -7,6 +7,8 @@ public abstract class DrawingElement
     public bool InheritStrokeWidth { get; set; }
     public bool InheritStrokeCap { get; set; }
     public bool InheritStrokeJoin { get; set; }
+    public double? Opacity { get; set; }
+    public string? Clip { get; set; }
     public string? Transform { get; set; }
 }
 

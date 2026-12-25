@@ -63,7 +63,7 @@ public abstract class IconParkBase : Avalonia.Controls.Control
         LineCapProperty.Changed.AddClassHandler<IconParkBase, PenLineCap>((icon, e) => icon.InvalidateLineCap(e));
         LineJoinProperty.Changed.AddClassHandler<IconParkBase, PenLineJoin>((icon, e) =>
             icon.InvalidateLineJoin(e));
-        AffectsRender<IconParkBase>(ModeProperty);
+        AffectsRender<IconParkBase>(ModeProperty, BackgroundProperty);
     }
 
     protected IconParkBase()
@@ -258,7 +258,7 @@ public abstract class IconParkBase : Avalonia.Controls.Control
     public override void Render(DrawingContext context)
     {
         base.Render(context);
-        context.FillRectangle(Background ?? Brushes.Transparent, Bounds);
+        context.FillRectangle(Background ?? Brushes.Transparent, new Rect(Bounds.Size));
         if (DrawingData == null) return;
         var mode = Mode;
         var scale = new Vector(Bounds.Width / 48.0, Bounds.Height / 48.0);

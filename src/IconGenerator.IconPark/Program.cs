@@ -1,8 +1,12 @@
-﻿using System.Text;
+﻿using System.Globalization;
+using System.Text;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 using System.Xml;
 using IconGenerator.IconPark;
+
+// Emit C# numeric literals independently of the host locale.
+CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
 
 // Repository root: explicit --root <path> wins; otherwise infer from build output location
 // (src/IconGenerator.IconPark/bin/{Config}/{TFM} -> 5 levels up).
@@ -18,7 +22,8 @@ var stagedPath = output.StageDirectory(sourceTargetPath);
 
 var iconsInfoFile = Path.Combine(rootPath, "external", "iconpark", "packages", "react", "icons.json");
 var iconsInfoFileContent = File.ReadAllText(iconsInfoFile);
-var infoList = JsonSerializer.Deserialize<IconInfo[]>(iconsInfoFileContent);
+var infoList = JsonSerializer.Deserialize<IconInfo[]>(iconsInfoFileContent)
+    ?? throw new InvalidDataException($"Invalid metadata: {iconsInfoFile}");
 
 static string GenerateDocument(string name, List<DrawingElement> drawingElements)
 {
@@ -50,7 +55,6 @@ static string GenerateDocument(string name, List<DrawingElement> drawingElements
             sb.AppendLine($"                \"{pathData.Data}\"),");
             if (!string.IsNullOrWhiteSpace(pathData.Transform))
                 sb.AppendLine($"            Transform = {CreateMatrix(pathData.Transform)},");
-            sb.AppendLine("        },");
         }
         else if (element is EllipseDrawingElement ellipseData)
         {
@@ -67,7 +71,6 @@ static string GenerateDocument(string name, List<DrawingElement> drawingElements
             sb.AppendLine($"            InheritStrokeJoin = {ellipseData.InheritStrokeJoin.ToString().ToLower()},");
             if (!string.IsNullOrWhiteSpace(ellipseData.Transform))
                 sb.AppendLine($"            Transform = {CreateMatrix(ellipseData.Transform)},");
-            sb.AppendLine("        },");
         }
         else if (element is LineDrawingElement lineData)
         {
@@ -84,7 +87,6 @@ static string GenerateDocument(string name, List<DrawingElement> drawingElements
             sb.AppendLine($"            InheritStrokeJoin = {lineData.InheritStrokeJoin.ToString().ToLower()},");
             if (!string.IsNullOrWhiteSpace(lineData.Transform))
                 sb.AppendLine($"            Transform = {CreateMatrix(lineData.Transform)},");
-            sb.AppendLine("        },");
         }
         else if (element is RectDrawingElement rectData)
         {
@@ -103,8 +105,11 @@ static string GenerateDocument(string name, List<DrawingElement> drawingElements
             sb.AppendLine($"            InheritStrokeJoin = {rectData.InheritStrokeJoin.ToString().ToLower()},");
             if (!string.IsNullOrWhiteSpace(rectData.Transform))
                 sb.AppendLine($"            Transform = {CreateMatrix(rectData.Transform)},");
-            sb.AppendLine("        },");
         }
+
+        if (element.Opacity != null) sb.AppendLine($"            Opacity = {element.Opacity},");
+        if (element.Clip != null) sb.AppendLine($"            Clip = {element.Clip},");
+        sb.AppendLine("        },");
     }
 
     sb.AppendLine("    ];");
@@ -116,10 +121,8 @@ static string GenerateDocument(string name, List<DrawingElement> drawingElements
 }
 
 var failures = new List<(string File, string Error)>();
-var index = 0;
 foreach (var fileName in fileNames)
 {
-    index++;
     try
     {
         var className = Path.GetFileNameWithoutExtension(fileName);
@@ -127,7 +130,7 @@ foreach (var fileName in fileNames)
         var match = Regex.Matches(fileContent, @"<svg\b[^>]*>([\s\S]*?)<\/svg>");
         var iconNameMatches = Regex.Matches(fileContent, @"export\s+default\s+IconWrapper\(\s*'([^']+)',");
         var lowercaseIconName = iconNameMatches.First().Groups[1].Value;
-        var info = infoList!.First(a => a.Name == lowercaseIconName);
+        var info = infoList.First(a => a.Name == lowercaseIconName);
         info.ClassName = className;
         var xmlDoc = new XmlDocument();
         var value = match.First().Value;
@@ -136,16 +139,9 @@ foreach (var fileName in fileNames)
         value = value.Replace("{", "\"{");
         value = value.Replace("}", "}\"");
         xmlDoc.LoadXml(value);
-        // Find all <path> elements
-        var nodes = xmlDoc.SelectNodes(
-            "svg/path | g/path | svg/circle | g/circle | svg/ellipse | g/ellipse | svg/rect | g/rect | svg/line | g/line");
-        if (nodes?.Count is null or 0) continue;
-
         var list = new List<DrawingElement>();
-
-        foreach (var node in nodes)
+        foreach (var (xmlElement, clip) in Shapes(xmlDoc.DocumentElement!))
         {
-            var xmlElement = (XmlElement)node;
             if (xmlElement.Name == "path")
             {
                 var d = xmlElement.GetAttribute("d");
@@ -190,10 +186,10 @@ foreach (var fileName in fileNames)
 
                 var ellipseData = new EllipseDrawingElement
                 {
-                    X = cx.Length > 0 ? double.Parse(cx) : 0,
-                    Y = cy.Length > 0 ? double.Parse(cy) : 0,
-                    RadiusX = r.Length > 0 ? double.Parse(r) : 0,
-                    RadiusY = r.Length > 0 ? double.Parse(r) : 0,
+                    X = cx.Length > 0 ? double.Parse(cx, CultureInfo.InvariantCulture) : 0,
+                    Y = cy.Length > 0 ? double.Parse(cy, CultureInfo.InvariantCulture) : 0,
+                    RadiusX = r.Length > 0 ? double.Parse(r, CultureInfo.InvariantCulture) : 0,
+                    RadiusY = r.Length > 0 ? double.Parse(r, CultureInfo.InvariantCulture) : 0,
                     FillIndex = fillIndex,
                     StrokeIndex = strokeIndex,
                     InheritStrokeWidth = inheritStrokeWidth,
@@ -222,10 +218,10 @@ foreach (var fileName in fileNames)
 
                 var ellipseData = new EllipseDrawingElement
                 {
-                    X = cx.Length > 0 ? double.Parse(cx) : 0,
-                    Y = cy.Length > 0 ? double.Parse(cy) : 0,
-                    RadiusX = rx.Length > 0 ? double.Parse(rx) : 0,
-                    RadiusY = ry.Length > 0 ? double.Parse(ry) : 0,
+                    X = cx.Length > 0 ? double.Parse(cx, CultureInfo.InvariantCulture) : 0,
+                    Y = cy.Length > 0 ? double.Parse(cy, CultureInfo.InvariantCulture) : 0,
+                    RadiusX = rx.Length > 0 ? double.Parse(rx, CultureInfo.InvariantCulture) : 0,
+                    RadiusY = ry.Length > 0 ? double.Parse(ry, CultureInfo.InvariantCulture) : 0,
                     FillIndex = fillIndex,
                     StrokeIndex = strokeIndex,
                     InheritStrokeWidth = inheritStrokeWidth,
@@ -256,12 +252,12 @@ foreach (var fileName in fileNames)
 
                 var rectData = new RectDrawingElement
                 {
-                    X = x.Length > 0 ? double.Parse(x) : 0,
-                    Y = y.Length > 0 ? double.Parse(y) : 0,
-                    Width = width.Length > 0 ? double.Parse(width) : 0,
-                    Height = height.Length > 0 ? double.Parse(height) : 0,
-                    Rx = rx.Length > 0 ? double.Parse(rx) : null,
-                    Ry = ry.Length > 0 ? double.Parse(ry) : null,
+                    X = x.Length > 0 ? double.Parse(x, CultureInfo.InvariantCulture) : 0,
+                    Y = y.Length > 0 ? double.Parse(y, CultureInfo.InvariantCulture) : 0,
+                    Width = width.Length > 0 ? double.Parse(width, CultureInfo.InvariantCulture) : 0,
+                    Height = height.Length > 0 ? double.Parse(height, CultureInfo.InvariantCulture) : 0,
+                    Rx = rx.Length > 0 ? double.Parse(rx, CultureInfo.InvariantCulture) : null,
+                    Ry = ry.Length > 0 ? double.Parse(ry, CultureInfo.InvariantCulture) : null,
                     FillIndex = fillIndex,
                     StrokeIndex = strokeIndex,
                     InheritStrokeWidth = inheritStrokeWidth,
@@ -290,10 +286,10 @@ foreach (var fileName in fileNames)
 
                 var lineData = new LineDrawingElement
                 {
-                    X1 = x1.Length > 0 ? double.Parse(x1) : 0,
-                    Y1 = y1.Length > 0 ? double.Parse(y1) : 0,
-                    X2 = x2.Length > 0 ? double.Parse(x2) : 0,
-                    Y2 = y2.Length > 0 ? double.Parse(y2) : 0,
+                    X1 = x1.Length > 0 ? double.Parse(x1, CultureInfo.InvariantCulture) : 0,
+                    Y1 = y1.Length > 0 ? double.Parse(y1, CultureInfo.InvariantCulture) : 0,
+                    X2 = x2.Length > 0 ? double.Parse(x2, CultureInfo.InvariantCulture) : 0,
+                    Y2 = y2.Length > 0 ? double.Parse(y2, CultureInfo.InvariantCulture) : 0,
                     FillIndex = fillIndex,
                     StrokeIndex = strokeIndex,
                     InheritStrokeWidth = inheritStrokeWidth,
@@ -303,7 +299,11 @@ foreach (var fileName in fileNames)
                 };
                 list.Add(lineData);
             }
+            list[^1].Clip = clip;
+            if (xmlElement.HasAttribute("opacity"))
+                list[^1].Opacity = double.Parse(xmlElement.GetAttribute("opacity"), CultureInfo.InvariantCulture);
         }
+        if (list.Count == 0) throw new InvalidDataException("No drawable shapes.");
 
         var sourceCode = GenerateDocument(className, list);
 
@@ -406,9 +406,9 @@ static string? CreateMatrix(string? transformString)
         if (values.Length == 1)
             return
                 $"Matrix.CreateRotation({values[0]})";
-        var angle = double.Parse(values[0]);
-        var x = double.Parse(values[1]);
-        var y = double.Parse(values[2]);
+        var angle = double.Parse(values[0], CultureInfo.InvariantCulture);
+        var x = double.Parse(values[1], CultureInfo.InvariantCulture);
+        var y = double.Parse(values[2], CultureInfo.InvariantCulture);
 
         var radians = angle * (Math.PI / 180.0);
         var cos = Math.Cos(radians);
@@ -418,4 +418,37 @@ static string? CreateMatrix(string? transformString)
     }
 
     return null;
+}
+
+static IEnumerable<(XmlElement Shape, string? Clip)> Shapes(XmlElement parent, string? clip = null)
+{
+    foreach (var child in parent.ChildNodes.OfType<XmlElement>())
+    {
+        if (child.Name is "path" or "circle" or "ellipse" or "rect" or "line")
+            yield return (child, clip);
+        else if (child.Name == "g")
+        {
+            if (child.HasAttribute("transform")) throw new InvalidDataException("Unsupported group transform.");
+            var reference = child.GetAttribute("clipPath") + child.GetAttribute("mask");
+            var groupClip = clip;
+            if (reference.Length > 0)
+            {
+                if (clip != null) throw new InvalidDataException("Unsupported nested clip.");
+                // IconPark uses a single rectangle or path for its clips and alpha masks.
+                var definition = parent.OwnerDocument!.DocumentElement!.SelectNodes("./defs/clipPath | ./mask")!.OfType<XmlElement>()
+                    .Single(e => reference.Contains(e.GetAttribute("id").Trim('{', '}'), StringComparison.Ordinal));
+                var shape = definition.ChildNodes.OfType<XmlElement>().Single();
+                groupClip = shape.Name switch
+                {
+                    "rect" => $"new RectangleGeometry(new Rect({Coordinate(shape, "x")}, {Coordinate(shape, "y")}, {Coordinate(shape, "width")}, {Coordinate(shape, "height")}))",
+                    "path" => $"StreamGeometry.Parse(\"{shape.GetAttribute("d")}\")",
+                    _ => throw new InvalidDataException("Unsupported clip geometry.")
+                };
+            }
+            foreach (var shape in Shapes(child, groupClip)) yield return shape;
+        }
+    }
+
+    static double Coordinate(XmlElement element, string name) =>
+        element.HasAttribute(name) ? double.Parse(element.GetAttribute(name), CultureInfo.InvariantCulture) : 0;
 }

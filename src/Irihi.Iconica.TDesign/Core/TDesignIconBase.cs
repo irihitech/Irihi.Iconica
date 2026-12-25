@@ -58,7 +58,7 @@ public abstract class TDesignIconBase : Control
         StrokeWidthProperty.Changed.AddClassHandler<TDesignIconBase, double>((icon, e) => icon.InvalidateStrokeWidth(e));
         LineCapProperty.Changed.AddClassHandler<TDesignIconBase, PenLineCap>((icon, e) => icon.InvalidateLineCap(e));
         LineJoinProperty.Changed.AddClassHandler<TDesignIconBase, PenLineJoin>((icon, e) => icon.InvalidateLineJoin(e));
-        AffectsRender<TDesignIconBase>(ModeProperty);
+        AffectsRender<TDesignIconBase>(ModeProperty, BackgroundProperty);
     }
 
     protected TDesignIconBase()
@@ -241,7 +241,7 @@ public abstract class TDesignIconBase : Control
     public override void Render(DrawingContext context)
     {
         base.Render(context);
-        context.FillRectangle(Background ?? Brushes.Transparent, Bounds);
+        context.FillRectangle(Background ?? Brushes.Transparent, new Rect(Bounds.Size));
         if (DrawingData == null) return;
         var mode = Mode;
         Matrix.CreateRotation(1);

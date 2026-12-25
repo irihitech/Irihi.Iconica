@@ -20,6 +20,27 @@ public class VolumeMute: IconParkBase
             InheritStrokeWidth = false,
             InheritStrokeCap = false,
             InheritStrokeJoin = false,
+            Opacity = 0.01,
+        },
+        new PathDrawingElement()
+        {
+            StrokeIndex = 0,
+            InheritStrokeWidth = true,
+            InheritStrokeCap = true,
+            InheritStrokeJoin = true,
+            Data = StreamGeometry.Parse(
+                "M40.7348 20.2858L32.2495 28.7711"),
+            Clip = new RectangleGeometry(new Rect(30, 18, 13, 13)),
+        },
+        new PathDrawingElement()
+        {
+            StrokeIndex = 0,
+            InheritStrokeWidth = true,
+            InheritStrokeCap = true,
+            InheritStrokeJoin = true,
+            Data = StreamGeometry.Parse(
+                "M32.2496 20.2858L40.7349 28.7711"),
+            Clip = new RectangleGeometry(new Rect(30, 18, 13, 13)),
         },
         new PathDrawingElement()
         {
