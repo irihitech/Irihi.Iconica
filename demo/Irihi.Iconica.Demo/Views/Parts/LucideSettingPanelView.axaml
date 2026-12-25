@@ -25,9 +25,9 @@
         <StackPanel Spacing="6">
             <TextBlock Text="描边宽度" />
             <Grid ColumnDefinitions="*,76" ColumnSpacing="14">
-                <Slider Minimum="0.5" Maximum="6" TickFrequency="0.5" IsSnapToTickEnabled="True"
+                <Slider Minimum="0.5" Maximum="3" TickFrequency="0.5" SmallChange="0.5" LargeChange="0.5" IsSnapToTickEnabled="True"
                         Value="{Binding StrokeWidth, Mode=TwoWay}" />
-                <u:NumericDoubleUpDown Grid.Column="1" Minimum="0.5" Maximum="6" Step="0.5"
+                <u:NumericDoubleUpDown Grid.Column="1" Minimum="0.5" Maximum="3" Step="0.5" FormatString="0.#"
                                        Value="{Binding StrokeWidth, Mode=TwoWay}" />
             </Grid>
         </StackPanel>

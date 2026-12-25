@@ -5,6 +5,7 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:u="https://irihi.tech/ursa"
+    xmlns:semiicon="https://irihi.tech/iconica/semi"
     xmlns:views="clr-namespace:Irihi.Iconica.Demo.Views"
     xmlns:vm="clr-namespace:Irihi.Iconica.Demo.ViewModels"
     Title="ICONICA"
@@ -15,6 +16,17 @@
     x:DataType="vm:MainWindowViewModel"
     Icon="{DynamicResource DemoAppIcon}"
     mc:Ignorable="d">
+    <u:UrsaWindow.Styles>
+        <Style Selector="ToggleButton#PinButton semiicon|PinOff">
+            <Setter Property="IsVisible" Value="False" />
+        </Style>
+        <Style Selector="ToggleButton#PinButton:checked semiicon|Pin">
+            <Setter Property="IsVisible" Value="False" />
+        </Style>
+        <Style Selector="ToggleButton#PinButton:checked semiicon|PinOff">
+            <Setter Property="IsVisible" Value="True" />
+        </Style>
+    </u:UrsaWindow.Styles>
     <u:UrsaWindow.LeftContent>
         <StackPanel Orientation="Horizontal" Margin="12,0,0,0" Spacing="8"
                     VerticalAlignment="Center" IsHitTestVisible="False">
@@ -25,7 +37,21 @@
         </StackPanel>
     </u:UrsaWindow.LeftContent>
     <u:UrsaWindow.RightContent>
-        <u:ThemeToggleButton IsThreeState="True" />
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+            <ToggleButton Name="PinButton" Theme="{DynamicResource SquareButton}"
+                          IsChecked="{Binding $parent[views:MainWindow].Topmost, Mode=TwoWay}"
+                          ToolTip.Tip="窗口置顶" AutomationProperties.Name="窗口置顶">
+                <Panel>
+                    <semiicon:Pin Width="19" Height="19" />
+                    <semiicon:PinOff Width="19" Height="19" />
+                </Panel>
+            </ToggleButton>
+            <HyperlinkButton Theme="{DynamicResource SquareButton}" NavigateUri="https://github.com/irihitech/Irihi.Iconica"
+                             ToolTip.Tip="GitHub" AutomationProperties.Name="GitHub">
+                <semiicon:GithubLogo Width="19" Height="19" />
+            </HyperlinkButton>
+            <u:ThemeToggleButton IsThreeState="True" />
+        </StackPanel>
     </u:UrsaWindow.RightContent>
     <views:MainView />
 </u:UrsaWindow>

@@ -17,7 +17,7 @@
     x:DataType="viewModels:IIconDetail"
     mc:Ignorable="d">
     <UserControl.Styles>
-        <Style Selector=":is(lucide|LucideIconBase)">
+        <Style Selector="ContentControl.preview :is(lucide|LucideIconBase)">
             <Setter Property="Width" Value="{DynamicResource IconSize}" />
             <Setter Property="Height" Value="{DynamicResource IconSize}" />
             <Setter Property="Stroke" Value="{DynamicResource LucideStroke}" />
@@ -34,7 +34,7 @@
         <Style Selector="Button#FavoriteButton:pressed semiicon|Star, Button#FavoriteButton:pressed semiicon|StarStroked">
             <Setter Property="Primary" Value="{DynamicResource SemiYellow7}" />
         </Style>
-        <Style Selector=":is(iconpark|IconParkBase)">
+        <Style Selector="ContentControl.preview :is(iconpark|IconParkBase)">
             <Setter Property="Width" Value="{DynamicResource IconSize}" />
             <Setter Property="Height" Value="{DynamicResource IconSize}" />
             <Setter Property="Mode" Value="{DynamicResource IconMode}" />
@@ -45,7 +45,7 @@
             <Setter Property="InnerStroke" Value="{DynamicResource InnerStrokeColor}" />
             <Setter Property="FallbackBrush" Value="{DynamicResource FallbackColor}" />
         </Style>
-        <Style Selector=":is(tdicon|TDesignIconBase)">
+        <Style Selector="ContentControl.preview :is(tdicon|TDesignIconBase)">
             <Setter Property="Width" Value="{DynamicResource IconSize}" />
             <Setter Property="Height" Value="{DynamicResource IconSize}" />
             <Setter Property="Mode" Value="{DynamicResource TDesignMode}" />
@@ -61,7 +61,7 @@
             <Setter Property="Primary" Value="{DynamicResource PrimaryColor}" />
             <Setter Property="Secondary" Value="{DynamicResource SecondaryColor}" />
         </Style>
-        <Style Selector=":is(semilabicon|SemiLabIconBase)">
+        <Style Selector="ContentControl.preview :is(semilabicon|SemiLabIconBase)">
             <Setter Property="Width" Value="{DynamicResource IconSize}" />
             <Setter Property="Height" Value="{DynamicResource IconSize}" />
         </Style>
@@ -93,7 +93,7 @@
                     <ContentControl Content="{Binding}" ContentTemplate="{dataTemplates:IconDataTemplate}" />
                 </DataTemplate>
                 <DataTemplate DataType="viewModels:FavoritePreview">
-                    <views:FavoriteGlyph Preview="{Binding}" />
+                    <views:FavoriteGlyph Preview="{Binding}" UseConfiguredSize="True" />
                 </DataTemplate>
             </ContentControl.DataTemplates>
         </ContentControl>

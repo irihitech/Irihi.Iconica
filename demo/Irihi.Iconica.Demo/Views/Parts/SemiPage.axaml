@@ -24,7 +24,11 @@
             <x:Double x:Key="IconSize">24</x:Double>
         </ResourceDictionary>
     </UserControl.Resources>
-    <Grid ColumnDefinitions="*,356" ColumnSpacing="8">
+    <Grid ColumnSpacing="8">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="3*" />
+            <ColumnDefinition Width="2*" MaxWidth="356" />
+        </Grid.ColumnDefinitions>
         <views:IconViewer DataContext="{Binding Viewer}" />
         <Grid Grid.Column="1" RowDefinitions="Auto,*">
             <Border Theme="{DynamicResource CardBorder}" Margin="0,0,0,8" Padding="18"

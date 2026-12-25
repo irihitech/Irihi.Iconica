@@ -3,6 +3,7 @@
             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
             xmlns:u="https://irihi.tech/ursa"
+            xmlns:semiicon="https://irihi.tech/iconica/semi"
             xmlns:views="clr-namespace:Irihi.Iconica.Demo.Views"
             xmlns:vm="clr-namespace:Irihi.Iconica.Demo.ViewModels"
             mc:Ignorable="d" d:DesignWidth="800"
@@ -19,7 +20,13 @@
         </StackPanel>
     </u:UrsaView.LeftContent>
     <u:UrsaView.RightContent>
-        <u:ThemeToggleButton IsThreeState="True" />
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+            <HyperlinkButton Theme="{DynamicResource SquareButton}" NavigateUri="https://github.com/irihitech/Irihi.Iconica"
+                             ToolTip.Tip="GitHub" AutomationProperties.Name="GitHub">
+                <semiicon:GithubLogo Width="19" Height="19" />
+            </HyperlinkButton>
+            <u:ThemeToggleButton IsThreeState="True" />
+        </StackPanel>
     </u:UrsaView.RightContent>
     <views:MainView />
 </u:UrsaView>

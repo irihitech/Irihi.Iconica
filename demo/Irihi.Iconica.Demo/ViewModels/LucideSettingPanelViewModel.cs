@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using Avalonia.Media;
 using Avalonia.Styling;
@@ -25,14 +26,27 @@ public partial class LucideSettingPanelViewModel : ObservableObject, IExportSett
     }
 
     [ObservableProperty] public partial double Size { get; set; } = 24;
-    [ObservableProperty] public partial double StrokeWidth { get; set; } = 2;
+    private double _strokeWidth = 2;
+    public double StrokeWidth
+    {
+        get => _strokeWidth;
+        set
+        {
+            if (!double.IsFinite(value)) return;
+            var normalized = Math.Round(Math.Clamp(value, 0.5, 3) * 2, MidpointRounding.AwayFromZero) / 2;
+            if (SetProperty(ref _strokeWidth, normalized))
+                OnStrokeWidthChanged(normalized);
+            else if (value != normalized)
+                OnPropertyChanged();
+        }
+    }
     [ObservableProperty] public partial Color? StrokeColor { get; set; } = Colors.Black;
     public StrokeOptions Stroke { get; } = new();
 
     partial void OnSizeChanged(double value) =>
         _gallery?.Send(new SizeResourceChangeMessage(value), MessengerChannels.Lucide);
 
-    partial void OnStrokeWidthChanged(double value) =>
+    private void OnStrokeWidthChanged(double value) =>
         _gallery?.Send(new StrokeWidthResourceChangeMessage(value), MessengerChannels.Lucide);
 
     partial void OnStrokeColorChanged(Color? value)

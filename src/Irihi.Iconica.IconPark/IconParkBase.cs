@@ -1,4 +1,5 @@
 using Avalonia;
+using Avalonia.Controls.Documents;
 using Avalonia.Media;
 
 namespace Irihi.Iconica.IconPark;
@@ -6,8 +7,7 @@ namespace Irihi.Iconica.IconPark;
 public abstract class IconParkBase : Avalonia.Controls.Control
 {
     public static readonly StyledProperty<IBrush?> OuterStrokeProperty =
-        AvaloniaProperty.Register<IconParkBase, IBrush?>(
-            nameof(OuterStroke), new SolidColorBrush(Color.Parse("#333")));
+        TextElement.ForegroundProperty.AddOwner<IconParkBase>();
 
     public static readonly StyledProperty<IBrush?> OuterFillProperty =
         AvaloniaProperty.Register<IconParkBase, IBrush?>(

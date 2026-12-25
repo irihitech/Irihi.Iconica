@@ -68,6 +68,15 @@ public sealed partial class FavoritesView : UserControl
 
 public sealed class FavoriteGlyph : Decorator
 {
+    public static readonly StyledProperty<bool> UseConfiguredSizeProperty =
+        AvaloniaProperty.Register<FavoriteGlyph, bool>(nameof(UseConfiguredSize));
+
+    public bool UseConfiguredSize
+    {
+        get => GetValue(UseConfiguredSizeProperty);
+        set => SetValue(UseConfiguredSizeProperty, value);
+    }
+
     public static readonly StyledProperty<FavoritePreview?> PreviewProperty =
         AvaloniaProperty.Register<FavoriteGlyph, FavoritePreview?>(nameof(Preview));
 
@@ -88,6 +97,7 @@ public sealed class FavoriteGlyph : Decorator
         }
         if (change.OldValue is not FavoritePreview old || old.Icon != preview.Icon)
             Child = preview.Icon.Creator?.Invoke();
-        if (Child != null) IconRenderer.Apply(preview.Configuration, Child);
+        if (Child != null)
+            IconRenderer.Apply(UseConfiguredSize ? preview.Configuration : preview.Configuration with { Size = 24 }, Child);
     }
 }
