@@ -2,6 +2,7 @@
     x:Class="Irihi.Iconica.Demo.Views.MainView"
     xmlns="https://github.com/avaloniaui"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:loc="using:Irihi.Iconica.Demo.Localization"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:u="https://irihi.tech/ursa"
@@ -15,10 +16,10 @@
     <UserControl.Resources>
         <ResourceDictionary>
             <MenuFlyout x:Key="IconActions" Placement="BottomEdgeAlignedRight">
-                <MenuItem Header="复制 XAML" Click="OnCopyXaml" />
-                <MenuItem Header="复制类名" Click="OnCopyClass" />
+                <MenuItem Header="{Translate {x:Static loc:LanguageManager+Keys.CopyXaml}}" Click="OnCopyXaml" />
+                <MenuItem Header="{Translate {x:Static loc:LanguageManager+Keys.CopyClass}}" Click="OnCopyClass" />
                 <Separator />
-                <MenuItem Header="复制 SVG" Click="OnCopySvg" />
+                <MenuItem Header="{Translate {x:Static loc:LanguageManager+Keys.CopySvg}}" Click="OnCopySvg" />
             </MenuFlyout>
             <DataTemplate x:Key="LibraryLogo" x:DataType="views:LibraryOption">
                 <Panel Width="18" Height="18">
@@ -32,7 +33,7 @@
             <DataTemplate x:Key="LibraryTemplate" x:DataType="views:LibraryOption">
                 <StackPanel Orientation="Horizontal" Spacing="6">
                     <ContentControl Content="{Binding}" ContentTemplate="{StaticResource LibraryLogo}" />
-                    <TextBlock Text="{Binding Name}" VerticalAlignment="Center" />
+                    <TextBlock Text="{Binding DisplayName}" VerticalAlignment="Center" />
                     <TextBlock VerticalAlignment="Center" FontSize="12" Opacity="0.8"
                                Text="{Binding $parent[views:MainView].((vm:MainWindowViewModel)DataContext).Favorites.Count}">
                         <TextBlock.IsVisible>
@@ -131,25 +132,25 @@
                              SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" SelectionMode="AlwaysSelected" />
                 </Border>
                 <ComboBox Classes="libraries" MinWidth="136" ItemsSource="{x:Static views:LibraryOption.All}" ItemTemplate="{StaticResource LibraryTemplate}"
-                          PlaceholderText="图标库" SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" />
+                          PlaceholderText="{Translate {x:Static loc:LanguageManager+Keys.IconLibrary}}" SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}" />
                 <TextBox Grid.Column="1" Name="SearchBox" IsVisible="{Binding !ShowingFavorites}" MaxWidth="640" Classes="ClearButton"
-                         Text="{Binding Viewer.SearchInput, Mode=TwoWay, Delay=150}" PlaceholderText="搜索图标、类名或关键词">
+                         Text="{Binding Viewer.SearchInput, Mode=TwoWay, Delay=150}" PlaceholderText="{Translate {x:Static loc:LanguageManager+Keys.SearchIcons}}">
                     <TextBox.InnerLeftContent>
                         <icons:Search Width="16" Height="16" />
                     </TextBox.InnerLeftContent>
                 </TextBox>
                 <TextBox Grid.Column="1" Name="FavoriteSearchBox" IsVisible="{Binding ShowingFavorites}" MaxWidth="640" Classes="ClearButton"
-                         Text="{Binding FavoriteSearch, Mode=TwoWay}" PlaceholderText="搜索收藏的图标、类名或图标库">
+                         Text="{Binding FavoriteSearch, Mode=TwoWay}" PlaceholderText="{Translate {x:Static loc:LanguageManager+Keys.SearchFavorites}}">
                     <TextBox.InnerLeftContent>
                         <icons:Search Width="16" Height="16" />
                     </TextBox.InnerLeftContent>
                 </TextBox>
                 <Border Grid.Column="2" Classes="buttonGroup">
                     <StackPanel Orientation="Horizontal" Spacing="2">
-                        <RadioButton IsChecked="{Binding ListMode, Mode=TwoWay}" ToolTip.Tip="列表" AutomationProperties.Name="列表">
+                        <RadioButton IsChecked="{Binding ListMode, Mode=TwoWay}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.List}}" AutomationProperties.Name="{Translate {x:Static loc:LanguageManager+Keys.List}}">
                             <icons:List Width="18" Height="18" />
                         </RadioButton>
-                        <RadioButton IsChecked="{Binding !ListMode, Mode=TwoWay}" ToolTip.Tip="网格" AutomationProperties.Name="网格">
+                        <RadioButton IsChecked="{Binding !ListMode, Mode=TwoWay}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.Grid}}" AutomationProperties.Name="{Translate {x:Static loc:LanguageManager+Keys.Grid}}">
                             <icons:Apps Width="18" Height="18" />
                         </RadioButton>
                     </StackPanel>

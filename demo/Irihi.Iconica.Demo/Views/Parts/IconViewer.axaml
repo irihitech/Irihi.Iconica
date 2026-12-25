@@ -50,15 +50,8 @@
         <Style Selector="TextBlock.className">
             <Setter Property="Opacity" Value="0.65" />
         </Style>
-        <Style Selector="views|IconBriefView:not(.list) TextBlock.className, TextBlock.duplicate">
+        <Style Selector="views|IconBriefView:not(.list) TextBlock.className, views|IconBriefView TextBlock.duplicate">
             <Setter Property="IsVisible" Value="False" />
-        </Style>
-        <Style Selector="views|SemiPage views|IconBriefView.list TextBlock.title">
-            <Setter Property="IsVisible" Value="False" />
-        </Style>
-        <Style Selector="views|SemiPage views|IconBriefView.list TextBlock.className">
-            <Setter Property="IsVisible" Value="True" />
-            <Setter Property="Opacity" Value="1" />
         </Style>
         <Style Selector="Border.navigation">
             <Setter Property="Margin" Value="0,0,8,0" />

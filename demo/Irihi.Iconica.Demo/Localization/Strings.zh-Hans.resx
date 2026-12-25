@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="AppDescription" xml:space="preserve">
+    <value>灵活多变的 Avalonia 自绘图标库</value>
+  </data>
+  <data name="AotCompatible" xml:space="preserve">
+    <value>AOT 兼容</value>
+  </data>
+  <data name="CopyXaml" xml:space="preserve">
+    <value>复制 XAML</value>
+  </data>
+  <data name="CopyClass" xml:space="preserve">
+    <value>复制类名</value>
+  </data>
+  <data name="CopySvg" xml:space="preserve">
+    <value>复制 SVG</value>
+  </data>
+  <data name="IconLibrary" xml:space="preserve">
+    <value>图标库</value>
+  </data>
+  <data name="SearchIcons" xml:space="preserve">
+    <value>搜索图标、类名或关键词</value>
+  </data>
+  <data name="SearchFavorites" xml:space="preserve">
+    <value>搜索收藏的图标、类名或图标库</value>
+  </data>
+  <data name="List" xml:space="preserve">
+    <value>列表</value>
+  </data>
+  <data name="Grid" xml:space="preserve">
+    <value>网格</value>
+  </data>
+  <data name="Favorite" xml:space="preserve">
+    <value>收藏</value>
+  </data>
+  <data name="MyFavorites" xml:space="preserve">
+    <value>我的收藏</value>
+  </data>
+  <data name="ToggleFavorite" xml:space="preserve">
+    <value>收藏 / 取消收藏</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="PinWindow" xml:space="preserve">
+    <value>窗口置顶</value>
+  </data>
+  <data name="NoIcons" xml:space="preserve">
+    <value>没有匹配的图标</value>
+  </data>
+  <data name="NoFavorites" xml:space="preserve">
+    <value>点击预览区的星标收藏图标</value>
+  </data>
+  <data name="NoFavoriteMatches" xml:space="preserve">
+    <value>没有匹配的收藏图标</value>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>清空</value>
+  </data>
+  <data name="IconSize" xml:space="preserve">
+    <value>图标大小</value>
+  </data>
+  <data name="StrokeWidth" xml:space="preserve">
+    <value>线条粗细</value>
+  </data>
+  <data name="StrokeThickness" xml:space="preserve">
+    <value>描边宽度</value>
+  </data>
+  <data name="IconStyle" xml:space="preserve">
+    <value>图标风格</value>
+  </data>
+  <data name="OuterStroke" xml:space="preserve">
+    <value>外部描边</value>
+  </data>
+  <data name="OuterFill" xml:space="preserve">
+    <value>外部填充</value>
+  </data>
+  <data name="InnerStroke" xml:space="preserve">
+    <value>内部描边</value>
+  </data>
+  <data name="InnerFill" xml:space="preserve">
+    <value>内部填充</value>
+  </data>
+  <data name="Stroke1" xml:space="preserve">
+    <value>描边 1</value>
+  </data>
+  <data name="Stroke2" xml:space="preserve">
+    <value>描边 2</value>
+  </data>
+  <data name="Fill1" xml:space="preserve">
+    <value>填充 1</value>
+  </data>
+  <data name="Fill2" xml:space="preserve">
+    <value>填充 2</value>
+  </data>
+  <data name="Primary" xml:space="preserve">
+    <value>主色</value>
+  </data>
+  <data name="Accent" xml:space="preserve">
+    <value>强调色</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>重置配置</value>
+  </data>
+  <data name="LineCap" xml:space="preserve">
+    <value>端点类型</value>
+  </data>
+  <data name="RoundCap" xml:space="preserve">
+    <value>圆头</value>
+  </data>
+  <data name="SquareCap" xml:space="preserve">
+    <value>方头</value>
+  </data>
+  <data name="FlatCap" xml:space="preserve">
+    <value>平头</value>
+  </data>
+  <data name="LineJoin" xml:space="preserve">
+    <value>拐点类型</value>
+  </data>
+  <data name="RoundJoin" xml:space="preserve">
+    <value>圆角</value>
+  </data>
+  <data name="MiterJoin" xml:space="preserve">
+    <value>尖角</value>
+  </data>
+  <data name="BevelJoin" xml:space="preserve">
+    <value>斜角</value>
+  </data>
+  <data name="Line" xml:space="preserve">
+    <value>线性</value>
+  </data>
+  <data name="Fill" xml:space="preserve">
+    <value>填充</value>
+  </data>
+  <data name="TwoTone" xml:space="preserve">
+    <value>双色</value>
+  </data>
+  <data name="MultiColor" xml:space="preserve">
+    <value>多色</value>
+  </data>
+  <data name="OutlineSingle" xml:space="preserve">
+    <value>单色描边</value>
+  </data>
+  <data name="OutlineDouble" xml:space="preserve">
+    <value>双色描边</value>
+  </data>
+  <data name="FilledDouble" xml:space="preserve">
+    <value>双色填充</value>
+  </data>
+  <data name="FilledMultiple" xml:space="preserve">
+    <value>多色填充</value>
+  </data>
+  <data name="Outline" xml:space="preserve">
+    <value>描边</value>
+  </data>
+  <data name="Filled" xml:space="preserve">
+    <value>填充</value>
+  </data>
+  <data name="Stroke" xml:space="preserve">
+    <value>描边</value>
+  </data>
+  <data name="SemiFill" xml:space="preserve">
+    <value>面性</value>
+  </data>
+  <data name="SemiStroke" xml:space="preserve">
+    <value>线性</value>
+  </data>
+  <data name="CopySuccess" xml:space="preserve">
+    <value>已复制 {0}</value>
+  </data>
+  <data name="ClassName" xml:space="preserve">
+    <value>类名</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>复制失败</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="LanguageMarker" xml:space="preserve">
+    <value>简体中文</value>
+  </data>
+  <data name="StrokeColor" xml:space="preserve">
+    <value>描边颜色</value>
+  </data>
+</root>

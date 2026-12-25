@@ -2,6 +2,7 @@
     x:Class="Irihi.Iconica.Demo.Views.IconParkSettingPanelView"
     xmlns="https://github.com/avaloniaui"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:loc="using:Irihi.Iconica.Demo.Localization"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:u="https://irihi.tech/ursa"
@@ -12,7 +13,7 @@
     mc:Ignorable="d">
     <StackPanel Spacing="14">
         <StackPanel Spacing="6">
-            <TextBlock Text="图标大小" />
+            <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.IconSize}}" />
             <Grid ColumnDefinitions="*,76" ColumnSpacing="14">
                 <Slider Minimum="{Binding #SizeInput.Minimum}" Maximum="{Binding #SizeInput.Maximum}"
                         TickFrequency="{Binding #SizeInput.Step}" SmallChange="{Binding #SizeInput.Step}"
@@ -24,7 +25,7 @@
         </StackPanel>
         <Separator />
         <StackPanel Spacing="6">
-            <TextBlock Text="线条粗细" />
+            <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.StrokeWidth}}" />
             <Grid ColumnDefinitions="*,76" ColumnSpacing="14">
                 <Slider Minimum="{Binding #StrokeWidthInput.Minimum}" Maximum="{Binding #StrokeWidthInput.Maximum}"
                         TickFrequency="{Binding #StrokeWidthInput.Step}" SmallChange="{Binding #StrokeWidthInput.Step}"
@@ -36,7 +37,7 @@
         </StackPanel>
         <Separator />
         <StackPanel Spacing="6">
-            <TextBlock Text="图标风格" />
+            <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.IconStyle}}" />
             <Border Classes="buttonGroup iconModes">
                 <ListBox AutoScrollToSelectedItem="False"
                          ItemsSource="{Binding Modes}" SelectedItem="{Binding SelectedMode, Mode=TwoWay}" SelectionMode="AlwaysSelected">
@@ -47,7 +48,14 @@
                     </ListBox.ItemsPanel>
                     <ListBox.ItemTemplate>
                         <DataTemplate>
-                            <TextBlock VerticalAlignment="Center" Text="{Binding Converter={converters:ModeLabelConverter}}" />
+                            <TextBlock VerticalAlignment="Center">
+                                <TextBlock.Text>
+                                    <MultiBinding Converter="{x:Static converters:ModeLabelConverter.Instance}">
+                                        <Binding />
+                                        <Binding Source="{x:Static loc:LanguageManager.Instance}" Path="LanguageMarker^" />
+                                    </MultiBinding>
+                                </TextBlock.Text>
+                            </TextBlock>
                         </DataTemplate>
                     </ListBox.ItemTemplate>
                 </ListBox>
@@ -55,28 +63,28 @@
         </StackPanel>
         <UniformGrid Columns="2" Margin="-6,0">
             <StackPanel Margin="6,4" Spacing="5">
-                <TextBlock FontSize="12" Opacity="0.8" Text="外部描边" />
+                <TextBlock FontSize="12" Opacity="0.8" Text="{Translate {x:Static loc:LanguageManager+Keys.OuterStroke}}" />
                 <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8">
                     <ColorPicker Classes="swatch" Color="{Binding OuterStrokeColor, Mode=TwoWay}" />
                     <TextBox Grid.Column="1" MaxLength="9" Text="{Binding OuterStrokeColor, Mode=TwoWay, Converter={converters:HexColorConverter}, UpdateSourceTrigger=LostFocus}" />
                 </Grid>
             </StackPanel>
             <StackPanel Margin="6,4" Spacing="5" IsVisible="{Binding ShowOuterFill}">
-                <TextBlock FontSize="12" Opacity="0.8" Text="外部填充" />
+                <TextBlock FontSize="12" Opacity="0.8" Text="{Translate {x:Static loc:LanguageManager+Keys.OuterFill}}" />
                 <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8">
                     <ColorPicker Classes="swatch" Color="{Binding OuterFillColor, Mode=TwoWay}" />
                     <TextBox Grid.Column="1" MaxLength="9" Text="{Binding OuterFillColor, Mode=TwoWay, Converter={converters:HexColorConverter}, UpdateSourceTrigger=LostFocus}" />
                 </Grid>
             </StackPanel>
             <StackPanel Margin="6,4" Spacing="5" IsVisible="{Binding ShowInner}">
-                <TextBlock FontSize="12" Opacity="0.8" Text="内部描边" />
+                <TextBlock FontSize="12" Opacity="0.8" Text="{Translate {x:Static loc:LanguageManager+Keys.InnerStroke}}" />
                 <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8">
                     <ColorPicker Classes="swatch" Color="{Binding InnerStrokeColor, Mode=TwoWay}" />
                     <TextBox Grid.Column="1" MaxLength="9" Text="{Binding InnerStrokeColor, Mode=TwoWay, Converter={converters:HexColorConverter}, UpdateSourceTrigger=LostFocus}" />
                 </Grid>
             </StackPanel>
             <StackPanel Margin="6,4" Spacing="5" IsVisible="{Binding ShowInner}">
-                <TextBlock FontSize="12" Opacity="0.8" Text="内部填充" />
+                <TextBlock FontSize="12" Opacity="0.8" Text="{Translate {x:Static loc:LanguageManager+Keys.InnerFill}}" />
                 <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8">
                     <ColorPicker Classes="swatch" Color="{Binding InnerFillColor, Mode=TwoWay}" />
                     <TextBox Grid.Column="1" MaxLength="9" Text="{Binding InnerFillColor, Mode=TwoWay, Converter={converters:HexColorConverter}, UpdateSourceTrigger=LostFocus}" />
@@ -85,6 +93,6 @@
         </UniformGrid>
         <Separator />
         <views:StrokeOptionsView DataContext="{Binding Stroke}" />
-        <Button HorizontalAlignment="Stretch" Classes="Tertiary" Content="重置配置" Command="{Binding ResetCommand}" />
+        <Button HorizontalAlignment="Stretch" Classes="Tertiary" Content="{Translate {x:Static loc:LanguageManager+Keys.Reset}}" Command="{Binding ResetCommand}" />
     </StackPanel>
 </UserControl>

@@ -2,6 +2,7 @@
     x:Class="Irihi.Iconica.Demo.Views.MainWindow"
     xmlns="https://github.com/avaloniaui"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:loc="using:Irihi.Iconica.Demo.Localization"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:u="https://irihi.tech/ursa"
@@ -32,24 +33,25 @@
                     VerticalAlignment="Center" IsHitTestVisible="False">
             <Image Width="20" Height="20" Source="{DynamicResource TitleLogo}" />
             <TextBlock Text="ICONICA" FontSize="15" FontWeight="SemiBold" VerticalAlignment="Center" />
-            <TextBlock Text="灵活多变的 Avalonia 自绘图标库" FontSize="12" Opacity="0.7" VerticalAlignment="Center" />
-            <Label Classes="Green" Theme="{StaticResource TagLabel}" Content="AOT 兼容" VerticalAlignment="Center" />
+            <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.AppDescription}}" FontSize="12" Opacity="0.7" VerticalAlignment="Center" />
+            <Label Classes="Green" Theme="{StaticResource TagLabel}" Content="{Translate {x:Static loc:LanguageManager+Keys.AotCompatible}}" VerticalAlignment="Center" />
         </StackPanel>
     </u:UrsaWindow.LeftContent>
     <u:UrsaWindow.RightContent>
         <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+            <HyperlinkButton Theme="{DynamicResource SquareButton}" NavigateUri="https://github.com/irihitech/Irihi.Iconica"
+                             ToolTip.Tip="GitHub" AutomationProperties.Name="GitHub">
+                <semiicon:GithubLogo Width="19" Height="19" />
+            </HyperlinkButton>
+            <views:LanguageButton />
             <ToggleButton Name="PinButton" Theme="{DynamicResource SquareButton}"
                           IsChecked="{Binding $parent[views:MainWindow].Topmost, Mode=TwoWay}"
-                          ToolTip.Tip="窗口置顶" AutomationProperties.Name="窗口置顶">
+                          ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.PinWindow}}" AutomationProperties.Name="{Translate {x:Static loc:LanguageManager+Keys.PinWindow}}">
                 <Panel>
                     <semiicon:Pin Width="19" Height="19" />
                     <semiicon:PinOff Width="19" Height="19" />
                 </Panel>
             </ToggleButton>
-            <HyperlinkButton Theme="{DynamicResource SquareButton}" NavigateUri="https://github.com/irihitech/Irihi.Iconica"
-                             ToolTip.Tip="GitHub" AutomationProperties.Name="GitHub">
-                <semiicon:GithubLogo Width="19" Height="19" />
-            </HyperlinkButton>
             <u:ThemeToggleButton IsThreeState="True" />
         </StackPanel>
     </u:UrsaWindow.RightContent>

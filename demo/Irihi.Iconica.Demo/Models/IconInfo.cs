@@ -2,6 +2,7 @@ using System.Linq;
 using System;
 using System.Collections.Generic;
 using Avalonia.Controls;
+using Irihi.Iconica.Demo.Localization;
 using CommunityToolkit.Mvvm.ComponentModel;
 
 namespace Irihi.Iconica.Demo.Models;
@@ -18,8 +19,24 @@ public partial class IconInfo : ObservableObject
             || Keywords.Any(Matches) || Tag.Any(Matches);
     }
 
-    public bool HasDistinctClassName => Title != ClassName;
-    public IReadOnlyList<string> Tags => new[] { string.IsNullOrEmpty(CategoryChinese) ? Category : CategoryChinese }.Concat(Tag).Where(tag => !string.IsNullOrEmpty(tag)).Distinct().ToList();
+    private static bool IsChinese => Languages.Culture.Name == "zh-Hans";
+
+    private static bool ContainsHan(string text) =>
+        text.Any(c => c is >= '\u3400' and <= '\u9fff' or >= '\uf900' and <= '\ufaff');
+
+    public string DisplayTitle => IsChinese && ContainsHan(Title) ? Title : ClassName;
+    public bool HasSecondaryTitle => DisplayTitle != ClassName;
+
+    public void RefreshLanguage()
+    {
+        OnPropertyChanged(nameof(DisplayTitle));
+        OnPropertyChanged(nameof(HasSecondaryTitle));
+        OnPropertyChanged(nameof(Tags));
+    }
+
+    public IReadOnlyList<string> Tags => new[] { IsChinese && !string.IsNullOrEmpty(CategoryChinese) ? CategoryChinese : Category }
+        .Concat(Tag.Where(tag => IsChinese || !ContainsHan(tag)))
+        .Where(tag => !string.IsNullOrEmpty(tag)).Distinct().ToList();
 
     public int Id { get; set; }
     public string Title { get; set; } = string.Empty;

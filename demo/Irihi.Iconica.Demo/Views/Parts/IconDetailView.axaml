@@ -2,6 +2,7 @@
     x:Class="Irihi.Iconica.Demo.Views.IconDetailView"
     xmlns="https://github.com/avaloniaui"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:loc="using:Irihi.Iconica.Demo.Localization"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:views="using:Irihi.Iconica.Demo.Views"
     xmlns:models="using:Irihi.Iconica.Demo.Models"
@@ -74,7 +75,7 @@
                 <TextBlock Text="{Binding Library}" FontSize="13" VerticalAlignment="Center" />
             </StackPanel>
             <Button Name="FavoriteButton" Grid.Column="1" Theme="{DynamicResource GlyphButton}" Cursor="Hand"
-                    Width="32" Height="32" ToolTip.Tip="收藏 / 取消收藏" AutomationProperties.Name="收藏 / 取消收藏"
+                    Width="32" Height="32" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.ToggleFavorite}}" AutomationProperties.Name="{Translate {x:Static loc:LanguageManager+Keys.ToggleFavorite}}"
                     Command="{Binding $parent[views:MainView].((viewModels:MainWindowViewModel)DataContext).ToggleFavoriteCommand}">
                 <Panel>
                     <semiicon:StarStroked Width="19" Height="19" IsVisible="{Binding !IconInfo.IsFavorite}" />
@@ -82,7 +83,7 @@
                 </Panel>
             </Button>
             <Button Name="MoreActions" Grid.Column="2" Theme="{DynamicResource GlyphButton}" Width="32" Height="32"
-                    ToolTip.Tip="复制" AutomationProperties.Name="复制" Flyout="{DynamicResource IconActions}">
+                    ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.Copy}}" AutomationProperties.Name="{Translate {x:Static loc:LanguageManager+Keys.Copy}}" Flyout="{DynamicResource IconActions}">
                 <semiicon:More Width="20" Height="20" />
             </Button>
         </Grid>
@@ -98,10 +99,10 @@
             </ContentControl.DataTemplates>
         </ContentControl>
         <Grid RowDefinitions="Auto,Auto" RowSpacing="2" HorizontalAlignment="Left">
-            <TextBlock FontSize="18" FontWeight="SemiBold" Text="{Binding IconInfo.Title}"
-                       IsVisible="{Binding IconInfo.HasDistinctClassName}" TextWrapping="Wrap" />
+            <TextBlock FontSize="18" FontWeight="SemiBold" Text="{Binding IconInfo.DisplayTitle}"
+                       IsVisible="{Binding IconInfo.HasSecondaryTitle}" TextWrapping="Wrap" />
             <SelectableTextBlock Grid.Row="1" VerticalAlignment="Center" TextWrapping="Wrap"
-                                 Text="{Binding IconInfo.ClassName}" Classes.title="{Binding !IconInfo.HasDistinctClassName}">
+                                 Text="{Binding IconInfo.ClassName}" Classes.title="{Binding !IconInfo.HasSecondaryTitle}">
                 <SelectableTextBlock.Styles>
                     <Style Selector="SelectableTextBlock.title">
                         <Setter Property="FontSize" Value="18" />

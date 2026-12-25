@@ -8,6 +8,8 @@ using Avalonia.Input.Platform;
 using Avalonia.Controls.Notifications;
 using Ursa.Controls;
 using Irihi.Iconica.Demo.ViewModels;
+using Irihi.Iconica.Demo.Localization;
+using CommunityToolkit.Mvvm.ComponentModel;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.Styling;
@@ -16,15 +18,24 @@ using Irihi.Avalonia.Shared.Helpers;
 
 namespace Irihi.Iconica.Demo.Views;
 
-public record LibraryOption(string Name, Bitmap? Logo)
+public class LibraryOption : ObservableObject
 {
-    public bool IsFavorites => Name == "收藏";
+    public string Name { get; }
+    public Bitmap? Logo { get; }
+    public string DisplayName => IsFavorites ? Languages.Text("Favorite") : Name;
+    public LibraryOption(string name, Bitmap? logo)
+    {
+        Name = name;
+        Logo = logo;
+        if (IsFavorites) Languages.Changed += () => OnPropertyChanged(nameof(DisplayName));
+    }
+    public bool IsFavorites => Name == "Favorites";
     public bool HasLogo => Logo != null;
     public bool IsSemi => Name == "Semi";
     public bool IsLucide => Name == "Lucide";
 
     public static LibraryOption[] All { get; } =
-        [Load("IconPark"), Load("TDesign"), new("Semi", null), new("Lucide", null), new("收藏", null)];
+        [Load("IconPark"), Load("TDesign"), new("Semi", null), new("Lucide", null), new("Favorites", null)];
 
     public static readonly FuncValueConverter<string, LibraryOption> ForLibrary =
         new(name => name switch
@@ -95,19 +106,19 @@ public partial class MainView : UserControl
             var (text, label) = format switch
             {
                 CopyFormat.Xaml => (config.ToXaml(), "XAML"),
-                CopyFormat.ClassName => (config.ClassName, "类名"),
+                CopyFormat.ClassName => (config.ClassName, Languages.Text("ClassName")),
                 CopyFormat.Svg => (await IconRenderer.RenderAsync(config, icon.Creator?.Invoke() ?? throw new InvalidOperationException()), "SVG"),
                 _ => throw new ArgumentOutOfRangeException(nameof(format))
             };
             var clipboard = TopLevel.GetTopLevel(this)?.Clipboard ?? throw new InvalidOperationException();
             await clipboard.SetTextAsync(text);
-            Toasts.Show(new Toast($"已复制 {label}",
+            Toasts.Show(new Toast(string.Format(Languages.Text("CopySuccess"), label),
                 NotificationType.Success, TimeSpan.FromSeconds(1.5), showClose: false));
         }
         catch (Exception ex)
         {
             System.Diagnostics.Debug.WriteLine(ex);
-            Toasts.Show(new Toast("复制失败", NotificationType.Error));
+            Toasts.Show(new Toast(Languages.Text("CopyFailed"), NotificationType.Error));
         }
     }
 }

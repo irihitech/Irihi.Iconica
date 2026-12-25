@@ -3,10 +3,16 @@ using System.Collections.Generic;
 using System.Linq;
 using CommunityToolkit.Mvvm.ComponentModel;
 using Irihi.Iconica.Demo.Models;
+using Irihi.Iconica.Demo.Localization;
 
 namespace Irihi.Iconica.Demo.ViewModels;
 
-public record IconFamily(string Name, Func<IconInfo, bool>? Matches = null);
+public class IconFamily(string name, Func<IconInfo, bool>? matches = null) : ObservableObject
+{
+    public string Name => name is "Outline" or "Filled" or "SemiFill" or "SemiStroke" ? Languages.Text(name) : name;
+    public Func<IconInfo, bool>? Matches { get; } = matches;
+    public void RefreshLanguage() => OnPropertyChanged(nameof(Name));
+}
 
 public partial class IconViewerViewModel : ObservableObject
 {
@@ -27,6 +33,15 @@ public partial class IconViewerViewModel : ObservableObject
         Families = families;
         Detail = detail;
         Reload();
+        Languages.Changed += RefreshLanguage;
+    }
+
+    private void RefreshLanguage()
+    {
+        foreach (var group in Groups) group.RefreshLanguage();
+        foreach (var family in Families) family.RefreshLanguage();
+        foreach (var icon in _source) icon.RefreshLanguage();
+        if (EmptyMessage.Length > 0) EmptyMessage = Languages.Text("NoIcons");
     }
 
     partial void OnFamilyIndexChanged(int value) => Reload();
@@ -48,7 +63,7 @@ public partial class IconViewerViewModel : ObservableObject
         if (Detail.IconInfo is not { } selected || !items.Contains(selected))
             Detail.IconInfo = items.FirstOrDefault();
 
-        EmptyMessage = items.Count > 0 ? "" : "没有匹配的图标";
+        EmptyMessage = items.Count > 0 ? "" : Languages.Text("NoIcons");
         Groups = items.GroupBy(i => i.Category)
                 .Select(g => new IconCategoryGroup(g.Key, g.First().CategoryChinese, g.ToList()))
                 .ToList();

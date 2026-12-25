@@ -13,9 +13,11 @@
 
     <ItemGroup>
         <AvaloniaResource Include="Assets\**"/>
+        <AdditionalFiles Include="Localization/*.resx" />
     </ItemGroup>
 
     <ItemGroup>
+        <PackageReference Include="Irihi.Lingua" />
         <PackageReference Include="Avalonia" />
         <PackageReference Include="Avalonia.Skia" />
         <!--Condition below is needed to remove AvaloniaUI.DiagnosticsSupport package from build output in Release configuration.-->

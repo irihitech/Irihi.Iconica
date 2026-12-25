@@ -2,6 +2,7 @@
     x:Class="Irihi.Iconica.Demo.Views.LucideSettingPanelView"
     xmlns="https://github.com/avaloniaui"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:loc="using:Irihi.Iconica.Demo.Localization"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:u="https://irihi.tech/ursa"
@@ -12,7 +13,7 @@
     mc:Ignorable="d">
     <StackPanel Spacing="14">
         <StackPanel Spacing="6">
-            <TextBlock Text="图标大小" />
+            <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.IconSize}}" />
             <Grid ColumnDefinitions="*,76" ColumnSpacing="14">
                 <Slider Minimum="{Binding #SizeInput.Minimum}" Maximum="{Binding #SizeInput.Maximum}"
                         TickFrequency="{Binding #SizeInput.Step}" SmallChange="{Binding #SizeInput.Step}"
@@ -23,7 +24,7 @@
             </Grid>
         </StackPanel>
         <StackPanel Spacing="6">
-            <TextBlock Text="描边宽度" />
+            <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.StrokeThickness}}" />
             <Grid ColumnDefinitions="*,76" ColumnSpacing="14">
                 <Slider Minimum="0.5" Maximum="3" TickFrequency="0.5" SmallChange="0.5" LargeChange="0.5" IsSnapToTickEnabled="True"
                         Value="{Binding StrokeWidth, Mode=TwoWay}" />
@@ -32,13 +33,13 @@
             </Grid>
         </StackPanel>
         <StackPanel Spacing="6">
-            <TextBlock Text="描边颜色" />
+            <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.StrokeColor}}" />
             <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8">
                 <ColorPicker Classes="swatch" Color="{Binding StrokeColor, Mode=TwoWay}" />
                 <TextBox Grid.Column="1" MaxLength="9" Text="{Binding StrokeColor, Mode=TwoWay, Converter={converters:HexColorConverter}, UpdateSourceTrigger=LostFocus}" />
             </Grid>
         </StackPanel>
         <views:StrokeOptionsView DataContext="{Binding Stroke}" />
-        <Button HorizontalAlignment="Stretch" Classes="Tertiary" Content="重置配置" Command="{Binding ResetCommand}" />
+        <Button HorizontalAlignment="Stretch" Classes="Tertiary" Content="{Translate {x:Static loc:LanguageManager+Keys.Reset}}" Command="{Binding ResetCommand}" />
     </StackPanel>
 </UserControl>

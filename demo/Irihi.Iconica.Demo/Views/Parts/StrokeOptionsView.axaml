@@ -1,5 +1,6 @@
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:loc="using:Irihi.Iconica.Demo.Localization"
              xmlns:vm="using:Irihi.Iconica.Demo.ViewModels"
              xmlns:media="using:Avalonia.Media"
              xmlns:lucide="https://irihi.tech/iconica/lucide"
@@ -20,7 +21,7 @@
         </Style>
     </UserControl.Styles>
     <StackPanel Spacing="10">
-        <TextBlock Text="端点类型" />
+        <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.LineCap}}" />
         <Border Classes="buttonGroup">
             <ListBox AutoScrollToSelectedItem="False"
                      SelectedValueBinding="{Binding Tag, x:DataType=ListBoxItem}"
@@ -30,27 +31,27 @@
                         <UniformGrid Columns="3" />
                     </ItemsPanelTemplate>
                 </ListBox.ItemsPanel>
-                <ListBoxItem Tag="{x:Static media:PenLineCap.Round}" ToolTip.Tip="Round">
+                <ListBoxItem Tag="{x:Static media:PenLineCap.Round}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.RoundCap}}">
                     <StackPanel>
                         <lucide:StrokeLineCapRound />
-                        <TextBlock Text="圆头" />
+                        <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.RoundCap}}" />
                     </StackPanel>
                 </ListBoxItem>
-                <ListBoxItem Tag="{x:Static media:PenLineCap.Square}" ToolTip.Tip="Square">
+                <ListBoxItem Tag="{x:Static media:PenLineCap.Square}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.SquareCap}}">
                     <StackPanel>
                         <lucide:StrokeLineCapSquare />
-                        <TextBlock Text="方头" />
+                        <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.SquareCap}}" />
                     </StackPanel>
                 </ListBoxItem>
-                <ListBoxItem Tag="{x:Static media:PenLineCap.Flat}" ToolTip.Tip="Flat">
+                <ListBoxItem Tag="{x:Static media:PenLineCap.Flat}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.FlatCap}}">
                     <StackPanel>
                         <lucide:StrokeLineCapButt />
-                        <TextBlock Text="平头" />
+                        <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.FlatCap}}" />
                     </StackPanel>
                 </ListBoxItem>
             </ListBox>
         </Border>
-        <TextBlock Text="拐点类型" />
+        <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.LineJoin}}" />
         <Border Classes="buttonGroup">
             <ListBox AutoScrollToSelectedItem="False"
                      SelectedValueBinding="{Binding Tag, x:DataType=ListBoxItem}"
@@ -60,22 +61,22 @@
                         <UniformGrid Columns="3" />
                     </ItemsPanelTemplate>
                 </ListBox.ItemsPanel>
-                <ListBoxItem Tag="{x:Static media:PenLineJoin.Round}" ToolTip.Tip="Round">
+                <ListBoxItem Tag="{x:Static media:PenLineJoin.Round}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.RoundJoin}}">
                     <StackPanel>
                         <lucide:StrokeLineJoinRound />
-                        <TextBlock Text="圆角" />
+                        <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.RoundJoin}}" />
                     </StackPanel>
                 </ListBoxItem>
-                <ListBoxItem Tag="{x:Static media:PenLineJoin.Miter}" ToolTip.Tip="Miter">
+                <ListBoxItem Tag="{x:Static media:PenLineJoin.Miter}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.MiterJoin}}">
                     <StackPanel>
                         <lucide:StrokeLineJoinMiter />
-                        <TextBlock Text="尖角" />
+                        <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.MiterJoin}}" />
                     </StackPanel>
                 </ListBoxItem>
-                <ListBoxItem Tag="{x:Static media:PenLineJoin.Bevel}" ToolTip.Tip="Bevel">
+                <ListBoxItem Tag="{x:Static media:PenLineJoin.Bevel}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.BevelJoin}}">
                     <StackPanel>
                         <lucide:StrokeLineJoinBevel />
-                        <TextBlock Text="斜角" />
+                        <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.BevelJoin}}" />
                     </StackPanel>
                 </ListBoxItem>
             </ListBox>

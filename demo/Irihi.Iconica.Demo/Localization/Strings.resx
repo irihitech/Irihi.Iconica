@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="AppDescription" xml:space="preserve">
+    <value>Flexible Avalonia self-drawn icon libraries</value>
+  </data>
+  <data name="AotCompatible" xml:space="preserve">
+    <value>AOT compatible</value>
+  </data>
+  <data name="CopyXaml" xml:space="preserve">
+    <value>Copy XAML</value>
+  </data>
+  <data name="CopyClass" xml:space="preserve">
+    <value>Copy class name</value>
+  </data>
+  <data name="CopySvg" xml:space="preserve">
+    <value>Copy SVG</value>
+  </data>
+  <data name="IconLibrary" xml:space="preserve">
+    <value>Icon library</value>
+  </data>
+  <data name="SearchIcons" xml:space="preserve">
+    <value>Search icons, classes or keywords</value>
+  </data>
+  <data name="SearchFavorites" xml:space="preserve">
+    <value>Search favorite icons, classes or libraries</value>
+  </data>
+  <data name="List" xml:space="preserve">
+    <value>List</value>
+  </data>
+  <data name="Grid" xml:space="preserve">
+    <value>Grid</value>
+  </data>
+  <data name="Favorite" xml:space="preserve">
+    <value>Favorites</value>
+  </data>
+  <data name="MyFavorites" xml:space="preserve">
+    <value>My favorites</value>
+  </data>
+  <data name="ToggleFavorite" xml:space="preserve">
+    <value>Add or remove favorite</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="PinWindow" xml:space="preserve">
+    <value>Always on top</value>
+  </data>
+  <data name="NoIcons" xml:space="preserve">
+    <value>No matching icons</value>
+  </data>
+  <data name="NoFavorites" xml:space="preserve">
+    <value>Select the star in the preview to favorite an icon</value>
+  </data>
+  <data name="NoFavoriteMatches" xml:space="preserve">
+    <value>No matching favorite icons</value>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="IconSize" xml:space="preserve">
+    <value>Icon size</value>
+  </data>
+  <data name="StrokeWidth" xml:space="preserve">
+    <value>Stroke width</value>
+  </data>
+  <data name="StrokeThickness" xml:space="preserve">
+    <value>Stroke thickness</value>
+  </data>
+  <data name="IconStyle" xml:space="preserve">
+    <value>Icon style</value>
+  </data>
+  <data name="OuterStroke" xml:space="preserve">
+    <value>Outer stroke</value>
+  </data>
+  <data name="OuterFill" xml:space="preserve">
+    <value>Outer fill</value>
+  </data>
+  <data name="InnerStroke" xml:space="preserve">
+    <value>Inner stroke</value>
+  </data>
+  <data name="InnerFill" xml:space="preserve">
+    <value>Inner fill</value>
+  </data>
+  <data name="Stroke1" xml:space="preserve">
+    <value>Stroke 1</value>
+  </data>
+  <data name="Stroke2" xml:space="preserve">
+    <value>Stroke 2</value>
+  </data>
+  <data name="Fill1" xml:space="preserve">
+    <value>Fill 1</value>
+  </data>
+  <data name="Fill2" xml:space="preserve">
+    <value>Fill 2</value>
+  </data>
+  <data name="Primary" xml:space="preserve">
+    <value>Primary</value>
+  </data>
+  <data name="Accent" xml:space="preserve">
+    <value>Accent</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Reset settings</value>
+  </data>
+  <data name="LineCap" xml:space="preserve">
+    <value>Line cap</value>
+  </data>
+  <data name="RoundCap" xml:space="preserve">
+    <value>Round</value>
+  </data>
+  <data name="SquareCap" xml:space="preserve">
+    <value>Square</value>
+  </data>
+  <data name="FlatCap" xml:space="preserve">
+    <value>Flat</value>
+  </data>
+  <data name="LineJoin" xml:space="preserve">
+    <value>Line join</value>
+  </data>
+  <data name="RoundJoin" xml:space="preserve">
+    <value>Round</value>
+  </data>
+  <data name="MiterJoin" xml:space="preserve">
+    <value>Miter</value>
+  </data>
+  <data name="BevelJoin" xml:space="preserve">
+    <value>Bevel</value>
+  </data>
+  <data name="Line" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="Fill" xml:space="preserve">
+    <value>Fill</value>
+  </data>
+  <data name="TwoTone" xml:space="preserve">
+    <value>Two tone</value>
+  </data>
+  <data name="MultiColor" xml:space="preserve">
+    <value>Multicolor</value>
+  </data>
+  <data name="OutlineSingle" xml:space="preserve">
+    <value>Single outline</value>
+  </data>
+  <data name="OutlineDouble" xml:space="preserve">
+    <value>Double outline</value>
+  </data>
+  <data name="FilledDouble" xml:space="preserve">
+    <value>Double fill</value>
+  </data>
+  <data name="FilledMultiple" xml:space="preserve">
+    <value>Multicolor fill</value>
+  </data>
+  <data name="Outline" xml:space="preserve">
+    <value>Outline</value>
+  </data>
+  <data name="Filled" xml:space="preserve">
+    <value>Filled</value>
+  </data>
+  <data name="Stroke" xml:space="preserve">
+    <value>Stroke</value>
+  </data>
+  <data name="SemiFill" xml:space="preserve">
+    <value>Fill</value>
+  </data>
+  <data name="SemiStroke" xml:space="preserve">
+    <value>Stroke</value>
+  </data>
+  <data name="CopySuccess" xml:space="preserve">
+    <value>Copied {0}</value>
+  </data>
+  <data name="ClassName" xml:space="preserve">
+    <value>class name</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>Copy failed</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="LanguageMarker" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="StrokeColor" xml:space="preserve">
+    <value>Stroke color</value>
+  </data>
+</root>

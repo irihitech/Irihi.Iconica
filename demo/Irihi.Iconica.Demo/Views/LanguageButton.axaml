@@ -1,0 +1,8 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:icons="https://irihi.tech/iconica/semi"
+             x:Class="Irihi.Iconica.Demo.Views.LanguageButton">
+    <ToggleButton Name="LanguageToggle" Theme="{DynamicResource SquareButton}" Click="OnToggle">
+        <icons:Language Width="19" Height="19" />
+    </ToggleButton>
+</UserControl>

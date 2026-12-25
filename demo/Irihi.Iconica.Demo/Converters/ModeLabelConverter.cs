@@ -1,21 +1,29 @@
 using System;
+using System.Collections.Generic;
 using System.Globalization;
-using Irihi.Avalonia.Shared.Converters;
+using Avalonia.Data.Converters;
+using Irihi.Iconica.Demo.Localization;
 
 namespace Irihi.Iconica.Demo.Converters;
 
-public sealed class ModeLabelConverter : MarkupValueConverter
+public sealed class ModeLabelConverter : IMultiValueConverter
 {
-    public override object? Convert(object? value, Type targetType, object? parameter, CultureInfo culture) => value switch
+    public static ModeLabelConverter Instance { get; } = new();
+
+    public object? Convert(IList<object?> values, Type targetType, object? parameter, CultureInfo culture)
     {
-        IconPark.IconMode.Line => "线性",
-        IconPark.IconMode.Fill => "填充",
-        IconPark.IconMode.TwoTone => "双色",
-        IconPark.IconMode.MultiColor => "多色",
-        TDesign.IconMode.OutlineSingle => "单色描边",
-        TDesign.IconMode.OutlineDouble => "双色描边",
-        TDesign.IconMode.FilledDouble => "双色填充",
-        TDesign.IconMode.FilledMultiple => "多色填充",
-        _ => value?.ToString()
-    };
+        var key = values[0] switch
+        {
+            IconPark.IconMode.Line => "Line",
+            IconPark.IconMode.Fill => "Fill",
+            IconPark.IconMode.TwoTone => "TwoTone",
+            IconPark.IconMode.MultiColor => "MultiColor",
+            TDesign.IconMode.OutlineSingle => "OutlineSingle",
+            TDesign.IconMode.OutlineDouble => "OutlineDouble",
+            TDesign.IconMode.FilledDouble => "FilledDouble",
+            TDesign.IconMode.FilledMultiple => "FilledMultiple",
+            _ => null
+        };
+        return key == null ? values[0]?.ToString() : Languages.Text(key);
+    }
 }

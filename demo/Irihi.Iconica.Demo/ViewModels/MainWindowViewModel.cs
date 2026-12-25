@@ -5,6 +5,7 @@ using System.Linq;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using Irihi.Iconica.Demo.Models;
+using Irihi.Iconica.Demo.Localization;
 
 namespace Irihi.Iconica.Demo.ViewModels;
 
@@ -21,6 +22,10 @@ public partial class MainWindowViewModel : ObservableObject
         TDesignPage = new TDesignPageViewModel();
         SemiPage = new SemiPageViewModel();
         LucidePage = new LucidePageViewModel();
+        Languages.Changed += () =>
+        {
+            foreach (var item in Favorites) item.Icon.RefreshLanguage();
+        };
     }
 
     public IconParkPageViewModel IconParkPage { get; }

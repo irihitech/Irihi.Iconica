@@ -12,8 +12,8 @@ public class SemiPageViewModel
     {
         Detail = new IconDetailViewModel("Semi");
         Viewer = new IconViewerViewModel(IconInfo.SemiIconInfos, Detail,
-            new("Fill", IconInfo.IsSemiFill),
-            new("Stroke", IconInfo.IsSemiStroked),
+            new("SemiFill", IconInfo.IsSemiFill),
+            new("SemiStroke", IconInfo.IsSemiStroked),
             new("AI", IconInfo.IsSemiAi),
             new("Lab", IconInfo.IsSemiLab));
         SettingPanel = new SemiSettingPanelViewModel();

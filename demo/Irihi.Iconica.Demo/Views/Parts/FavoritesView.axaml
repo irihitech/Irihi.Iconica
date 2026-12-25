@@ -1,6 +1,7 @@
 <UserControl x:Class="Irihi.Iconica.Demo.Views.FavoritesView"
              xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:loc="using:Irihi.Iconica.Demo.Localization"
              xmlns:vm="using:Irihi.Iconica.Demo.ViewModels"
              xmlns:views="using:Irihi.Iconica.Demo.Views"
              xmlns:icons="https://irihi.tech/iconica/semi"
@@ -47,11 +48,11 @@
         <Border Theme="{DynamicResource CardBorder}" Margin="0" IsVisible="{Binding !HasFavorites}">
             <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="12">
                 <icons:StarStroked Width="32" Height="32" Opacity="0.6" />
-                <TextBlock Text="点击预览区的星标收藏图标" Opacity="0.75" />
+                <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.NoFavorites}}" Opacity="0.75" />
             </StackPanel>
         </Border>
         <Border Theme="{DynamicResource CardBorder}" Margin="0" IsVisible="{Binding NoMatches}">
-            <TextBlock Text="没有匹配的收藏图标" HorizontalAlignment="Center" VerticalAlignment="Center" Opacity="0.65" />
+            <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.NoFavoriteMatches}}" HorizontalAlignment="Center" VerticalAlignment="Center" Opacity="0.65" />
         </Border>
         <Grid ColumnSpacing="8" IsVisible="{Binding HasResults}">
             <Grid.ColumnDefinitions>
@@ -62,11 +63,11 @@
                 <Grid RowDefinitions="Auto,*" RowSpacing="6" Name="FavoritesArea" Width="{Binding #root.GalleryWidth}"
                       HorizontalAlignment="Center">
                     <StackPanel Orientation="Horizontal" Spacing="12" Margin="6,0">
-                        <TextBlock Text="我的收藏" VerticalAlignment="Center" FontWeight="SemiBold" FontSize="16" />
+                        <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.MyFavorites}}" VerticalAlignment="Center" FontWeight="SemiBold" FontSize="16" />
                         <Button Classes="Tertiary" Command="{Binding ClearFavoritesCommand}">
                         <StackPanel Orientation="Horizontal" Spacing="6">
                             <icons:Delete Width="15" Height="15" />
-                            <TextBlock VerticalAlignment="Center" Text="清空" />
+                            <TextBlock VerticalAlignment="Center" Text="{Translate {x:Static loc:LanguageManager+Keys.Clear}}" />
                         </StackPanel>
 </Button>
                     </StackPanel>
@@ -86,7 +87,7 @@
                                         <Viewbox Classes="sample" Stretch="Uniform">
                                             <views:FavoriteGlyph Preview="{Binding Preview}" HorizontalAlignment="Center" VerticalAlignment="Center" />
                                         </Viewbox>
-                                        <TextBlock FontSize="12" Text="{Binding Icon.Title}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+                                        <TextBlock FontSize="12" Text="{Binding Icon.DisplayTitle}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
                                     </DockPanel>
                                 </Border>
                             </DataTemplate>
