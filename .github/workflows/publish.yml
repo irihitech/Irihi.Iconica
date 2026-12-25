@@ -1,54 +1,63 @@
-name: Publish Demo
+name: Publish Windows Demo
 
 on:
   workflow_dispatch:
     inputs:
       win-x64:
-        description: 'Windows x64'
-        default: false
+        description: 'Windows x64 single file'
+        default: true
         type: boolean
       win-x64-aot:
-        description: 'Windows x64 AOT'
-        default: false
-        type: boolean
-  workflow_call:
-    inputs:
-      win-x64:
-        type: boolean
+        description: 'Windows x64 NativeAOT'
         default: true
-      win-x64-aot:
         type: boolean
-        default: true
+
+permissions:
+  contents: read
+
+env:
+  DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+  DOTNET_NOLOGO: '1'
 
 jobs:
   win-x64:
-    if: ${{inputs.win-x64}}
+    if: ${{ inputs.win-x64 }}
     runs-on: windows-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v7
-      - name: Publish win-x64
-        run: dotnet publish demo/Irihi.Iconica.Demo.Desktop -r win-x64 -c Release -o publish --sc /p:PublishSingleFile=true /p:IncludeNativeLibrariesForSelfExtract=true /p:PublishAot=false
-      - name: Upload a Build Artifact
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          global-json-file: global.json
+      - name: Publish single file
+        run: dotnet publish demo/Irihi.Iconica.Demo.Desktop -r win-x64 -c Release -o publish --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:PublishAot=false
+      - name: Upload artifact
         uses: actions/upload-artifact@v7
         with:
           name: Irihi.Iconica.Demo.Desktop.win-x64
           path: |
             publish
-            !publish/*.pdb
+            !publish/**/*.pdb
+          if-no-files-found: error
 
   win-x64-aot:
-    if: ${{inputs.win-x64-aot}}
+    if: ${{ inputs.win-x64-aot }}
     runs-on: windows-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v7
-      - name: Publish win-x64 AOT
-        run: dotnet publish demo/Irihi.Iconica.Demo.Desktop -r win-x64 -c Release -o publish /p:PublishAot=true
-      - name: Upload a Build Artifact
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          global-json-file: global.json
+      - name: Publish NativeAOT
+        run: dotnet publish demo/Irihi.Iconica.Demo.Desktop -r win-x64 -c Release -o publish -p:PublishAot=true
+      - name: Upload artifact
         uses: actions/upload-artifact@v7
         with:
           name: Irihi.Iconica.Demo.Desktop.win-x64.NativeAOT
           path: |
             publish
-            !publish/*.pdb
+            !publish/**/*.pdb
+          if-no-files-found: error

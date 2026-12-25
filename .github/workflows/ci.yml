@@ -1,0 +1,69 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      macos_check:
+        description: 'Verify macOS ARM64 build'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+  DOTNET_NOLOGO: '1'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          global-json-file: global.json
+      - name: Build packages
+        run: |
+          set -euo pipefail
+          for project in src/Irihi.Iconica.*/*.csproj; do
+            dotnet build "$project" -c Release
+          done
+      - name: Build desktop demo
+        run: dotnet build demo/Irihi.Iconica.Demo.Desktop -c Release
+
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          global-json-file: global.json
+      - name: Install WebAssembly workload
+        run: dotnet workload install wasm-tools
+      - name: Build browser demo
+        run: dotnet build demo/Irihi.Iconica.Demo.Browser -c Release
+
+  macos-check:
+    if: github.event_name == 'workflow_dispatch' && inputs.macos_check
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          global-json-file: global.json
+      - name: Build macOS ARM64 demo
+        run: dotnet build demo/Irihi.Iconica.Demo.Desktop -c Release -r osx-arm64 -p:PublishAot=false

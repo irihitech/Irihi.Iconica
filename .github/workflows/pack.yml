@@ -1,108 +1,81 @@
-name: Pack to NuGet
+name: Pack
 
 on:
   workflow_dispatch:
     inputs:
+      package:
+        description: 'Package to build'
+        type: choice
+        options: [Core, IconPark, Semi, Semi.Lab, Lucide, TDesign]
+        default: Core
       Upload_to_NuGet:
         description: 'Upload to NuGet'
+        type: boolean
         default: false
-        type: boolean
-      Irihi_Iconica_Core:
-        description: 'Pack Irihi.Iconica.Core'
-        default: true
-        type: boolean
-      Irihi_Iconica_IconPark:
-        description: 'Pack Irihi.Iconica.IconPark'
-        default: false
-        type: boolean
-      Irihi_Iconica_Semi:
-        description: 'Pack Irihi.Iconica.Semi'
-        default: true
-        type: boolean
-      Irihi_Iconica_Semi_Lab:
-        description: 'Pack Irihi.Iconica.Semi.Lab'
-        default: true
-        type: boolean
-      Irihi_Iconica_Lucide:
-        description: 'Pack Irihi.Iconica.Lucide'
-        default: true
-        type: boolean
-      Irihi_Iconica_TDesign:
-        description: 'Pack Irihi.Iconica.TDesign'
-        default: true
-        type: boolean
   workflow_call:
     inputs:
+      package:
+        type: string
+        required: true
+      source_sha:
+        type: string
+        required: true
       Upload_to_NuGet:
         type: boolean
         default: false
-      Irihi_Iconica_Core:
-        type: boolean
-        default: true
-      Irihi_Iconica_IconPark:
-        type: boolean
-        default: true
-      Irihi_Iconica_Semi:
-        type: boolean
-        default: true
-      Irihi_Iconica_Semi_Lab:
-        type: boolean
-        default: true
-      Irihi_Iconica_Lucide:
-        type: boolean
-        default: true
-      Irihi_Iconica_TDesign:
-        type: boolean
-        default: true
-    secrets: {}
+    secrets:
+      NUGET_USER:
+        required: false
+
+permissions:
+  contents: read
+  id-token: write
+
+env:
+  DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+  DOTNET_NOLOGO: '1'
 
 jobs:
-  Pack_to_NuGet:
+  pack:
     runs-on: ubuntu-latest
-    permissions:
-      id-token: write
     steps:
       - name: Checkout
         uses: actions/checkout@v7
-
-      - name: Pack Irihi.Iconica.Core
-        if: ${{ inputs.Irihi_Iconica_Core }}
-        run: dotnet pack src/Irihi.Iconica.Core -o nugets
-
-      - name: Pack Irihi.Iconica.IconPark
-        if: ${{ inputs.Irihi_Iconica_IconPark }}
-        run: dotnet pack src/Irihi.Iconica.IconPark -o nugets
-
-      - name: Pack Irihi.Iconica.Semi
-        if: ${{ inputs.Irihi_Iconica_Semi }}
-        run: dotnet pack src/Irihi.Iconica.Semi -o nugets
-
-      - name: Pack Irihi.Iconica.Semi.Lab
-        if: ${{ inputs.Irihi_Iconica_Semi_Lab }}
-        run: dotnet pack src/Irihi.Iconica.Semi.Lab -o nugets
-
-      - name: Pack Irihi.Iconica.Lucide
-        if: ${{ inputs.Irihi_Iconica_Lucide }}
-        run: dotnet pack src/Irihi.Iconica.Lucide -o nugets
-
-      - name: Pack Irihi.Iconica.TDesign
-        if: ${{ inputs.Irihi_Iconica_TDesign }}
-        run: dotnet pack src/Irihi.Iconica.TDesign -o nugets
-
-      - name: NuGet login (OIDC → temp API key)
-        uses: NuGet/login@v1
-        id: login
-        if: ${{ inputs.Upload_to_NuGet }}
         with:
-          user: ${{ secrets.NUGET_USER }}
+          ref: ${{ inputs.source_sha || github.sha }}
 
-      - name: NuGet push
-        if: ${{ inputs.Upload_to_NuGet }}
-        run: dotnet nuget push nugets/*.nupkg --api-key ${{steps.login.outputs.NUGET_API_KEY}} --source https://api.nuget.org/v3/index.json --skip-duplicate
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          global-json-file: global.json
 
-      - name: Upload a Build Artifact
+      - name: Pack project
+        env:
+          PACKAGE: ${{ inputs.package }}
+        run: |
+          set -euo pipefail
+          case "$PACKAGE" in
+            Core|IconPark|Semi|Semi.Lab|Lucide|TDesign) ;;
+            *) echo "::error::Unknown package"; exit 1 ;;
+          esac
+          dotnet pack "src/Irihi.Iconica.$PACKAGE" -c Release -o nugets
+
+      - name: Upload packages
         uses: actions/upload-artifact@v7
         with:
           name: nugets
-          path: nugets
-        if: always()
+          path: nugets/*
+          if-no-files-found: error
+
+      - name: NuGet login (OIDC)
+        id: login
+        if: ${{ inputs.Upload_to_NuGet }}
+        uses: NuGet/login@v1
+        with:
+          user: ${{ secrets.NUGET_USER }}
+
+      - name: Push to NuGet
+        if: ${{ inputs.Upload_to_NuGet }}
+        env:
+          NUGET_API_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
+        run: dotnet nuget push 'nugets/*.nupkg' --api-key "$NUGET_API_KEY" --source https://api.nuget.org/v3/index.json --skip-duplicate

@@ -4,95 +4,83 @@ on:
   workflow_dispatch:
     inputs:
       Tag_Name:
-        description: 'Release tag (e.g. TDesign-v1.0.1). Leave empty to use the current ref tag.'
-        default: ''
+        description: 'Package tag (e.g. tdesign/v1.1.0). Empty uses the selected tag.'
         type: string
+        default: ''
       Upload_to_NuGet:
         description: 'Upload to NuGet'
+        type: boolean
         default: false
-        type: boolean
-      Irihi_Iconica_Core:
-        description: 'Pack Irihi.Iconica.Core'
-        default: true
-        type: boolean
-      Irihi_Iconica_IconPark:
-        description: 'Pack Irihi.Iconica.IconPark'
-        default: false
-        type: boolean
-      Irihi_Iconica_Semi:
-        description: 'Pack Irihi.Iconica.Semi'
-        default: true
-        type: boolean
-      Irihi_Iconica_Semi_Lab:
-        description: 'Pack Irihi.Iconica.Semi.Lab'
-        default: true
-        type: boolean
-      Irihi_Iconica_Lucide:
-        description: 'Pack Irihi.Iconica.Lucide'
-        default: true
-        type: boolean
-      Irihi_Iconica_TDesign:
-        description: 'Pack Irihi.Iconica.TDesign'
-        default: true
-        type: boolean
 
 permissions:
   contents: write
   id-token: write
 
+concurrency:
+  group: release-${{ inputs.Tag_Name || github.ref }}
+  cancel-in-progress: false
+
 jobs:
   validate:
     runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.resolve.outputs.tag }}
+      package: ${{ steps.resolve.outputs.package }}
+      version: ${{ steps.resolve.outputs.version }}
+      source_sha: ${{ steps.resolve.outputs.source_sha }}
     steps:
-      - name: Fail when no tag source
-        if: github.event_name == 'workflow_dispatch' && inputs.Tag_Name == '' && !startsWith(github.ref, 'refs/tags/')
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Resolve and validate package tag
+        id: resolve
+        env:
+          TAG_NAME: ${{ inputs.Tag_Name }}
         run: |
-          echo "::error::Tag_Name is empty and current ref is not a tag (ref=${{ github.ref }}). Fill in Tag_Name, or run this workflow from a tag."
-          exit 1
+          set -euo pipefail
+          if [ -z "$TAG_NAME" ] && [ "$GITHUB_REF_TYPE" = tag ]; then
+            TAG_NAME="$GITHUB_REF_NAME"
+          fi
+          RELEASE_TAG="$TAG_NAME" FALLBACK_SHA="$GITHUB_SHA" python3 .github/scripts/resolve-release.py
 
   nuget:
     needs: validate
     uses: ./.github/workflows/pack.yml
     with:
+      package: ${{ needs.validate.outputs.package }}
+      source_sha: ${{ needs.validate.outputs.source_sha }}
       Upload_to_NuGet: ${{ inputs.Upload_to_NuGet }}
-      Irihi_Iconica_Core: ${{ inputs.Irihi_Iconica_Core }}
-      Irihi_Iconica_IconPark: ${{ inputs.Irihi_Iconica_IconPark }}
-      Irihi_Iconica_Semi: ${{ inputs.Irihi_Iconica_Semi }}
-      Irihi_Iconica_Semi_Lab: ${{ inputs.Irihi_Iconica_Semi_Lab }}
-      Irihi_Iconica_Lucide: ${{ inputs.Irihi_Iconica_Lucide }}
-      Irihi_Iconica_TDesign: ${{ inputs.Irihi_Iconica_TDesign }}
     secrets: inherit
 
-  publish:
-    needs: validate
-    uses: ./.github/workflows/publish.yml
-
   draft-release:
-    needs: [ nuget, publish ]
+    needs: [validate, nuget]
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - uses: actions/download-artifact@v8
-
-      - name: Display structure of downloaded files
-        run: ls -R
-
-      - name: Zip artifacts
-        run: |
-          zip -rj Irihi.Iconica.Demo.Desktop.win-x64.zip Irihi.Iconica.Demo.Desktop.win-x64
-          cd Irihi.Iconica.Demo.Desktop.win-x64.NativeAOT
-          zip -r ../Irihi.Iconica.Demo.Desktop.win-x64.NativeAOT.zip .
-          cd "${GITHUB_WORKSPACE}"
-
-      - name: Display structure of zipped files
-        run: ls -R
-
-      - name: Release
-        uses: softprops/action-gh-release@v3
-        if: startsWith(github.ref, 'refs/tags/') || github.event_name == 'workflow_dispatch'
+      - name: Download packages
+        uses: actions/download-artifact@v8
         with:
+          name: nugets
+          path: dist
+
+      - name: Check package files
+        env:
+          PACKAGE: ${{ needs.validate.outputs.package }}
+          VERSION: ${{ needs.validate.outputs.version }}
+        run: |
+          set -euo pipefail
+          test -f "dist/Irihi.Iconica.$PACKAGE.$VERSION.nupkg"
+          test -f "dist/Irihi.Iconica.$PACKAGE.$VERSION.snupkg"
+
+      - name: Create draft release
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ needs.validate.outputs.tag }}
+          target_commitish: ${{ needs.validate.outputs.source_sha }}
           generate_release_notes: true
           draft: true
-          files: |
-            nugets/*.nupkg
-            *.zip
-          tag_name: ${{ inputs.Tag_Name }}
+          files: dist/*
+          fail_on_unmatched_files: true

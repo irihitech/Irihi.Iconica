@@ -21,7 +21,7 @@ git submodule by a console generator. The recurring task in this repo is
 | `tools/IconGenerator.<Set>` | Console app that parses the upstream submodule and regenerates `Generated/` plus demo metadata. |
 | `external/<repo>` | Git submodules pinning upstream icon sources. Read-only inputs. |
 | `demo/Irihi.Iconica.Demo` | Shared gallery UI (Views/ViewModels/Models). Hosted by `.Desktop` and `.Browser` projects. |
-| `.github/workflows/` | CI. All publishing workflows are manually triggered (`workflow_dispatch`). |
+| `.github/workflows/` | CI, package releases, Windows demo artifacts, and GitHub Pages deployment. |
 | `Irihi.Iconica.slnx` | Solution. Keep in sync when projects are added. |
 
 Per-set pattern (the "five pieces"): **submodule → generator → package → demo wiring → CI pack entry**.
@@ -89,8 +89,15 @@ live in each package's `NOTICE`, which is packed into the NuGet package):
   (`demo/Irihi.Iconica.Demo/Models/IconInfo.cs`) plus one generated partial per set.
 - Package `RootNamespace` is `Irihi.Iconica` while assembly names differ; XAML
   xmlns mappings are declared in each package's `Properties/AssemblyInfo.cs`.
-- Release flow: `release-tag.yml` (manual dispatch) → reuses `pack.yml` + `publish.yml`
-  → creates a draft GitHub release with nupkgs and the demo zip.
+- Release flow: `release-tag.yml` (manual dispatch) resolves one package tag,
+  reuses `pack.yml`, and creates a draft release with that package and its symbols.
+  Windows demo artifacts are built separately by `publish.yml`.
+- `ci.yml` builds packages and demos on pull requests and pushes to main.
+  The macOS build check is available on manual dispatch. `deploy.yml` deploys
+  the browser demo after relevant changes on main or on manual dispatch.
+- When adding a package, update the package mapping in
+  `.github/scripts/resolve-release.py` and the choices and allowlist in
+  `.github/workflows/pack.yml`.
 - Do not commit the `.zcode/` directory or other local tooling artifacts.
 
 ## Conventions
