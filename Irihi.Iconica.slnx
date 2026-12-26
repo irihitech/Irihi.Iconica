@@ -1,4 +1,8 @@
 <Solution>
+    <Folder Name="/Tests/">
+        <Project Path="tests/IconGenerator.Tests/IconGenerator.Tests.csproj"/>
+        <Project Path="tests/Irihi.Iconica.Tests/Irihi.Iconica.Tests.csproj"/>
+    </Folder>
     <Folder Name="/Demo/">
         <Project Path="demo/Irihi.Iconica.Demo.Browser/Irihi.Iconica.Demo.Browser.csproj"/>
         <Project Path="demo/Irihi.Iconica.Demo.Desktop/Irihi.Iconica.Demo.Desktop.csproj"/>

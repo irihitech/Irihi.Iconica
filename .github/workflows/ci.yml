@@ -40,6 +40,33 @@ jobs:
           done
       - name: Build desktop demo
         run: dotnet build demo/Irihi.Iconica.Demo.Desktop -c Release
+      - name: Run regression tests
+        run: |
+          dotnet test tests/Irihi.Iconica.Tests -c Release
+          dotnet test tests/IconGenerator.Tests -c Release
+
+  generators:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout with upstream sources
+        uses: actions/checkout@v7
+        with:
+          submodules: recursive
+          fetch-depth: 0
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          global-json-file: global.json
+      - name: Verify generated outputs
+        run: |
+          set -euo pipefail
+          for round in 1 2; do
+            for generator in IconPark TDesign Semi Lucide; do
+              dotnet run --project "tools/IconGenerator.$generator" -c Release -f net10.0
+            done
+            git diff --exit-code
+            test -z "$(git status --porcelain)"
+          done
 
   browser:
     runs-on: ubuntu-latest

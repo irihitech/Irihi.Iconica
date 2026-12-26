@@ -12,6 +12,7 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <InternalsVisibleTo Include="Irihi.Iconica.Tests"/>
         <AvaloniaResource Include="Assets\**"/>
         <AdditionalFiles Include="Localization/*.resx" />
     </ItemGroup>

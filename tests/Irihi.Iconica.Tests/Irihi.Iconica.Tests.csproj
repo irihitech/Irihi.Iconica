@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia.Headless.Xunit"/>
+    <PackageReference Include="Avalonia.Skia"/>
+    <PackageReference Include="Microsoft.NET.Test.Sdk"/>
+    <PackageReference Include="xunit.v3"/>
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all"/>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../demo/Irihi.Iconica.Demo/Irihi.Iconica.Demo.csproj"/>
+    <ProjectReference Include="../../src/Irihi.Iconica.Semi/Irihi.Iconica.Semi.csproj"/>
+    <ProjectReference Include="../../src/Irihi.Iconica.Semi.Lab/Irihi.Iconica.Semi.Lab.csproj"/>
+    <ProjectReference Include="../../src/Irihi.Iconica.IconPark/Irihi.Iconica.IconPark.csproj"/>
+    <ProjectReference Include="../../src/Irihi.Iconica.TDesign/Irihi.Iconica.TDesign.csproj"/>
+    <ProjectReference Include="../../src/Irihi.Iconica.Lucide/Irihi.Iconica.Lucide.csproj"/>
+  </ItemGroup>
+</Project>
