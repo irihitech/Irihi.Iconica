@@ -1,12 +1,16 @@
 [submodule "iconpark"]
 	path = external/iconpark
 	url = git@github.com:bytedance/IconPark.git
+	shallow = true
 [submodule "tdesign-icons"]
 	path = external/tdesign-icons
 	url = git@github.com:Tencent/tdesign-icons.git
+	shallow = true
 [submodule "external/semi-design"]
 	path = external/semi-design
 	url = git@github.com:douyinfe/semi-design.git
+	shallow = true
 [submodule "external/lucide"]
 	path = external/lucide
 	url = git@github.com:lucide-icons/lucide.git
+	shallow = true
