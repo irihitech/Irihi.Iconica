@@ -11,7 +11,7 @@ public abstract class IconParkBase : Avalonia.Controls.Control
 
     public static readonly StyledProperty<IBrush?> OuterFillProperty =
         AvaloniaProperty.Register<IconParkBase, IBrush?>(
-            nameof(OuterFill), new SolidColorBrush(Color.Parse("#2F88FF")));
+            nameof(OuterFill), new SolidColorBrush(Color.Parse("#2F88FF")).ToImmutable());
 
     public static readonly StyledProperty<IBrush?> InnerStrokeProperty =
         AvaloniaProperty.Register<IconParkBase, IBrush?>(
@@ -19,7 +19,7 @@ public abstract class IconParkBase : Avalonia.Controls.Control
 
     public static readonly StyledProperty<IBrush?> InnerFillProperty =
         AvaloniaProperty.Register<IconParkBase, IBrush?>(
-            nameof(InnerFill), new SolidColorBrush(Color.Parse("#43CCF8")));
+            nameof(InnerFill), new SolidColorBrush(Color.Parse("#43CCF8")).ToImmutable());
 
     public static readonly StyledProperty<double> StrokeWidthProperty =
         AvaloniaProperty.Register<IconParkBase, double>(
@@ -134,9 +134,16 @@ public abstract class IconParkBase : Avalonia.Controls.Control
 
     protected abstract DrawingElement[]? DrawingData { get; }
 
+    private bool _cacheInitialized;
+
     protected override void OnInitialized()
     {
         base.OnInitialized();
+        InitializeCache();
+    }
+
+    private void InitializeCache()
+    {
         _brushes[0] = OuterStroke;
         _brushes[1] = OuterFill;
         _brushes[2] = InnerStroke;
@@ -147,6 +154,7 @@ public abstract class IconParkBase : Avalonia.Controls.Control
         _pens[2] = new Pen(InnerStroke, StrokeWidth, lineCap: LineCap, lineJoin: LineJoin);
         _pens[3] = new Pen(InnerFill, StrokeWidth, lineCap: LineCap, lineJoin: LineJoin);
         _pens[4] = new Pen(FallbackBrush, StrokeWidth, lineCap: LineCap, lineJoin: LineJoin);
+        _cacheInitialized = true;
     }
 
     private void InvalidateBrushes(AvaloniaPropertyChangedEventArgs<IBrush?> args, int index)
@@ -257,6 +265,7 @@ public abstract class IconParkBase : Avalonia.Controls.Control
 
     public override void Render(DrawingContext context)
     {
+        if (!_cacheInitialized) InitializeCache();
         base.Render(context);
         context.FillRectangle(Background ?? Brushes.Transparent, new Rect(Bounds.Size));
         if (DrawingData == null) return;

@@ -24,8 +24,10 @@ public static class DrawingContextExtensions
             (element.StrokeThickness is not null || element.LineCap is not null || element.LineJoin is not null))
         {
             pen = new Pen(pen.Brush, element.StrokeThickness ?? pen.Thickness,
+                dashStyle: pen.DashStyle,
                 lineCap: element.LineCap ?? pen.LineCap,
-                lineJoin: element.LineJoin ?? pen.LineJoin);
+                lineJoin: element.LineJoin ?? pen.LineJoin,
+                miterLimit: pen.MiterLimit);
         }
 
         return pen;

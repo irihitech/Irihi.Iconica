@@ -12,15 +12,15 @@ public abstract class TDesignIconBase : Control
 
     public static readonly StyledProperty<IBrush?> Stroke2Property =
         AvaloniaProperty.Register<TDesignIconBase, IBrush?>(
-            nameof(Stroke2), new SolidColorBrush(Color.Parse("#0262F8")));
+            nameof(Stroke2), new SolidColorBrush(Color.Parse("#0262F8")).ToImmutable());
 
     public static readonly StyledProperty<IBrush?> Fill1Property =
         AvaloniaProperty.Register<TDesignIconBase, IBrush?>(
-            nameof(Fill1), new SolidColorBrush(Color.Parse("#02D8F2")));
+            nameof(Fill1), new SolidColorBrush(Color.Parse("#02D8F2")).ToImmutable());
 
     public static readonly StyledProperty<IBrush?> Fill2Property =
         AvaloniaProperty.Register<TDesignIconBase, IBrush?>(
-            nameof(Fill2), new SolidColorBrush(Color.Parse("#FFAA75")));
+            nameof(Fill2), new SolidColorBrush(Color.Parse("#FFAA75")).ToImmutable());
 
     public static readonly StyledProperty<double> StrokeWidthProperty =
         AvaloniaProperty.Register<TDesignIconBase, double>(
@@ -121,9 +121,16 @@ public abstract class TDesignIconBase : Control
 
     protected abstract DrawingElement[]? DrawingData { get; }
 
+    private bool _cacheInitialized;
+
     protected override void OnInitialized()
     {
         base.OnInitialized();
+        InitializeCache();
+    }
+
+    private void InitializeCache()
+    {
         _brushes[0] = Stroke1;
         _brushes[1] = Stroke2;
         _brushes[2] = Fill1;
@@ -132,6 +139,7 @@ public abstract class TDesignIconBase : Control
         _pens[1] = new Pen(Stroke2, StrokeWidth, lineCap: LineCap, lineJoin: LineJoin);
         _pens[2] = new Pen(Fill1, StrokeWidth, lineCap: LineCap, lineJoin: LineJoin);
         _pens[3] = new Pen(Fill2, StrokeWidth, lineCap: LineCap, lineJoin: LineJoin);
+        _cacheInitialized = true;
     }
 
     private void InvalidateBrushes(AvaloniaPropertyChangedEventArgs<IBrush?> args, int index)
@@ -240,11 +248,11 @@ public abstract class TDesignIconBase : Control
 
     public override void Render(DrawingContext context)
     {
+        if (!_cacheInitialized) InitializeCache();
         base.Render(context);
         context.FillRectangle(Background ?? Brushes.Transparent, new Rect(Bounds.Size));
         if (DrawingData == null) return;
         var mode = Mode;
-        Matrix.CreateRotation(1);
         var scale = new Vector(Bounds.Width / 24.0, Bounds.Height / 24.0);
         using (context.PushTransform(Matrix.CreateScale(scale)))
         {

@@ -17,7 +17,7 @@ public abstract class SemiIconBase : Control
 
     public static readonly StyledProperty<IBrush?> SecondaryProperty =
         AvaloniaProperty.Register<SemiIconBase, IBrush?>(
-            nameof(Secondary), new SolidColorBrush(Color.Parse("#A647FF")));
+            nameof(Secondary), new SolidColorBrush(Color.Parse("#A647FF")).ToImmutable());
 
     public static readonly StyledProperty<IBrush?> GradientProperty =
         AvaloniaProperty.Register<SemiIconBase, IBrush?>(
@@ -112,17 +112,25 @@ public abstract class SemiIconBase : Control
                 new GradientStop(Color.Parse("#6B61FF"), 0.6),
                 new GradientStop(Color.Parse("#2E8CFF"), 1),
             },
-        };
+        }.ToImmutable();
     }
+
+    private bool _cacheInitialized;
 
     protected override void OnInitialized()
     {
         base.OnInitialized();
+        InitializeCache();
+    }
+
+    private void InitializeCache()
+    {
         _brushes[0] = Primary;
         _brushes[1] = Secondary;
         _brushes[2] = Gradient;
         for (var i = 0; i < 3; i++)
             _pens[i] = new Pen(_brushes[i], StrokeWidth, lineCap: LineCap, lineJoin: LineJoin);
+        _cacheInitialized = true;
     }
 
     private void InvalidateBrushes(AvaloniaPropertyChangedEventArgs<IBrush?> args, int index)
@@ -168,6 +176,7 @@ public abstract class SemiIconBase : Control
 
     public override void Render(DrawingContext context)
     {
+        if (!_cacheInitialized) InitializeCache();
         base.Render(context);
         if (DrawingData is null) return;
 
