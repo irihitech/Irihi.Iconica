@@ -54,7 +54,11 @@ foreach (var svgFile in svgFiles)
 
         var elements = new List<DrawingElement>();
         var root = xmlDoc.DocumentElement!;
-        WalkElements(root, null, elements);
+        if (root.LocalName != "svg" || root.HasAttribute("transform"))
+            throw new InvalidDataException("Unsupported SVG root.");
+        SvgReader.WalkElements(root, null, elements);
+        if (!elements.Any(SvgReader.CanDraw))
+            throw new InvalidDataException("SVG icon has no drawable candidates.");
 
         var hasStroke = elements.Any(e => e.StrokeIndex >= 0);
         var targetDir = hasStroke ? outlineTargetPath : filledTargetPath;
@@ -103,119 +107,6 @@ await UpstreamVersion.StageAsync(output, rootPath, "TDesign", "tdesign-icons", "
 output.Publish();
 Console.WriteLine($"Generated {iconsInfo.Count} icons -> {sourceTargetPath}");
 Console.WriteLine($"Generated demo info -> {demoFile}");
-
-void WalkElements(XmlElement parent, string? inheritedLayer, List<DrawingElement> result)
-{
-    foreach (var node in parent.ChildNodes)
-    {
-        if (node is not XmlElement element) continue;
-
-        var layer = inheritedLayer;
-        if (element.Name == "g")
-        {
-            var id = element.GetAttribute("id");
-            if (IsLayerId(id)) layer = id;
-            WalkElements(element, layer, result);
-            continue;
-        }
-
-        if (element.Name is not ("path" or "ellipse" or "rect" or "circle" or "line")) continue;
-
-        var selfId = element.GetAttribute("id");
-        var effectiveLayer = IsLayerId(selfId) ? selfId : layer;
-
-        var fill = element.GetAttribute("fill");
-        var stroke = element.GetAttribute("stroke");
-        var fillIndex = -1;
-        var strokeIndex = -1;
-        if (TryGetLayerNumber(effectiveLayer, "fill", out var fillN)) fillIndex = fillN + 1;
-        else if (fill.Length > 0 && fill != "none") fillIndex = 0;
-        if (TryGetLayerNumber(effectiveLayer, "stroke", out var strokeN)) strokeIndex = strokeN - 1;
-        else if (stroke.Length > 0) strokeIndex = 0;
-
-        var transform = element.GetAttribute("transform");
-        var matrix = CreateMatrix(transform);
-
-        switch (element.Name)
-        {
-            case "path":
-            {
-                var d = element.GetAttribute("d");
-                if (d.Length == 0) continue;
-                result.Add(new PathDrawingElement
-                {
-                    Data = d,
-                    FillIndex = fillIndex,
-                    StrokeIndex = strokeIndex,
-                    Transform = matrix,
-                });
-                break;
-            }
-            case "circle":
-            case "ellipse":
-            {
-                var cx = ParseDouble(element.GetAttribute("cx"));
-                var cy = ParseDouble(element.GetAttribute("cy"));
-                var r = ParseDouble(element.GetAttribute("r"));
-                var rx = r ?? ParseDouble(element.GetAttribute("rx")) ?? 0;
-                var ry = r ?? ParseDouble(element.GetAttribute("ry")) ?? 0;
-                result.Add(new EllipseDrawingElement
-                {
-                    X = cx ?? 0,
-                    Y = cy ?? 0,
-                    RadiusX = rx,
-                    RadiusY = ry,
-                    FillIndex = fillIndex,
-                    StrokeIndex = strokeIndex,
-                    Transform = matrix,
-                });
-                break;
-            }
-            case "rect":
-            {
-                result.Add(new RectDrawingElement
-                {
-                    X = ParseDouble(element.GetAttribute("x")) ?? 0,
-                    Y = ParseDouble(element.GetAttribute("y")) ?? 0,
-                    Width = ParseDouble(element.GetAttribute("width")) ?? 0,
-                    Height = ParseDouble(element.GetAttribute("height")) ?? 0,
-                    Rx = ParseDouble(element.GetAttribute("rx")),
-                    Ry = ParseDouble(element.GetAttribute("ry")),
-                    FillIndex = fillIndex,
-                    StrokeIndex = strokeIndex,
-                    Transform = matrix,
-                });
-                break;
-            }
-            case "line":
-            {
-                result.Add(new LineDrawingElement
-                {
-                    X1 = ParseDouble(element.GetAttribute("x1")) ?? 0,
-                    Y1 = ParseDouble(element.GetAttribute("y1")) ?? 0,
-                    X2 = ParseDouble(element.GetAttribute("x2")) ?? 0,
-                    Y2 = ParseDouble(element.GetAttribute("y2")) ?? 0,
-                    FillIndex = fillIndex,
-                    StrokeIndex = strokeIndex,
-                    Transform = matrix,
-                });
-                break;
-            }
-        }
-    }
-}
-
-static bool IsLayerId(string id) => id.StartsWith("fill") || id.StartsWith("stroke");
-
-static bool TryGetLayerNumber(string? layerId, string prefix, out int number)
-{
-    number = 0;
-    if (string.IsNullOrEmpty(layerId) || !layerId.StartsWith(prefix, StringComparison.Ordinal)) return false;
-    return int.TryParse(layerId.AsSpan(prefix.Length), NumberStyles.None, CultureInfo.InvariantCulture, out number);
-}
-
-static double? ParseDouble(string value)
-    => value.Length > 0 ? double.Parse(value, CultureInfo.InvariantCulture) : null;
 
 static string ToPascalCase(string name)
 {
@@ -407,36 +298,5 @@ static Dictionary<string, IconMeta> LoadManifest(string path)
 
 static T? GetValue<T>(IDictionary<string, object> dict, string key)
     => dict.TryGetValue(key, out var value) && value is T typed ? typed : default;
-
-static string? CreateMatrix(string? transformString)
-{
-    if (string.IsNullOrEmpty(transformString)) return null;
-    if (transformString.StartsWith("matrix"))
-    {
-        var values = transformString.Split('(')[1].Split(')')[0]
-            .Split(' ', StringSplitOptions.RemoveEmptyEntries);
-        var matrixValues = string.Join(", ",
-            values.Select(v => Format(double.Parse(v, CultureInfo.InvariantCulture))));
-        return $"new Matrix({matrixValues})";
-    }
-
-    if (transformString.StartsWith("rotate"))
-    {
-        var values = transformString.Split('(')[1].Split(')')[0]
-            .Split(' ', StringSplitOptions.RemoveEmptyEntries);
-        if (values.Length == 1)
-            return $"Matrix.CreateRotation({Format(double.Parse(values[0], CultureInfo.InvariantCulture))})";
-        var angle = double.Parse(values[0], CultureInfo.InvariantCulture);
-        var x = double.Parse(values[1], CultureInfo.InvariantCulture);
-        var y = double.Parse(values[2], CultureInfo.InvariantCulture);
-        var radians = angle * (Math.PI / 180.0);
-        var cos = Math.Cos(radians);
-        var sin = Math.Sin(radians);
-        return $"new Matrix({Format(cos)}, {Format(sin)}, {Format(-sin)}, {Format(cos)}, " +
-               $"{Format(x * (1.0 - cos) + y * sin)}, {Format(y * (1.0 - cos) - x * sin)})";
-    }
-
-    return null;
-}
 
 static string Format(double value) => value.ToString("0.########", CultureInfo.InvariantCulture);

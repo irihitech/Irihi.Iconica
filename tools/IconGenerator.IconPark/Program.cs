@@ -55,7 +55,7 @@ static string GenerateDocument(string name, List<DrawingElement> drawingElements
             sb.AppendLine("            Data = StreamGeometry.Parse(");
             sb.AppendLine($"                \"{pathData.Data}\"),");
             if (!string.IsNullOrWhiteSpace(pathData.Transform))
-                sb.AppendLine($"            Transform = {CreateMatrix(pathData.Transform)},");
+                sb.AppendLine($"            Transform = {SvgTransform.ToCode(pathData.Transform)},");
         }
         else if (element is EllipseDrawingElement ellipseData)
         {
@@ -71,7 +71,7 @@ static string GenerateDocument(string name, List<DrawingElement> drawingElements
             sb.AppendLine($"            InheritStrokeCap = {ellipseData.InheritStrokeCap.ToString().ToLower()},");
             sb.AppendLine($"            InheritStrokeJoin = {ellipseData.InheritStrokeJoin.ToString().ToLower()},");
             if (!string.IsNullOrWhiteSpace(ellipseData.Transform))
-                sb.AppendLine($"            Transform = {CreateMatrix(ellipseData.Transform)},");
+                sb.AppendLine($"            Transform = {SvgTransform.ToCode(ellipseData.Transform)},");
         }
         else if (element is LineDrawingElement lineData)
         {
@@ -87,7 +87,7 @@ static string GenerateDocument(string name, List<DrawingElement> drawingElements
             sb.AppendLine($"            InheritStrokeCap = {lineData.InheritStrokeCap.ToString().ToLower()},");
             sb.AppendLine($"            InheritStrokeJoin = {lineData.InheritStrokeJoin.ToString().ToLower()},");
             if (!string.IsNullOrWhiteSpace(lineData.Transform))
-                sb.AppendLine($"            Transform = {CreateMatrix(lineData.Transform)},");
+                sb.AppendLine($"            Transform = {SvgTransform.ToCode(lineData.Transform)},");
         }
         else if (element is RectDrawingElement rectData)
         {
@@ -105,7 +105,7 @@ static string GenerateDocument(string name, List<DrawingElement> drawingElements
             sb.AppendLine($"            InheritStrokeCap = {rectData.InheritStrokeCap.ToString().ToLower()},");
             sb.AppendLine($"            InheritStrokeJoin = {rectData.InheritStrokeJoin.ToString().ToLower()},");
             if (!string.IsNullOrWhiteSpace(rectData.Transform))
-                sb.AppendLine($"            Transform = {CreateMatrix(rectData.Transform)},");
+                sb.AppendLine($"            Transform = {SvgTransform.ToCode(rectData.Transform)},");
         }
 
         if (element.Opacity != null) sb.AppendLine($"            Opacity = {element.Opacity},");
@@ -394,36 +394,6 @@ await UpstreamVersion.StageAsync(output, rootPath, "IconPark", "iconpark", "pack
 output.Publish();
 Console.WriteLine($"Generated {validIcons.Count} icons -> {sourceTargetPath}");
 Console.WriteLine($"Generated demo info -> {iconInfoFile}");
-
-static string? CreateMatrix(string? transformString)
-{
-    if (string.IsNullOrEmpty(transformString)) return null;
-    if (transformString.StartsWith("matrix"))
-    {
-        var values = transformString.Split('(')[1].Split(')')[0].Split(' ', StringSplitOptions.RemoveEmptyEntries);
-        return $"new Matrix({values[0]}, {values[1]}, {values[2]}, {values[3]}, {values[4]}, {values[5]})";
-    }
-
-    if (transformString.StartsWith("rotate"))
-    {
-        // values: angle, x, y
-        var values = transformString.Split('(')[1].Split(')')[0].Split(' ', StringSplitOptions.RemoveEmptyEntries);
-        if (values.Length == 1)
-            return
-                $"Matrix.CreateRotation({values[0]})";
-        var angle = double.Parse(values[0], CultureInfo.InvariantCulture);
-        var x = double.Parse(values[1], CultureInfo.InvariantCulture);
-        var y = double.Parse(values[2], CultureInfo.InvariantCulture);
-
-        var radians = angle * (Math.PI / 180.0);
-        var cos = Math.Cos(radians);
-        var sin = Math.Sin(radians);
-
-        return $"new Matrix({cos}, {sin}, {-sin}, {cos}, {x * (1.0 - cos) + y * sin}, {y * (1.0 - cos) - x * sin})";
-    }
-
-    return null;
-}
 
 static IEnumerable<(XmlElement Shape, string? Clip)> Shapes(XmlElement parent, string? clip = null)
 {
