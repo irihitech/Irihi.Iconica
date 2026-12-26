@@ -94,7 +94,7 @@ live in each package's `NOTICE`, which is packed into the NuGet package):
   Windows demo artifacts are built separately by `publish.yml`.
 - `ci.yml` builds packages and demos on pull requests and pushes to main.
   The macOS build check is available on manual dispatch. `deploy.yml` deploys
-  the browser demo after relevant changes on main or on manual dispatch.
+  the browser demo only on manual dispatch.
 - When adding a package, update the package mapping in
   `.github/scripts/resolve-release.py` and the choices and allowlist in
   `.github/workflows/pack.yml`.

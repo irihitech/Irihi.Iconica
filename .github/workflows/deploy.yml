@@ -15,14 +15,6 @@ concurrency:
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'demo/**'
-      - 'src/**'
-      - 'Directory.Packages.props'
-      - 'global.json'
-      - '.github/workflows/deploy.yml'
 
 jobs:
   build:

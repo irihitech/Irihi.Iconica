@@ -20,5 +20,5 @@ on demand. Download them from the workflow run's artifacts. They are not
 attached to package releases. The macOS ARM64 build check is available through
 manual dispatch of **CI** and produces no installer.
 
-The browser demo deploys to GitHub Pages on relevant pushes to `main`.
-**Deploy to GitHub Pages** can also be run manually.
+Run **Deploy to GitHub Pages** manually to deploy the browser demo from the
+selected ref.
