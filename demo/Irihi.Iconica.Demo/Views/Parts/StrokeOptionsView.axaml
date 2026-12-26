@@ -31,19 +31,19 @@
                         <UniformGrid Columns="3" />
                     </ItemsPanelTemplate>
                 </ListBox.ItemsPanel>
-                <ListBoxItem Tag="{x:Static media:PenLineCap.Round}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.RoundCap}}">
+                <ListBoxItem Tag="{x:Static media:PenLineCap.Round}" AutomationProperties.Name="{Translate {x:Static loc:LanguageManager+Keys.RoundCap}}">
                     <StackPanel>
                         <lucide:StrokeLineCapRound />
                         <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.RoundCap}}" />
                     </StackPanel>
                 </ListBoxItem>
-                <ListBoxItem Tag="{x:Static media:PenLineCap.Square}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.SquareCap}}">
+                <ListBoxItem Tag="{x:Static media:PenLineCap.Square}" AutomationProperties.Name="{Translate {x:Static loc:LanguageManager+Keys.SquareCap}}">
                     <StackPanel>
                         <lucide:StrokeLineCapSquare />
                         <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.SquareCap}}" />
                     </StackPanel>
                 </ListBoxItem>
-                <ListBoxItem Tag="{x:Static media:PenLineCap.Flat}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.FlatCap}}">
+                <ListBoxItem Tag="{x:Static media:PenLineCap.Flat}" AutomationProperties.Name="{Translate {x:Static loc:LanguageManager+Keys.FlatCap}}">
                     <StackPanel>
                         <lucide:StrokeLineCapButt />
                         <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.FlatCap}}" />
@@ -61,19 +61,19 @@
                         <UniformGrid Columns="3" />
                     </ItemsPanelTemplate>
                 </ListBox.ItemsPanel>
-                <ListBoxItem Tag="{x:Static media:PenLineJoin.Round}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.RoundJoin}}">
+                <ListBoxItem Tag="{x:Static media:PenLineJoin.Round}" AutomationProperties.Name="{Translate {x:Static loc:LanguageManager+Keys.RoundJoin}}">
                     <StackPanel>
                         <lucide:StrokeLineJoinRound />
                         <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.RoundJoin}}" />
                     </StackPanel>
                 </ListBoxItem>
-                <ListBoxItem Tag="{x:Static media:PenLineJoin.Miter}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.MiterJoin}}">
+                <ListBoxItem Tag="{x:Static media:PenLineJoin.Miter}" AutomationProperties.Name="{Translate {x:Static loc:LanguageManager+Keys.MiterJoin}}">
                     <StackPanel>
                         <lucide:StrokeLineJoinMiter />
                         <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.MiterJoin}}" />
                     </StackPanel>
                 </ListBoxItem>
-                <ListBoxItem Tag="{x:Static media:PenLineJoin.Bevel}" ToolTip.Tip="{Translate {x:Static loc:LanguageManager+Keys.BevelJoin}}">
+                <ListBoxItem Tag="{x:Static media:PenLineJoin.Bevel}" AutomationProperties.Name="{Translate {x:Static loc:LanguageManager+Keys.BevelJoin}}">
                     <StackPanel>
                         <lucide:StrokeLineJoinBevel />
                         <TextBlock Text="{Translate {x:Static loc:LanguageManager+Keys.BevelJoin}}" />
