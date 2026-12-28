@@ -14,10 +14,7 @@ public sealed record CatalogIcon(
     string CategoryChinese,
     IEnumerable<string> Keywords,
     string Namespace,
-    string Prefix)
-{
-    public string PackageVersion { get; init; } = "";
-}
+    string Prefix);
 
 public static class IconCatalog
 {
@@ -46,15 +43,23 @@ public static class IconCatalog
             $"https://irihi.tech/iconica/{uri}", prefix);
     }
 
-    public static Task StageAsync(GenerationOutput output, string root, string set, IEnumerable<CatalogIcon> icons)
+    public static async Task StageAsync(GenerationOutput output, string root, string set, IEnumerable<CatalogIcon> icons)
     {
         var package = "Irihi.Iconica." + set;
         var project = Path.Combine(root, "src", package, package + ".csproj");
         var version = XDocument.Load(project).Descendants("Version").Single().Value;
         var lines = icons.OrderBy(i => i.ClassName, StringComparer.Ordinal)
-            .Select(i => JsonSerializer.Serialize(i with { PackageVersion = version }, JsonOptions));
+            .Select(i => JsonSerializer.Serialize(i, JsonOptions));
         var content = string.Join("\n", lines) + "\n";
-        return output.StageFileAsync(Path.Combine(root, ".agents", "skills", "irihi-iconica",
-            "assets", "catalog", set + ".jsonl"), content);
+        var catalog = Path.Combine(root, ".agents", "skills", "irihi-iconica", "assets", "catalog");
+        await output.StageFileAsync(Path.Combine(catalog, set + ".jsonl"), content);
+        var packagesPath = Path.Combine(catalog, "packages.json");
+        var existing = output.ReadStagedFile(packagesPath);
+        var packages = existing == null ? new SortedDictionary<string, string>(StringComparer.Ordinal)
+            : new SortedDictionary<string, string>(JsonSerializer.Deserialize<Dictionary<string, string>>(existing)
+                ?? throw new InvalidDataException("Invalid package metadata."), StringComparer.Ordinal);
+        packages[package] = version;
+        await output.StageFileAsync(packagesPath, JsonSerializer.Serialize(packages,
+            new JsonSerializerOptions { WriteIndented = true }) + "\n");
     }
 }

@@ -17,9 +17,22 @@ public sealed class GenerationOutput(string root) : IDisposable
 
     public async Task StageFileAsync(string target, string content)
     {
+        var existing = _entries.FindIndex(entry => !entry.Directory && entry.Target == target);
+        if (existing >= 0)
+        {
+            await File.WriteAllTextAsync(_entries[existing].Source, content);
+            return;
+        }
         var source = Path.Combine(_stage, _entries.Count.ToString());
         await File.WriteAllTextAsync(source, content);
         _entries.Add((source, target, false));
+    }
+
+    public string? ReadStagedFile(string target)
+    {
+        var entry = _entries.FirstOrDefault(entry => !entry.Directory && entry.Target == target);
+        if (entry.Source != null) return File.ReadAllText(entry.Source);
+        return File.Exists(target) ? File.ReadAllText(target) : null;
     }
 
     public void Publish()

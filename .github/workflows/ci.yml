@@ -73,6 +73,8 @@ jobs:
             git diff --exit-code
             test -z "$(git status --porcelain)"
           done
+      - name: Verify offline icon catalog
+        run: python3 -m unittest discover -s .agents/skills/irihi-iconica/scripts -p 'test_*.py'
 
   browser:
     runs-on: ubuntu-latest

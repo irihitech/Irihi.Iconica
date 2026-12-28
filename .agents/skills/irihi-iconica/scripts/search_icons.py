@@ -11,11 +11,14 @@ DEFAULT_CATALOG = Path(__file__).resolve().parents[1] / "assets" / "catalog"
 
 
 def read_catalog(catalog):
+    with (catalog / "packages.json").open(encoding="utf-8") as stream:
+        packages = json.load(stream)
     for icon_set in SETS:
         path = catalog / f"{icon_set}.jsonl"
         with path.open(encoding="utf-8") as stream:
             for line in stream:
                 icon = json.loads(line)
+                icon["packageVersion"] = packages[icon["package"]]
                 icon["xaml"] = f'<{icon["prefix"]}:{icon["className"]} />'
                 yield icon
 
@@ -32,7 +35,7 @@ def main():
         parser.error("--limit must be nonnegative")
     try:
         catalog = list(read_catalog(args.catalog))
-    except (OSError, ValueError) as error:
+    except (OSError, ValueError, KeyError) as error:
         print(f"Cannot read icon catalog: {error}", file=sys.stderr)
         return 1
     query = args.query.casefold()

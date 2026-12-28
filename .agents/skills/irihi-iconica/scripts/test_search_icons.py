@@ -7,6 +7,7 @@ import runpy
 import subprocess
 import sys
 import unittest
+import xml.etree.ElementTree as ET
 
 SCRIPT = Path(__file__).resolve().with_name("search_icons.py")
 ROOT = SCRIPT.parents[4]
@@ -41,6 +42,17 @@ class SearchIconsTests(unittest.TestCase):
         self.assertEqual(icons[0]["type"], "Irihi.Iconica.Lucide.Icons.Search")
         self.assertEqual(icons[0]["xaml"], "<lucide:Search />")
         self.assertTrue(all(icon["package"] == "Irihi.Iconica.Lucide" for icon in icons))
+
+    def test_package_versions_match_projects(self):
+        catalog = SCRIPT.parents[1] / "assets" / "catalog"
+        packages = json.loads((catalog / "packages.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(packages), {icon["package"] for icon in self.icons})
+        for package, version in packages.items():
+            project = ROOT / "src" / package / f"{package}.csproj"
+            self.assertEqual(version, ET.parse(project).findtext("./PropertyGroup/Version"))
+        for icon_set in CATALOG.__globals__["SETS"]:
+            with (catalog / f"{icon_set}.jsonl").open(encoding="utf-8") as stream:
+                self.assertNotIn("packageVersion", json.loads(next(stream)))
 
     def test_lab_namespace(self):
         heart = next(icon for icon in self.icons if icon["type"] == "Irihi.Iconica.Semi.Lab.Heart")
