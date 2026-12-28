@@ -57,6 +57,12 @@ jobs:
         uses: actions/setup-dotnet@v5
         with:
           global-json-file: global.json
+      - name: Fetch Lucide release tag
+        run: |
+          set -euo pipefail
+          version=$(sed -n 's/.*Lucide { get; } = new("\([^"]*\)".*/\1/p' demo/Irihi.Iconica.Demo/Models/UpstreamVersion.Lucide.Generated.cs)
+          test -n "$version"
+          git -C external/lucide fetch --depth=1 origin "refs/tags/$version:refs/tags/$version"
       - name: Verify generated outputs
         run: |
           set -euo pipefail

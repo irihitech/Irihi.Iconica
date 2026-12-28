@@ -40,11 +40,17 @@ public static class UpstreamVersion
         else
         {
             // Lucide uses unprefixed release tags. Only use the tag when its icons match.
-            var tag = await GitAsync("describe", "--tags", "--match", "[0-9]*", "--abbrev=0", "HEAD");
-            if (tag.ExitCode != 0 || !System.Version.TryParse(tag.Output, out _) ||
-                (await GitAsync("diff", "--quiet", tag.Output, "HEAD", "--", "icons")).ExitCode != 0)
+            var tags = await GitAsync("tag", "--list", "[0-9]*", "--sort=-version:refname");
+            version = null;
+            foreach (var candidate in tags.Output.Split('\n', StringSplitOptions.RemoveEmptyEntries))
+            {
+                if (!System.Version.TryParse(candidate, out _)) continue;
+                if ((await GitAsync("diff", "--quiet", candidate, "HEAD", "--", "icons")).ExitCode != 0) continue;
+                version = candidate;
+                break;
+            }
+            if (version == null)
                 throw new InvalidOperationException($"No matching released icon version for {set}.");
-            version = tag.Output;
         }
 
         var versionLiteral = version == null ? "null" : JsonSerializer.Serialize(version);
